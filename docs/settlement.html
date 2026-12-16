@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LO4 Settlement · J12 study guide</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="index.html">J12 <span>Securities advice and dealing</span></a>
+  <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('navopen')">Menu</button>
+  <nav><a href="index.html">Home</a><a href="plan.html">Exam and plan</a><a href="securities.html">LO1 Securities</a><a href="markets.html">LO2 Markets</a><a href="dealing.html">LO3 Dealing</a><a href="settlement.html" class="on" aria-current="page">LO4 Settlement</a><a href="behaviour.html">LO5 Market behaviour</a><a href="recommendations.html">LO6 Recommendations</a><a href="formulas.html">Formulas and figures</a><a href="exams.html">Mock exams</a><a href="flashcards.html">Flashcards</a></nav>
+</header>
+<main>
+<div class="layout">
+<aside class="toc"><strong>On this page</strong><a href="#settlement">Settlement</a><a href="#stamp-duty-and-sdrt">Stamp duty and SDRT</a><a href="#custody-and-client-assets">Custody and client assets</a><a href="#corporate-actions-and-registered-title">Corporate actions and registered title</a><a href="#stock-lending-and-prime-brokerage">Stock lending and prime brokerage</a><a href="#clearing-and-central-counterparties">Clearing and central counterparties</a></aside>
+<article class="prose">
+<p class="eyebrow">Section 5 of 8</p>
+<h1>LO4: Clearing, settlement and custody (4 questions)</h1>
+<p>Four marks. An SDRT or stamp duty calculation appears in most papers, so learn the rounding rules.</p>
+<h3 id="settlement">Settlement</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CREST</td>
+<td>The UK's central securities depository, run by Euroclear UK &amp; International. Electronic, dematerialised settlement of UK shares, gilts and money market instruments.</td>
+</tr>
+<tr>
+<td>Delivery versus payment</td>
+<td>Stock and cash move simultaneously, which removes principal risk.</td>
+</tr>
+<tr>
+<td>Legal title</td>
+<td>Passes at the moment of settlement in CREST. The CREST record is the legal register for uncertificated UK shares (electronic transfer of title).</td>
+</tr>
+<tr>
+<td>Settlement cycle</td>
+<td>T+2 for shares and corporate bonds. T+1 for gilts. The UK moves to T+1 for shares on 11 October 2027, as does the EU. The US has been T+1 since May 2024.</td>
+</tr>
+<tr>
+<td>Membership</td>
+<td>Full member, or sponsored (personal) member whose name stays on the register while a broker operates the account. Otherwise holdings sit in a nominee.</td>
+</tr>
+<tr>
+<td>Overseas securities</td>
+<td>Held through CREST depository interests (CDIs).</td>
+</tr>
+<tr>
+<td>Certificated holdings</td>
+<td>Transfer by stock transfer form and certificate through the registrar. Slower, typically T+10.</td>
+</tr>
+<tr>
+<td>Other depositories</td>
+<td>Euroclear Bank and Clearstream (international CSDs), DTC (US), JASDEC (Japan).</td>
+</tr>
+<tr>
+<td>Risk mitigation</td>
+<td>Delivery versus payment, central counterparties, netting, margin, shorter settlement cycles.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="stamp-duty-and-sdrt">Stamp duty and SDRT</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Charge</th>
+<th>Rate</th>
+<th>Applies to</th>
+<th>Rounding</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stamp duty reserve tax (SDRT)</td>
+<td>0.5%</td>
+<td>Electronic (paperless) purchases of UK shares. Paid by the buyer, collected through CREST</td>
+<td>To the nearest penny</td>
+</tr>
+<tr>
+<td>Stamp duty</td>
+<td>0.5%</td>
+<td>Purchases on a stock transfer form where consideration exceeds £1,000</td>
+<td>Up to the next £5</td>
+</tr>
+<tr>
+<td>Higher rate</td>
+<td>1.5%</td>
+<td>Transfers of shares into depositary receipt schemes or clearance services</td>
+<td></td>
+</tr>
+<tr>
+<td>PTM levy</td>
+<td>£1.50 flat</td>
+<td>Each purchase or sale over £10,000</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p>Exempt from stamp duty and SDRT: gilts, ordinary corporate bonds, AIM and other growth market shares, ETFs, units in authorised funds, new issues, gifts, purchases by market makers, overseas shares not on a UK register, CFDs and covered warrants. Shares of companies newly listed on a UK regulated market are exempt for three years from listing (UK Listing Relief, from 27 November 2025).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Working</th>
+<th>Charge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Buy £25,340 of a FTSE 100 share through CREST</td>
+<td>25,340 × 0.5% = £126.70, plus PTM levy</td>
+<td>£126.70 SDRT + £1.50</td>
+</tr>
+<tr>
+<td>Same purchase by stock transfer form</td>
+<td>£126.70 rounded up to the next £5</td>
+<td>£130 stamp duty</td>
+</tr>
+<tr>
+<td>Buy £8,000 of an AIM share</td>
+<td>Exempt, and under the PTM threshold</td>
+<td>Nil</td>
+</tr>
+<tr>
+<td>Sell £40,000 of a FTSE 250 share</td>
+<td>No SDRT on sales. PTM levy applies</td>
+<td>£1.50</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="custody-and-client-assets">Custody and client assets</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Custodian services</td>
+<td>Safekeeping, settlement, income collection, corporate action processing, proxy voting, tax reclaims, reporting, stock lending. Global custodians use local sub-custodians.</td>
+</tr>
+<tr>
+<td>Nominee</td>
+<td>The nominee company is the registered (legal) owner. The client is the beneficial owner.</td>
+</tr>
+<tr>
+<td>Pooled nominee</td>
+<td>One account for many clients. Cheaper. Client rights depend on the broker passing them on, and any shortfall on failure is shared.</td>
+</tr>
+<tr>
+<td>Designated nominee</td>
+<td>A separate account identified to each client.</td>
+</tr>
+<tr>
+<td>CASS 6, custody</td>
+<td>Client assets segregated from the firm's, properly registered and regularly reconciled. No use of client assets, including stock lending, without express prior consent.</td>
+</tr>
+<tr>
+<td>CASS 7, client money</td>
+<td>Held on statutory trust in client bank accounts at an approved bank, with a written acknowledgement of trust from the bank. Internal reconciliation every business day.</td>
+</tr>
+<tr>
+<td>Oversight</td>
+<td>A senior manager is responsible for CASS. A resolution pack must be retrievable within 48 hours. Auditors report annually to the FCA.</td>
+</tr>
+<tr>
+<td>Firm failure</td>
+<td>Client money is pooled and distributed pro rata. FSCS covers investment claims up to £85,000.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="corporate-actions-and-registered-title">Corporate actions and registered title</h3>
+<p>The company's registrar keeps the share register. Entitlement to dividends and corporate actions goes to the holder on the register at the record date. Nominee holders rely on the custodian to notify them, take elections and pass on benefits.</p>
+<h3 id="stock-lending-and-prime-brokerage">Stock lending and prime brokerage</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mechanics</td>
+<td>The lender transfers legal title to the borrower, who must return equivalent securities. The borrower pays a fee and posts collateral worth more than the loan, marked to market daily.</td>
+</tr>
+<tr>
+<td>Lender's position</td>
+<td>Keeps economic exposure and receives manufactured dividends. Loses the vote unless the stock is recalled. Earns fee income.</td>
+</tr>
+<tr>
+<td>Why borrow</td>
+<td>To cover short sales, avoid settlement failure, support market making and arbitrage.</td>
+</tr>
+<tr>
+<td>Risks</td>
+<td>Borrower default and collateral shortfall.</td>
+</tr>
+<tr>
+<td>Tax and documents</td>
+<td>Exempt from SDRT. Documented under the Global Master Securities Lending Agreement (ISLA).</td>
+</tr>
+<tr>
+<td>In CREST</td>
+<td>Stock loans and returns settle as specific transaction types, with collateral delivered through delivery by value (DBV).</td>
+</tr>
+<tr>
+<td>Prime brokerage</td>
+<td>A bundle of services for hedge funds: stock lending, financing and leverage, clearing, custody, reporting and capital introduction. Rehypothecation of the fund's assets is a key risk.</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="clearing-and-central-counterparties">Clearing and central counterparties</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Clearing</td>
+<td>The stage between trade and settlement: matching, confirming and netting obligations and managing counterparty risk.</td>
+</tr>
+<tr>
+<td>Novation</td>
+<td>The central counterparty (CCP) becomes buyer to every seller and seller to every buyer.</td>
+</tr>
+<tr>
+<td>Benefits</td>
+<td>Removes bilateral counterparty risk, allows multilateral netting, preserves anonymity.</td>
+</tr>
+<tr>
+<td>Protections</td>
+<td>Initial margin, variation margin, default fund contributions from clearing members, the CCP's own capital.</td>
+</tr>
+<tr>
+<td>UK CCPs</td>
+<td>LCH, ICE Clear Europe, LME Clear. Supervised by the Bank of England.</td>
+</tr>
+<tr>
+<td>OTC derivatives</td>
+<td>Standardised contracts must be cleared through a CCP and reported to a trade repository (EMIR).</td>
+</tr>
+</tbody>
+</table></div>
+<section class="callout"><h3>Test this section</h3><p>Practice questions from both papers with instant feedback.</p><div class="row"><a class="btn" href="exams.html?block=settlement">Settlement and custody (8 questions)</a></div></section>
+<label class="done"><input type="checkbox" data-done="settlement"> I have studied this section</label>
+<div class="pager"><a href="dealing.html">&larr; LO3 Dealing</a><a href="behaviour.html">LO5 Market behaviour &rarr;</a></div>
+</article>
+</div>
+</main>
+<footer>Independent study notes for the CII J12 2026/27 syllabus. Not CII material. Progress is saved in this browser only.</footer>
+<script src="assets/app.js"></script>
+
+</body>
+</html>
