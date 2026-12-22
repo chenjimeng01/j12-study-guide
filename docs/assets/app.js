@@ -26,6 +26,18 @@ window.J12 = (function () {
     return a.reduce(function (m, x) { return x.score > m.score ? x : m; });
   }
 
+  // Sticky offsets follow the real header height; the menu closes when leaving it.
+  var top = document.querySelector('.top');
+  function hdr() {
+    if (top) document.documentElement.style.setProperty('--hdr', top.offsetHeight + 'px');
+  }
+  hdr();
+  window.addEventListener('resize', hdr);
+  window.addEventListener('load', hdr);
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest || !e.target.closest('.top')) document.body.classList.remove('navopen');
+  });
+
   // "I have studied this section" checkboxes
   var done = get('done', {});
   Array.prototype.forEach.call(document.querySelectorAll('[data-done]'), function (box) {
