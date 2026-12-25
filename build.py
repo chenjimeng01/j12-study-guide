@@ -65,7 +65,8 @@ def parse_paper(body, answers):
             cur = {"n": n, "q": mq.group(2).strip(), "o": [], "a": answers[n][0], "why": answers[n][1]}
             if case and n >= 61:
                 cur["case"] = case
-                cur["caseHtml"] = md("\n".join(case_md).strip())
+                cur["caseHtml"] = (md("\n".join(case_md).strip())
+                                   .replace("<table>", '<div class="tw"><table>').replace("</table>", "</table></div>"))
             qs.append(cur)
         elif mo and cur:
             cur["o"].append(mo.group(2).strip())
@@ -78,6 +79,10 @@ def parse_paper(body, answers):
         q["block"] = next(b[0] for b in BLOCKS if b[2] <= q["n"] <= b[3])
     assert [q["n"] for q in qs] == list(range(1, 76))
     return qs
+
+# Bump this when the mock questions are replaced. Attempts saved in a browser on the old papers
+# then stay in the history, marked as an earlier edition, but are not resumed or counted as a best score.
+PAPERS_EDITION = 2
 
 ans_body = sections[11][1]
 exams = {
@@ -96,7 +101,7 @@ def table_rows(text, heading):
     rows = []
     for ln in seg.split("\n"):
         if ln.startswith("|") and not re.match(r"\|\s*-", ln):
-            rows.append([c.strip() for c in ln.strip().strip("|").split("|")])
+            rows.append([c.strip().replace("\\[", "[").replace("\\]", "]") for c in ln.strip().strip("|").split("|")])
     return rows[1:]
 
 strip_links = lambda s: re.sub(r"\s*\(?\[([^\]]+)\]\([^)]+\)\)?", "", s).strip()
@@ -107,7 +112,7 @@ for deck, items in decks.items():
         cards.append({"deck": deck, "f": f, "b": b})
 s8 = sections[8][1]
 for area, measure, formula in table_rows(s8, "### Formulas on one page"):
-    cards.append({"deck": "Formulas", "f": f"{measure} ({area.lower()})", "b": formula})
+    cards.append({"deck": "Formulas", "f": f"{measure} ({area if area[:2].isupper() else area.lower()})", "b": formula})
 for item, fig in table_rows(s8, "### Tax table figures you will be given (2026/27)"):
     cards.append({"deck": "Figures", "f": item + " (2026/27)", "b": fig})
 for item, fig in table_rows(s8, "### Figures not in the tax tables"):
@@ -134,7 +139,7 @@ def page(fname, title, body, scripts=""):
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body data-edition="{PAPERS_EDITION}">
 <header class="top">
   <a class="brand" href="index.html">J12 <span>Securities advice and dealing</span></a>
   <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('navopen')">Menu</button>

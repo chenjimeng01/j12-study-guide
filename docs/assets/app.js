@@ -20,8 +20,19 @@ window.J12 = (function () {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+  // The mock papers have an edition number (set in build.py). Attempts saved on an earlier edition stay in
+  // the history, marked as such, but an unfinished one is dropped and none counts as a best score.
+  var EDITION = +(document.body.getAttribute('data-edition') || 1);
+  if (get('edition', 1) !== EDITION) {
+    del('run');
+    set('attempts', get('attempts', []).map(function (a) {
+      if (!a.old) { a.old = true; a.label += ' (earlier edition)'; }
+      return a;
+    }));
+    set('edition', EDITION);
+  }
   function best(paper) {
-    var a = get('attempts', []).filter(function (x) { return x.paper === paper && x.total === 75; });
+    var a = get('attempts', []).filter(function (x) { return x.paper === paper && x.total === 75 && !x.old; });
     if (!a.length) return null;
     return a.reduce(function (m, x) { return x.score > m.score ? x : m; });
   }

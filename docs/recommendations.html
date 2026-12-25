@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body data-edition="2">
 <header class="top">
   <a class="brand" href="index.html">J12 <span>Securities advice and dealing</span></a>
   <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('navopen')">Menu</button>
@@ -111,7 +111,7 @@
 <tbody>
 <tr>
 <td>Bond</td>
-<td>Duration, credit quality, government or corporate, conventional or index-linked. Structures: ladder (even maturities), barbell (short and long), bullet (one maturity).</td>
+<td>Duration, credit quality, government or corporate, conventional or index-linked. Structures: ladder (spread evenly across maturities), barbell (short and long maturities with nothing in between), bullet (all around one maturity).</td>
 </tr>
 <tr>
 <td>Equity</td>
@@ -128,6 +128,10 @@
 <tr>
 <td>Rebalancing</td>
 <td>Restores target weights by selling outperformers and buying laggards. Under an advisory mandate each trade needs the client's agreement. A discretionary manager can act without asking.</td>
+</tr>
+<tr>
+<td>Equal weighting</td>
+<td>Target for each holding = portfolio value ÷ number of holdings. £360,000 across 30 shares is £12,000 each, so a holding that has grown to £15,000 is cut by £3,000.</td>
 </tr>
 </tbody>
 </table></div>
@@ -162,6 +166,11 @@
 <td>4% + 1.2 × (9% − 4%) = 10%</td>
 </tr>
 <tr>
+<td>Market return implied by CAPM</td>
+<td>Risk-free rate + (expected return − risk-free rate) ÷ beta</td>
+<td>Expected 10%, beta 1.2, risk-free 4%: 4% + 6% ÷ 1.2 = 9%. A share with a beta of 1 is expected to return exactly the market return</td>
+</tr>
+<tr>
 <td>Alpha</td>
 <td>Actual return − CAPM expected return</td>
 <td>11.5% − 10% = +1.5%</td>
@@ -172,9 +181,19 @@
 <td>(10% − 4%) ÷ 12% = 0.5</td>
 </tr>
 <tr>
+<td>Standard deviation from a Sharpe ratio</td>
+<td>(Portfolio return − risk-free rate) ÷ Sharpe ratio</td>
+<td>Return 10%, risk-free 4%, Sharpe 0.5: 12%</td>
+</tr>
+<tr>
 <td>Information ratio</td>
 <td>(Portfolio return − benchmark return) ÷ tracking error</td>
 <td></td>
+</tr>
+<tr>
+<td>Correlation</td>
+<td>Covariance ÷ (standard deviation of A × standard deviation of B)</td>
+<td>Runs from −1 to +1. Covariance shows the direction two assets move in. Correlation also shows how strongly</td>
 </tr>
 <tr>
 <td>Future value</td>
@@ -235,35 +254,51 @@
 <tbody>
 <tr>
 <td>ISA</td>
-<td>£20,000 annual subscription. Income and gains tax-free.</td>
+<td>£20,000 annual subscription. Income and gains tax-free. AIM shares, investment trusts, gilts and corporate bonds can all be held.</td>
+</tr>
+<tr>
+<td>Moving shares into an ISA</td>
+<td>Shares held directly cannot be transferred in as they stand. They must be sold and bought back inside the ISA ('bed and ISA'). The sale is a disposal for CGT and the repurchase costs commission and SDRT.</td>
 </tr>
 <tr>
 <td>Dividend income</td>
-<td>£500 allowance, then 10.75%, 35.75%, 39.35%.</td>
+<td>£500 allowance, then 10.75%, 35.75%, 39.35%. The allowance uses up part of the tax band it falls in.</td>
 </tr>
 <tr>
 <td>Savings income</td>
-<td>Personal savings allowance £1,000 basic, £500 higher, nil additional. Starting rate band £5,000.</td>
+<td>Personal savings allowance £1,000 basic, £500 higher, nil additional. Starting rate band £5,000. Gilt and corporate bond interest is savings income.</td>
 </tr>
 <tr>
 <td>CGT</td>
-<td>£3,000 exempt amount. 18% within the basic rate band, 24% above. Spouse transfers at no gain, no loss. Losses can be carried forward.</td>
+<td>£3,000 exempt amount. 18% within the basic rate band, 24% above. Spouse transfers at no gain, no loss.</td>
+</tr>
+<tr>
+<td>CGT losses</td>
+<td>Losses of the same tax year are set against gains first, even if that wastes the exempt amount. Losses brought forward are used only to bring gains down to the exempt amount. Unused losses are carried forward without time limit.</td>
 </tr>
 <tr>
 <td>CGT-exempt assets</td>
-<td>Gilts, qualifying corporate bonds, ISAs, VCT shares.</td>
+<td>Gilts, qualifying corporate bonds, ISAs, VCT shares. A loss on any of them is not allowable.</td>
+</tr>
+<tr>
+<td>Bed and breakfasting</td>
+<td>Shares bought back within 30 days are matched with the sale, so the gain or loss on the old holding is not realised.</td>
 </tr>
 <tr>
 <td>AIM shares</td>
-<td>No stamp duty. IHT business relief at 50% after two years.</td>
+<td>No stamp duty. IHT business relief at 50% after two years. No CGT deferral for reinvesting a gain in them.</td>
+</tr>
+<tr>
+<td>VCT and EIS</td>
+<td>VCT: 20% income tax relief on new shares held for five years. EIS: 30% on up to £1m a year (£2m if the excess is in knowledge-intensive companies), shares held three years, and gains can be deferred. Neither figure is in the tax tables.</td>
 </tr>
 <tr>
 <td>Dealing costs</td>
-<td>Commission, bid-offer spread, SDRT 0.5%, PTM levy £1.50 over £10,000, custody or platform fee, FX charges.</td>
+<td>Commission, bid-offer spread, SDRT 0.5%, PTM levy £1.50 over £10,000, custody or platform fee, FX charges. Commission and SDRT form part of the cost for CGT.</td>
 </tr>
 <tr>
 <td>VAT</td>
-<td>Execution-only dealing commission is exempt. Discretionary management fees carry VAT at 20%.</td>
+<td>Execution-only dealing commission is exempt. Discretionary management fees carry VAT at 20%. Management fees and the VAT on them are not allowable costs for CGT.</td>
 </tr>
 </tbody>
 </table></div>
@@ -315,7 +350,7 @@
 </tr>
 </tbody>
 </table></div>
-<p><strong>Dividend tax.</strong> Salary £48,000 and dividends £6,000.</p>
+<p><strong>Dividend tax.</strong> Salary £48,270 and dividends £6,000.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -327,13 +362,13 @@
 <tbody>
 <tr>
 <td>Taxable salary</td>
-<td>£48,000 − £12,570</td>
-<td>£35,430</td>
+<td>£48,270 − £12,570</td>
+<td>£35,700</td>
 </tr>
 <tr>
 <td>Basic rate band left</td>
-<td>£37,700 − £35,430</td>
-<td>£2,270</td>
+<td>£37,700 − £35,700</td>
+<td>£2,000</td>
 </tr>
 <tr>
 <td>Dividend allowance</td>
@@ -342,18 +377,121 @@
 </tr>
 <tr>
 <td>Basic rate dividends</td>
-<td>£1,770 × 10.75%</td>
-<td>£190.28</td>
+<td>£1,500 × 10.75%</td>
+<td>£161.25</td>
 </tr>
 <tr>
 <td>Higher rate dividends</td>
-<td>£3,730 × 35.75%</td>
-<td>£1,333.48</td>
+<td>£4,000 × 35.75%</td>
+<td>£1,430.00</td>
 </tr>
 <tr>
 <td>Tax on dividends</td>
 <td></td>
-<td>£1,523.76</td>
+<td>£1,591.25</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the client already pays higher rate tax on earnings, the sum is one line: (dividends − £500) × 35.75%. For an additional rate taxpayer use 39.35%.</p>
+<p><strong>CGT with losses.</strong> A higher rate taxpayer sells share A for a gain of £21,000 and share B for a loss of £4,000 in the same tax year, and has £5,000 of losses brought forward. A gilt sold in the year made a gain of £2,500.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Working</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Net gains of the year</td>
+<td>£21,000 − £4,000. The gilt gain is exempt and ignored</td>
+<td>£17,000</td>
+</tr>
+<tr>
+<td>Less losses brought forward</td>
+<td>£5,000</td>
+<td>£12,000</td>
+</tr>
+<tr>
+<td>Less exempt amount</td>
+<td>£3,000</td>
+<td>£9,000 taxable</td>
+</tr>
+<tr>
+<td>CGT at 24%</td>
+<td>£9,000 × 24%</td>
+<td>£2,160</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Gilt held to redemption.</strong> A client buys £40,000 nominal of a 1½% gilt at £92 with exactly five years to run.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>Working</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cost</td>
+<td>£40,000 × 92 ÷ 100</td>
+<td>£36,800</td>
+</tr>
+<tr>
+<td>Interest to redemption</td>
+<td>£40,000 × 1.5% × 5 years, taxed as savings income</td>
+<td>£3,000</td>
+</tr>
+<tr>
+<td>Gain at redemption</td>
+<td>£40,000 − £36,800, free of CGT</td>
+<td>£3,200</td>
+</tr>
+<tr>
+<td>Running yield</td>
+<td>1.5 ÷ 92</td>
+<td>1.63%</td>
+</tr>
+<tr>
+<td>Simplified redemption yield</td>
+<td>1.63% + (8 ÷ 5) ÷ 92</td>
+<td>3.37%</td>
+</tr>
+</tbody>
+</table></div>
+<p>Low-coupon gilts bought below par suit higher and additional rate taxpayers, because most of the return is a tax-free gain.</p>
+<p><strong>Reading risk figures backwards.</strong> A fund returned 9% with a beta of 1.25, an alpha of +1% and a Sharpe ratio of 0.5. The risk-free rate is 3%.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Question</th>
+<th>Working</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard deviation</td>
+<td>(9% − 3%) ÷ 0.5</td>
+<td>12%</td>
+</tr>
+<tr>
+<td>CAPM expected return</td>
+<td>9% − 1% alpha</td>
+<td>8%</td>
+</tr>
+<tr>
+<td>Market return</td>
+<td>3% + (8% − 3%) ÷ 1.25</td>
+<td>7%</td>
+</tr>
+<tr>
+<td>Range for two years in three</td>
+<td>9% ± 12%</td>
+<td>−3% to +21%</td>
 </tr>
 </tbody>
 </table></div>
@@ -393,6 +531,9 @@
 <li>Read the five questions before the scenario, then mark the facts each one needs.</li>
 <li>Typical question set: one tax calculation, one ratio or CAPM comparison, one product feature, one macro or risk point, one regulatory or process point.</li>
 <li>Check whether the question wants the gain, the taxable gain or the tax. Distractors are built on each.</li>
+<li>The scenario gives the client's tax position in words ('a higher-rate taxpayer'). Use the matching rate from the tax tables and do not rebuild the income tax computation unless income figures are given.</li>
+<li>Some facts in the scenario are there to mislead. A gilt or qualifying corporate bond in a list of disposals is exempt, an AIM purchase carries no SDRT, and a trade under £10,000 carries no PTM levy.</li>
+<li>The specimen case studies have covered: rebalancing to equal weights, physical gold against mining shares, costs of a set of trades, AIM and inheritance tax, CGT across gains and losses, the range of returns from a standard deviation, the effect of quantitative easing on gilts, income from a gilt held to redemption, market return implied by CAPM, P/E ratios, dividend cover and yield, investment trust discounts, DRIP against scrip, rights issues, ISAs and VCTs.</li>
 </ul>
 <section class="callout"><h3>Test this section</h3><p>Practice questions from both papers with instant feedback.</p><div class="row"><a class="btn" href="exams.html?block=cases">Case studies (30 questions)</a></div></section>
 <label class="done"><input type="checkbox" data-done="recommendations"> I have studied this section</label>

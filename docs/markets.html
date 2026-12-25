@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body data-edition="2">
 <header class="top">
   <a class="brand" href="index.html">J12 <span>Securities advice and dealing</span></a>
   <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('navopen')">Menu</button>
@@ -100,7 +100,7 @@
 <tbody>
 <tr>
 <td>Limit</td>
-<td>Specified size and price. Any unfilled part stays on the book until filled, cancelled or expired.</td>
+<td>Specified size and price. Any unfilled part stays on the book until filled, cancelled or expired. A limit order can stay on SETS for up to 90 calendar days.</td>
 </tr>
 <tr>
 <td>Market (at best)</td>
@@ -108,7 +108,7 @@
 </tr>
 <tr>
 <td>Execute and eliminate</td>
-<td>Executes as much as possible immediately at or better than a stated price. The rest is cancelled.</td>
+<td>Executes as much as possible immediately at or better than a stated price. The rest is cancelled, so a partial fill is possible.</td>
 </tr>
 <tr>
 <td>Fill or kill</td>
@@ -124,6 +124,34 @@
 </tr>
 </tbody>
 </table></div>
+<p>Worked through: the best offers on the book are 30,000 shares at 150p and 20,000 at 151p.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Order to buy 50,000 with a limit of 150p</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Limit</td>
+<td>Buys 30,000 at 150p. The other 20,000 sit on the book as a bid at 150p.</td>
+</tr>
+<tr>
+<td>Execute and eliminate</td>
+<td>Buys 30,000 at 150p. The other 20,000 are cancelled.</td>
+</tr>
+<tr>
+<td>Fill or kill</td>
+<td>Nothing trades, because the whole 50,000 cannot be filled at 150p or better. The order is cancelled.</td>
+</tr>
+<tr>
+<td>Market (at best)</td>
+<td>No limit applies: buys 30,000 at 150p and 20,000 at 151p.</td>
+</tr>
+</tbody>
+</table></div>
+<p>If the limit were 149p, the execute and eliminate order would buy nothing and be cancelled in full.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -171,15 +199,15 @@
 </tr>
 <tr>
 <td>Gilt-edged market makers (GEMMs)</td>
-<td>Primary dealers. Must make continuous two-way prices in gilts and take part in auctions. Deal direct with the DMO.</td>
+<td>Primary dealers. Must make continuous two-way prices in gilts and take part in auctions. Deal direct with the DMO. Only GEMMs can send competitive auction bids direct to the DMO, so a pension fund or other investor bids through a GEMM.</td>
 </tr>
 <tr>
 <td>Inter-dealer brokers</td>
-<td>Let GEMMs unwind positions with each other anonymously.</td>
+<td>Let GEMMs unwind positions with each other anonymously. Only GEMMs have access to them.</td>
 </tr>
 <tr>
 <td>Conventional gilt auction</td>
-<td>Multiple price. Competitive bids are filled from the highest price down and each successful bidder pays the price it bid. Non-competitive bids receive the average accepted price.</td>
+<td>Multiple price. Competitive bids are filled from the highest price down and each successful bidder pays the price it bid. Bids at the lowest accepted price may be only partly filled. Non-competitive bids receive the average accepted price. Private investors in the DMO's approved group can make small non-competitive bids.</td>
 </tr>
 <tr>
 <td>Index-linked gilt auction</td>
@@ -195,6 +223,7 @@
 </tr>
 </tbody>
 </table></div>
+<p>Auction example: after the higher bids have been filled, £1,200m of a conventional gilt is left. Bidder X wants £600m at £99.60, Y wants £400m at £99.55 and Z wants £500m at £99.50. X and Y are filled in full at their own prices. Only £200m is left for Z, who receives that amount at £99.50. A bid below £99.50 gets nothing.</p>
 <h3 id="trading-venues-under-mifid-ii">Trading venues under MiFID II</h3>
 <div class="tw"><table>
 <thead>
@@ -212,7 +241,7 @@
 </tr>
 <tr>
 <td>Multilateral trading facility (MTF)</td>
-<td>Multilateral, non-discretionary rules, run by a firm or market operator</td>
+<td>Multilateral, non-discretionary rules, run by a firm or market operator. Trading on the share MTFs is typically a very large number of trades of small individual value</td>
 <td>AIM, Turquoise, Cboe Europe, Aquis</td>
 </tr>
 <tr>
@@ -227,8 +256,13 @@
 </tr>
 <tr>
 <td>Dark pool</td>
-<td>Venue or facility with no pre-trade transparency. Hides large orders to limit market impact. Trades are still reported after execution</td>
+<td>Venue or facility with no pre-trade transparency. Lets institutional investors trade large orders anonymously to limit market impact. Trades are still reported after execution</td>
 <td>Operated by banks and exchanges</td>
+</tr>
+<tr>
+<td>PISCES</td>
+<td>Private Intermittent Securities and Capital Exchange System. A new type of platform where shares in private companies trade in occasional windows. Runs in a regulatory sandbox until 2030. No stamp duty or SDRT</td>
+<td>The LSE's Private Securities Market was the first approved operator, in August 2025</td>
 </tr>
 </tbody>
 </table></div>
@@ -247,13 +281,13 @@
 <tr>
 <td>US</td>
 <td>NYSE, Nasdaq</td>
-<td>NYSE is an auction market with designated market makers. Nasdaq is an electronic dealer market. T+1</td>
+<td>NYSE is a continuous auction market in which each share has a designated market maker. Nasdaq is an electronic, quote-driven dealer market. T+1</td>
 <td>SEC</td>
 </tr>
 <tr>
 <td>Japan</td>
 <td>Tokyo Stock Exchange (Prime, Standard, Growth)</td>
-<td>Order-driven. T+2</td>
+<td>Order-driven continuous auction with no market makers. T+2</td>
 <td>Financial Services Agency</td>
 </tr>
 <tr>
@@ -292,15 +326,15 @@
 </tr>
 <tr>
 <td>Secondary market</td>
-<td>Existing securities are traded between investors. Gives liquidity and price discovery.</td>
-</tr>
-<tr>
-<td>Dual listing</td>
-<td>One company's shares admitted to two exchanges.</td>
+<td>Existing securities are traded between investors. Gives liquidity and price discovery. Without it investors would be reluctant to subscribe for new issues in the primary market, because they could not sell afterwards.</td>
 </tr>
 <tr>
 <td>Dual-listed company</td>
-<td>Two separate legal entities with separate listings that operate as one business under an equalisation agreement.</td>
+<td>Two corporations with separate legal identities and separate listings that work as one business under a group structure and an equalisation agreement. The share price is set separately in each market. This is what the exam means by a dual listing.</td>
+</tr>
+<tr>
+<td>Cross-listing (secondary listing)</td>
+<td>One company has its shares admitted to trading on a second exchange as well as its home exchange. There is only one company.</td>
 </tr>
 <tr>
 <td>Two-stage admission</td>
@@ -330,7 +364,7 @@
 </tr>
 <tr>
 <td>Documents and advisers</td>
-<td>FCA-approved prospectus. A sponsor is required.</td>
+<td>FCA-approved prospectus. A sponsor is required. The sponsor's fundamental role is to make sure the company is suitable for listing and to confirm to the FCA that the rules have been met.</td>
 </tr>
 <tr>
 <td>Track record</td>
@@ -348,7 +382,7 @@
 <tbody>
 <tr>
 <td>Offer for sale</td>
-<td>Shares sold to the public through an issuing house, at a fixed price or by tender.</td>
+<td>Shares sold to the public through an issuing house, at a fixed price or by tender. The most common way to issue new shares to the public.</td>
 </tr>
 <tr>
 <td>Offer for subscription</td>
@@ -427,7 +461,7 @@
 </tr>
 <tr>
 <td>Financial Reporting Council</td>
-<td>UK Corporate Governance Code (comply or explain) and Stewardship Code.</td>
+<td>UK Corporate Governance Code (comply or explain) and Stewardship Code. Under the Code directors should stand for re-election every year. The 2025/26 specimen paper words this as the directors of FTSE 350 companies.</td>
 </tr>
 <tr>
 <td>Competition and Markets Authority</td>

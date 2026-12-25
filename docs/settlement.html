@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body data-edition="2">
 <header class="top">
   <a class="brand" href="index.html">J12 <span>Securities advice and dealing</span></a>
   <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('navopen')">Menu</button>
@@ -39,11 +39,11 @@
 </tr>
 <tr>
 <td>Legal title</td>
-<td>Passes at the moment of settlement in CREST. The CREST record is the legal register for uncertificated UK shares (electronic transfer of title).</td>
+<td>Passes when the Operator register, kept by CREST, is updated at settlement. This is electronic transfer of title. The issuer's own record, kept by the registrar, is updated afterwards and does not decide who owns uncertificated shares.</td>
 </tr>
 <tr>
 <td>Settlement cycle</td>
-<td>T+2 for shares and corporate bonds. T+1 for gilts. The UK moves to T+1 for shares on 11 October 2027, as does the EU. The US has been T+1 since May 2024.</td>
+<td>T+2 for shares and corporate bonds, including overseas shares dealt on the LSE. T+1 for gilts. The UK moves to T+1 for shares on 11 October 2027, as does the EU. The US has been T+1 since May 2024.</td>
 </tr>
 <tr>
 <td>Membership</td>
@@ -81,7 +81,7 @@
 <tr>
 <td>Stamp duty reserve tax (SDRT)</td>
 <td>0.5%</td>
-<td>Electronic (paperless) purchases of UK shares. Paid by the buyer, collected through CREST</td>
+<td>Electronic (paperless) purchases of UK shares, including investment trust and REIT shares. Paid by the buyer only, collected through CREST</td>
 <td>To the nearest penny</td>
 </tr>
 <tr>
@@ -133,6 +133,16 @@
 <td>Sell £40,000 of a FTSE 250 share</td>
 <td>No SDRT on sales. PTM levy applies</td>
 <td>£1.50</td>
+</tr>
+<tr>
+<td>Buy £30,000 of an investment trust, £10,000 of an AIM share and £20,000 of a corporate bond</td>
+<td>Only the investment trust is chargeable: 30,000 × 0.5%</td>
+<td>£150.00 SDRT + £1.50 PTM levy on the investment trust</td>
+</tr>
+<tr>
+<td>Buy £9,000 of each of three FTSE 100 shares</td>
+<td>27,000 × 0.5%. Each trade is under £10,000, so no PTM levy</td>
+<td>£135.00 SDRT</td>
 </tr>
 </tbody>
 </table></div>

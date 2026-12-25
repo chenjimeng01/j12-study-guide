@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
+<body data-edition="2">
 <header class="top">
   <a class="brand" href="index.html">J12 <span>Securities advice and dealing</span></a>
   <button class="menu" aria-label="Menu" onclick="document.body.classList.toggle('navopen')">Menu</button>
@@ -40,7 +40,11 @@
 </tr>
 <tr>
 <td>Price quote</td>
-<td>Clean price per £100 nominal. Buyer pays the dirty price: clean price plus accrued interest.</td>
+<td>Quoted and traded at the clean price per £100 nominal. Settled at the dirty price: clean price plus accrued interest.</td>
+</tr>
+<tr>
+<td>Buying with a cash sum</td>
+<td>Nominal bought = cash ÷ clean price × 100. Coupons are paid on the nominal, not on the cash invested. £20,000 at a clean price of £80 buys £25,000 nominal, and a 2% coupon then pays £500 a year.</td>
 </tr>
 <tr>
 <td>Accrued interest</td>
@@ -107,7 +111,7 @@
 </tr>
 <tr>
 <td>Japan</td>
-<td>JGBs, including discount bills and zero coupon issues</td>
+<td>JGBs. Zero coupon issues (Treasury discount bills) mature in a year or less. Coupon bonds run from 2 to 40 years</td>
 <td>Semi-annual</td>
 <td>Very low yields, mostly domestically held.</td>
 </tr>
@@ -120,6 +124,11 @@
 </tbody>
 </table></div>
 <p>Sovereign bonds in the issuer's own currency carry the lowest credit risk in that market. Corporate bonds pay a spread over the equivalent government bond for credit and liquidity risk.</p>
+<ul>
+<li>A government can also issue bonds in a foreign currency. It cannot print that currency, so these carry more credit risk.</li>
+<li>US Treasury bills are issued at a discount and pay no coupon. Treasury notes and bonds pay coupons, and notes have shorter lives than bonds.</li>
+<li>A government that issues more bills and fewer bonds is taking a shorter-term approach to its borrowing.</li>
+</ul>
 <h4 id="corporate-debt">Corporate debt</h4>
 <div class="tw"><table>
 <thead>
@@ -143,7 +152,7 @@
 </tr>
 <tr>
 <td>Convertible</td>
-<td>Holder may convert into shares at a set ratio. Lower coupon than a straight bond. Conversion premium = (bond price ÷ conversion ratio − share price) ÷ share price.</td>
+<td>Holder may convert into shares at a set ratio. Lower coupon than a straight bond. Conversion premium = (bond price ÷ conversion ratio − share price) ÷ share price. If it is never converted it carries on as a conventional bond until redemption.</td>
 </tr>
 <tr>
 <td>Floating rate note (FRN)</td>
@@ -239,6 +248,10 @@
 <td>Longer maturity, lower coupon, lower yield.</td>
 </tr>
 <tr>
+<td>Comparing two bonds</td>
+<td>The one with the higher modified duration rises more when yields fall and falls more when yields rise.</td>
+</tr>
+<tr>
 <td>Convexity</td>
 <td>The price/yield line is curved. Duration alone understates a price rise and overstates a fall.</td>
 </tr>
@@ -268,6 +281,7 @@
 </tbody>
 </table></div>
 <p>A downgrade lowers the price and raises the yield and spread. A cut from BBB− to BB+ (a fallen angel) can force sales by funds restricted to investment grade.</p>
+<p>An upgrade does the opposite: the price rises, the bond becomes easier to trade and the issuer can pay a lower coupon on new bonds. Of two otherwise similar bonds, the lower-rated one trades at a lower price and so has the higher running yield.</p>
 <h4 id="ranking-on-liquidation">Ranking on liquidation</h4>
 <ol>
 <li>Holders of a fixed charge, paid from the charged asset</li>
@@ -301,11 +315,15 @@
 </tr>
 <tr>
 <td>Deferred</td>
-<td>No dividend until a date or profit level is reached. Often founders' shares.</td>
+<td>Rank last for dividends: nothing is paid until every other class has had its dividend, or until a set date or profit level is reached. Often founders' shares.</td>
+</tr>
+<tr>
+<td>Partly paid</td>
+<td>Only part of the issue price has been paid. The company can call for the balance at any time and whoever holds the shares then must pay it.</td>
 </tr>
 <tr>
 <td>Preference</td>
-<td>Fixed dividend paid before ordinary dividends, priority over ordinary shares on winding up, normally no vote unless the dividend is in arrears.</td>
+<td>Fixed dividend paid before ordinary dividends, priority over ordinary shares on winding up but behind all debt, including loan stock and debentures. No vote unless the articles give one, typically when the dividend is in arrears.</td>
 </tr>
 <tr>
 <td>Cumulative preference</td>
@@ -325,10 +343,11 @@
 </tr>
 <tr>
 <td>Bearer</td>
-<td>Owner is whoever holds the certificate, no register. UK companies can no longer issue them.</td>
+<td>Owner is whoever holds the certificate. There is no register, so title passes by handing it over and the company does not know who its holders are. UK companies can no longer issue them.</td>
 </tr>
 </tbody>
 </table></div>
+<p>A company can have several classes of ordinary share with different voting and dividend rights. The articles of association set out the rights of each class.</p>
 <h4 id="shareholder-thresholds">Shareholder thresholds</h4>
 <div class="tw"><table>
 <thead>
@@ -399,12 +418,16 @@
 </tr>
 <tr>
 <td>Notes</td>
-<td>One ADR can represent several shares or a fraction. Sponsored (with the company) or unsponsored. Holders vote through the depositary.</td>
+<td>One ADR can represent several shares or a fraction. Sponsored (with the company) or unsponsored. Lets a non-US company attract US investors.</td>
 <td>Gives access to international investors without a full foreign listing</td>
 </tr>
 </tbody>
 </table></div>
-<p>Transferring UK shares into a depositary receipt scheme attracts SDRT at 1.5%. Later trades in the receipt carry no SDRT.</p>
+<ul>
+<li>The depositary bank is the registered holder of the underlying shares. Receipt holders are paid dividends in the receipt's currency and vote through the depositary.</li>
+<li>Receipt holders cannot take up a rights issue. The depositary sells the rights and passes on the cash.</li>
+<li>Transferring existing UK shares into a depositary receipt scheme attracts SDRT at 1.5%. Later trades in the receipt carry no SDRT. Since 1 January 2024 the 1.5% charge has not applied to new shares issued into a scheme to raise capital.</li>
+</ul>
 <h4 id="indices">Indices</h4>
 <div class="tw"><table>
 <thead>
@@ -496,7 +519,7 @@
 <tr>
 <td>Price earnings (P/E)</td>
 <td>Share price ÷ EPS</td>
-<td>High P/E signals expected growth, or an expensive share. Compare within a sector.</td>
+<td>A high P/E means the market expects earnings to grow, or the share is expensive. Compare within a sector: sectors with better growth prospects trade on higher P/Es.</td>
 </tr>
 <tr>
 <td>PEG</td>
@@ -537,6 +560,11 @@
 <td>Return on equity</td>
 <td>Profit after tax ÷ shareholders' funds</td>
 <td></td>
+</tr>
+<tr>
+<td>Shareholders' funds</td>
+<td>Share capital + reserves</td>
+<td>Equal to net assets: total assets − total liabilities.</td>
 </tr>
 <tr>
 <td>Operating margin</td>
@@ -621,9 +649,9 @@
 <td>Free shares from reserves. No cash raised. Price falls pro rata, holding value unchanged.</td>
 </tr>
 <tr>
-<td>Share split</td>
+<td>Share split (subdivision)</td>
 <td>Mandatory</td>
-<td>Nominal value divided. More shares at a lower price.</td>
+<td>Nominal value divided. More shares at a lower price. Holding value unchanged.</td>
 </tr>
 <tr>
 <td>Consolidation</td>
@@ -631,14 +659,19 @@
 <td>Fewer shares at a higher nominal value and price.</td>
 </tr>
 <tr>
-<td>Dividend</td>
+<td>Cash dividend</td>
 <td>Mandatory</td>
-<td>Scrip dividend alternative or DRIP is a mandatory event with options.</td>
+<td>Paid to holders on the register at the record date.</td>
+</tr>
+<tr>
+<td>Dividend with a scrip alternative or DRIP</td>
+<td>Mandatory with options</td>
+<td>The dividend is paid whatever happens. The holder chooses cash or shares.</td>
 </tr>
 <tr>
 <td>Rights issue</td>
-<td>Voluntary</td>
-<td>New shares offered to existing holders pro rata at a discount. Raises cash.</td>
+<td>Mandatory with options</td>
+<td>New shares offered to existing holders in proportion to their holdings, at a discount. Raises cash. The issue goes ahead whatever the holder does, and the holder must choose how to respond.</td>
 </tr>
 <tr>
 <td>Open offer</td>
@@ -652,7 +685,40 @@
 </tr>
 </tbody>
 </table></div>
+<p>The three types: mandatory (no choice), mandatory with options (the event happens and the holder picks from choices, with a default if they do nothing) and voluntary (nothing happens unless the holder acts).</p>
 <p>Rights issue choices: take up in full, sell the rights nil paid, sell some to fund taking up the rest (tail swallowing), or do nothing, in which case the lapsed rights are sold and any premium is sent to the holder.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Scrip dividend</th>
+<th>Dividend reinvestment plan (DRIP)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shares come from</td>
+<td>New shares issued by the company</td>
+<td>Existing shares bought in the market with the cash dividend</td>
+</tr>
+<tr>
+<td>Costs</td>
+<td>None</td>
+<td>Dealing commission and SDRT</td>
+</tr>
+<tr>
+<td>Effect on the company</td>
+<td>Keeps the cash. Share count rises</td>
+<td>Pays out the cash. Share count unchanged</td>
+</tr>
+<tr>
+<td>Tax</td>
+<td>Taxed as dividend income on the cash equivalent</td>
+<td>The cash dividend is taxed as usual</td>
+</tr>
+</tbody>
+</table></div>
+<p>Neither has a tax advantage over the other, or over taking the cash.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -693,7 +759,7 @@
 <tbody>
 <tr>
 <td>Deposits</td>
-<td>Instant access, notice, fixed term. FSCS deposit limit £120,000 per person per authorised firm (£85,000 before 1 December 2025). FSCS investment limit £85,000.</td>
+<td>Instant access, notice, fixed term. FSCS deposit limit £120,000 per person per authorised firm (£85,000 before 1 December 2025). Each holder of a joint account gets the full limit. Temporary high balances are covered up to £1.4m for six months. FSCS investment limit £85,000.</td>
 </tr>
 <tr>
 <td>Treasury bills</td>
@@ -790,7 +856,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>A warrant differs from a traded call option because the company issues it and exercise creates new shares. Traded options are standardised exchange contracts written by other investors over existing shares.</p>
+<p>A warrant differs from a traded call option because the company issues it and exercise creates new shares. Traded options are standardised exchange contracts written by other investors over existing shares. Warrants are also normally issued for longer periods than options.</p>
 <div class="tw"><table>
 <thead>
 <tr>
@@ -848,6 +914,14 @@
 <td>None. Position runs until closed.</td>
 </tr>
 <tr>
+<td>Uses</td>
+<td>Speculation, or hedging. A short CFD offsets a fall in shares the investor owns without selling them, much as buying a put option does.</td>
+</tr>
+<tr>
+<td>Costs</td>
+<td>Spread, commission on share CFDs and overnight financing.</td>
+</tr>
+<tr>
 <td>Tax</td>
 <td>No stamp duty or SDRT. Gains subject to CGT and losses allowable. Spread bets are free of CGT and losses are not allowable.</td>
 </tr>
@@ -862,6 +936,7 @@
 </tbody>
 </table></div>
 <p>Example: buy 2,000 share CFDs at 500p with 20% margin. Exposure £10,000, margin £2,000. Price rises to 540p. Profit = 2,000 × 40p = £800, a 40% return on margin before financing costs.</p>
+<p>Starting from the deposit: exposure = deposit ÷ margin rate. A £6,000 deposit at 20% margin controls £30,000 of shares, which is 6,000 shares at 500p. A rise to 550p makes £3,000. A fall to 450p loses £3,000, half the deposit.</p>
 <h4 id="collective-investments">Collective investments</h4>
 <div class="tw"><table>
 <thead>
@@ -874,18 +949,18 @@
 <tbody>
 <tr>
 <td>Unit trust</td>
-<td>Trust. Manager and independent trustee. Open-ended</td>
-<td>Units created and cancelled on demand. Traditionally dual priced (offer and bid).</td>
+<td>Trust. Manager and independent trustee, who is the legal owner of the assets. Open-ended</td>
+<td>Units created and cancelled on demand. Can be single priced or dual priced (offer and bid).</td>
 </tr>
 <tr>
 <td>OEIC (ICVC)</td>
-<td>Company. Authorised corporate director and depositary. Open-ended</td>
-<td>Usually single priced, with a dilution levy or swing price to protect existing holders from large deals.</td>
+<td>Company. Authorised corporate director (ACD) and depositary, both required. Open-ended</td>
+<td>Usually single priced, at the mid-market value of the underlying investments, with a dilution levy or swing price to protect existing holders from large deals. Often an umbrella with several sub-funds.</td>
 </tr>
 <tr>
 <td>Investment trust</td>
 <td>Listed plc. Board of directors. Closed-ended</td>
-<td>Fixed number of shares, price set by supply and demand so trades at a discount or premium to NAV. Can borrow (gear). Approved trusts pay no tax on internal gains and may retain no more than 15% of income.</td>
+<td>Fixed number of shares, price set by supply and demand so trades at a discount or premium to NAV. Can gear by borrowing from a bank or issuing bonds. Approved trusts pay no tax on internal gains and may retain no more than 15% of income.</td>
 </tr>
 <tr>
 <td>REIT</td>
@@ -895,7 +970,7 @@
 <tr>
 <td>VCT</td>
 <td>Listed closed-ended company in small unquoted firms</td>
-<td>Income tax relief at 20% from 6 April 2026 (30% before) on up to £200,000 if held 5 years. Tax-free dividends and gains.</td>
+<td>Income tax relief at 20% from 6 April 2026 (30% before) on up to £200,000 a year of new shares subscribed for, if held 5 years. No income tax relief on shares bought second-hand in the market. Tax-free dividends and gains.</td>
 </tr>
 <tr>
 <td>Offshore fund</td>
@@ -941,7 +1016,8 @@
 </tr>
 </tbody>
 </table></div>
-<p>Discounts are managed through share buybacks, tender offers and continuation votes.</p>
+<p>Discounts are managed through share buybacks, tender offers and continuation votes. A buyback takes shares out of the market, which supports the price and narrows the discount.</p>
+<p>Always divide by NAV, not by the share price. NAV 250p and price 210p is a discount of 40 ÷ 250 = 16.0%. Dividing by the price gives 19.0%, which will be one of the wrong options.</p>
 <h4 id="split-capital-trusts-asset-cover-and-redemption-yields">Split capital trusts: asset cover and redemption yields</h4>
 <div class="tw"><table>
 <thead>
@@ -970,7 +1046,7 @@
 </tbody>
 </table></div>
 <ul>
-<li>Asset cover = assets available to the class ÷ its final redemption entitlement (including prior charges). Above 1 means covered at today's asset values.</li>
+<li>Asset cover = assets available to the class ÷ its final redemption entitlement (including prior charges). Above 1 means covered at today's asset values. Cover of 1.5 means the trust already has 50% more assets than it needs to repay the zeros at redemption, so assets could fall by a third (1 − 1 ÷ 1.5) and the zeros would still be repaid.</li>
 <li>Hurdle rate = annual growth in total assets needed to pay the class its redemption value. A negative hurdle rate means assets can fall and the class is still repaid in full.</li>
 <li>Gross redemption yield on a zero = annual compound return from today's price to its redemption value.</li>
 </ul>
@@ -989,7 +1065,7 @@
 </tr>
 <tr>
 <td>Passive</td>
-<td>Tracks an index. Methods: full replication, stratified sampling, optimisation (a statistical model picks a sample), synthetic (swaps).</td>
+<td>Tracks an index. Methods: full replication (holds every constituent at its index weight, so the lowest tracking error but the most dealing), stratified sampling, optimisation (a statistical model picks a sample) and synthetic (a swap counterparty pays the index return).</td>
 </tr>
 <tr>
 <td>Top-down</td>
@@ -1009,11 +1085,11 @@
 </tr>
 <tr>
 <td>GARP</td>
-<td>Growth at a reasonable price. Uses the PEG ratio.</td>
+<td>Growth at a reasonable price. Uses the PEG ratio. Used mainly by active growth managers who will not pay any price for growth.</td>
 </tr>
 <tr>
 <td>Momentum</td>
-<td>Buys recent winners, expecting trends to persist.</td>
+<td>Buys recent winners, expecting trends to persist. The opposite of a value manager, who buys what has fallen and looks cheap.</td>
 </tr>
 <tr>
 <td>Contrarian</td>
@@ -1042,7 +1118,7 @@
 <tr>
 <td>ETF</td>
 <td>Open-ended fund listed on an exchange, usually UCITS</td>
-<td>Trades all day close to NAV because authorised participants create and redeem units. Physical (holds the securities) or synthetic (swap with a counterparty, so counterparty risk). No stamp duty.</td>
+<td>Trades all day close to NAV because authorised participants create and redeem units. Physical (holds the securities, by full replication, sampling or optimisation) or synthetic (a swap counterparty pays the index return, so the fund does no rebalancing itself but takes counterparty risk). No stamp duty or SDRT.</td>
 </tr>
 <tr>
 <td>ETC</td>
@@ -1056,7 +1132,7 @@
 </tr>
 </tbody>
 </table></div>
-<p>A gold ETC tracks the metal price. Gold mining shares carry company, operational and equity market risk on top and are geared to the gold price.</p>
+<p>A gold ETC tracks the metal price. Gold mining shares carry company, operational and equity market risk on top and are geared to the gold price. A strike, a flood or a power cut at a mine hits the miner's shares but not a physically backed gold ETC.</p>
 <h4 id="life-assurance-investment-bonds">Life assurance investment bonds</h4>
 <div class="tw"><table>
 <thead>
@@ -1117,6 +1193,10 @@
 <td>Participation rate, cap, kick-out (autocall), barrier level.</td>
 </tr>
 <tr>
+<td>Barrier type</td>
+<td>American: watched throughout the term, so one close below the barrier at any time puts capital at risk. European: tested only at maturity, so a breach during the term does not matter if the index has recovered by the end.</td>
+</tr>
+<tr>
 <td>Unregulated collective investment schemes and other non-mainstream pooled investments</td>
 <td>Cannot be promoted to ordinary retail investors. Permitted audiences include certified high net worth and sophisticated investors and professional clients. Often no FSCS or FOS recourse.</td>
 </tr>
@@ -1162,6 +1242,8 @@
 </tbody>
 </table></div>
 <p>Pip example: buy £100,000 of GBP/USD at 1.2500, sell at 1.2540. Gain = 40 pips × $10 a pip = $400.</p>
+<p>Pips from two quotes: a position opened at one two-way quote is closed at a later one. Take the offer (higher figure) of the opening quote and the bid (lower figure) of the closing quote. Opened at 1.2710/1.2715 and closed at 1.2768/1.2773, the result is 1.2768 − 1.2715 = 53 pips. The 2026/27 specimen paper does exactly this with 1.6164/1.6169 and 1.6246/1.6252 and marks a profit of 77 pips as correct. The wrong options use the same side of both quotes or the two outside figures.</p>
+<p>Converting a sum: the client always gets the worse rate. With GBP/USD at 1.2500/1.2505, a client buying $50,000 gets only 1.2500 dollars per pound, so pays £40,000. A client selling $50,000 must give 1.2505 dollars per pound, so receives £39,984.01.</p>
 <h4 id="derivatives">Derivatives</h4>
 <div class="tw"><table>
 <thead>
@@ -1181,11 +1263,15 @@
 </tr>
 <tr>
 <td>Call option</td>
-<td>Right to buy. Holder pays a premium. Breakeven = strike + premium. Maximum loss for the holder is the premium. An uncovered writer has unlimited loss.</td>
+<td>Right to buy. Holder pays a premium and wants the price to rise. Breakeven = strike + premium. Maximum loss for the holder is the premium. An uncovered writer has unlimited loss.</td>
 </tr>
 <tr>
 <td>Put option</td>
-<td>Right to sell. Breakeven = strike − premium. Used as portfolio insurance (protective put).</td>
+<td>Right to sell. Holder wants the price to fall. Breakeven = strike − premium. Used as portfolio insurance (protective put).</td>
+</tr>
+<tr>
+<td>In the money</td>
+<td>A call is in the money when the share price is above the strike. A put is in the money when the share price is below the strike. Only in-the-money options have intrinsic value.</td>
 </tr>
 <tr>
 <td>American and European</td>
@@ -1267,6 +1353,7 @@
 <ul>
 <li>Regulation: cryptoasset firms must register with the FCA for anti-money laundering. Crypto promotions have been within the financial promotion regime since October 2023 (risk warnings, 24 hour cooling off, appropriateness test). Retail crypto derivatives are banned. Buying unregulated crypto carries no FSCS or FOS protection.</li>
 <li>Tax: individuals pay CGT on disposals, with share-style pooling. Mining and staking rewards can be taxed as income.</li>
+<li>A full FCA authorisation regime for cryptoasset firms starts on 25 October 2027. That is after this exam year, so it is not examinable.</li>
 </ul>
 <section class="callout"><h3>Test this section</h3><p>Practice questions from both papers with instant feedback.</p><div class="row"><a class="btn" href="exams.html?block=debt">Debt (24 questions)</a><a class="btn" href="exams.html?block=equities">Equities (16 questions)</a><a class="btn" href="exams.html?block=other">Other assets and products (38 questions)</a></div></section>
 <label class="done"><input type="checkbox" data-done="securities"> I have studied this section</label>
