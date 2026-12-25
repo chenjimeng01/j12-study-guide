@@ -15,7 +15,8 @@ J12 is 75 multiple choice questions in 2 hours, and 39 of them come from one lea
 | Options | Four (A to D), one best answer, no negative marking. Answer everything. |
 | Pass mark | Nominally 65%, so about 49 of 75. |
 | Pass rate | 79.14% in 2025. |
-| Law tested | English law and practice, tax year 2026/27. Clients are UK resident and domiciled unless told otherwise. |
+| Law tested | English law and practice, tax year 2026/27, and FCA and PRA rules. Assume every individual has long-term UK residence status unless told otherwise. |
+| New rules | Tax changes are examined from 1 September. Any other change is not examined until 3 months after it takes effect. |
 | Provided | Tax tables. You cannot bring your own. |
 | Calculator | Silent, non-programmable. Financial or scientific models are allowed if they meet that rule. |
 | Level | CII level 4, 20 credits, 70 notional study hours. |
@@ -30,6 +31,8 @@ J12 is 75 multiple choice questions in 2 hours, and 39 of them come from one lea
 | LO4 Clearing, settlement, custody | 4 | 5% | New: CREST, SDRT, CASS, stock lending, CCPs. |
 | LO5 Market behaviour | 5 | 7% | Macro is known. Disclosure thresholds and short selling are new. |
 | LO6 Recommendations (case studies) | 15 | 20% | Largely known from your DipPFS and CFP work. Practise speed on CGT, CAPM and ratio calculations. |
+
+The CII allows itself 2 questions either way on each learning outcome. The 2026/27 specimen paper has 41 questions on LO1, 7 on LO2, 3 on LO3, 3 on LO4 and 6 on LO5.
 
 ### Six-day plan
 
@@ -46,8 +49,41 @@ J12 is 75 multiple choice questions in 2 hours, and 39 of them come from one lea
 
 - First pass: answer every question you can do in under a minute. Flag calculations that need more.
 - Case studies carry 15 marks. Leave 30 minutes for them.
-- Calculation distractors are built from common slips: forgetting to halve a semi-annual coupon, using clean instead of dirty price, applying the annual exempt amount twice. Write the formula before you key numbers.
-- This guide is not the CII study text. If you have RevisionMate access, use its end-of-chapter questions and the official specimen paper in the exam guide as a third mock.
+- Most questions are a short scenario ending 'should be aware that', 'it can be deduced that' or 'this indicates that', followed by four statements. Three are wrong for a specific reason, so test each statement.
+- Numerical options are listed in ascending order. Negative words are printed in capitals (NOT, CANNOT). Qualifiers such as maximum, minimum, most, normally and usually are printed in bold.
+- Calculation distractors are built from common slips: forgetting to halve a semi-annual coupon, using clean instead of dirty price, dividing a premium by the wrong figure, forgetting the annual exempt amount. Write the formula before you key numbers.
+- This guide is not the CII study text. If you have RevisionMate access, use its end-of-chapter questions.
+- Sit the official specimen paper in the [2026/27 exam guide](https://media.umbraco.io/ciigroup-dxp/atzhke4k/j12_examination_guide_for_exams_from_1_september_2026_to_31_august_2027.pdf) as a third mock. The [2025/26 exam guide](https://media.umbraco.io/ciigroup-dxp/1semefv4/j12_examination_guide_for_exams_from_1_september_2025_to_31_august_2026.pdf) has a different specimen paper, which gives you a fourth. Its tax answers use 2025/26 rates, such as 33.75% on higher-rate dividends.
+
+### What the two official specimen papers test
+
+Every point below is tested in the 2026/27 or the 2025/26 specimen paper. Learn these first.
+
+| Area | Tested points |
+| --- | --- |
+| Gilts | Traded at the clean price and settled at the dirty price. Indexation lag of 8 months for issues before September 2005 and 3 months since. |
+| Bond maths | Simplified redemption yield. Interest on a holding bought for a cash sum, where you work out the nominal first. The bond with the higher modified duration moves more. |
+| Overseas bonds | A zero coupon Japanese government bond matures in a year or less. US Treasury bills are issued at a discount. Notes are shorter than bonds. Governments can borrow in a foreign currency. |
+| Corporate debt | A put option lowers the yield. Lower ratings mean higher running yields. PIBS become perpetual subordinated bonds on demutualisation. Secured creditors are paid first. Loan stock and debentures rank ahead of preference shares. |
+| Share classes | Bearer shares change hands without the company knowing. Deferred shares are paid last. Preference shares vote only if the articles say so. On partly paid shares the balance is payable on demand. |
+| Corporate actions | A rights issue is mandatory with options. Bonus issues and splits leave the value of a holding unchanged. Theoretical ex-rights price. DRIP against scrip dividend. |
+| Ratios | P/E, dividend cover, payout ratio, acid test, shareholders' funds, where trade receivables sit. |
+| Depositary receipts | Holders cannot take up rights issues. ADRs let non-US companies reach US investors. |
+| Warrants | Conversion premium, gearing ratio, the right to buy, a longer life than options. A covered put warrant is a right to sell. |
+| CFDs | No SDRT, no fixed expiry, profit from a margin deposit, hedging with a short position. |
+| Funds | OEICs are usually single priced at mid-market value and need an ACD and a depositary. Investment trust discounts and premiums are measured against NAV. Buybacks narrow a discount. REITs distribute 90%. Authorised funds pay no tax on gains. Zeros and asset cover. |
+| Styles and trackers | Contrarian, momentum, value, GARP. Full replication gives the lowest tracking error. Optimisation. Synthetic ETFs use swaps and a counterparty. |
+| Products | Onshore and offshore bonds both give rise to income tax, not CGT. Structured deposits are taxed as income, structured investments under CGT. A structured product is a zero coupon bond plus derivatives. |
+| FX and options | Profit or loss in pips. Call holders want a rise and put holders a fall. American and European exercise. |
+| Trading | Execute and eliminate, fill or kill, limit orders that stay on SETS for up to 90 days, SETS hours, order-driven matching. |
+| Venues | Dark pools, MTFs, OTC trades, dual-listed companies, primary and secondary markets. |
+| Gilt market | Only GEMMs bid competitively and use inter-dealer brokers. Auction stock is allotted from the highest bid down. |
+| Listing | Offer for sale is the most common IPO route. The sponsor confirms the company is suitable for listing. Directors are re-elected every year. |
+| Dealing | Front running, ethical walls, S&P 500 against Dow Jones weighting, New York and Tokyo trading systems. |
+| Settlement | Legal title passes when the Operator register is updated. SDRT sums that mix in AIM shares, bonds and ETFs. Stock lending. Nominees. Settlement days. |
+| Disclosure | 3% and each whole 1%, counted together with a spouse's holding. Insider dealing. Trade reporting. |
+| Analysis | Fundamental against technical. What a P/E gap between sectors implies. Volume confirms price moves. |
+| Case studies | CGT across several holdings, dividend tax, CAPM, alpha, beta, Sharpe ratio, standard deviation ranges, equal-weight rebalancing, ISAs, VCTs, AIM business relief, discretionary against advisory mandates. |
 
 ## 2. LO1: Securities, their features and risks (39 questions)
 
@@ -61,7 +97,8 @@ LO1 is over half the paper and splits into debt (12 questions), equities (8) and
 | --- | --- |
 | Issuer | Debt Management Office (DMO), an executive agency of HM Treasury. |
 | Coupon | Paid semi-annually. A 4% gilt pays £2 per £100 nominal every six months. |
-| Price quote | Clean price per £100 nominal. Buyer pays the dirty price: clean price plus accrued interest. |
+| Price quote | Quoted and traded at the clean price per £100 nominal. Settled at the dirty price: clean price plus accrued interest. |
+| Buying with a cash sum | Nominal bought = cash ÷ clean price × 100. Coupons are paid on the nominal, not on the cash invested. £20,000 at a clean price of £80 buys £25,000 nominal, and a 2% coupon then pays £500 a year. |
 | Accrued interest | Actual/actual day count. Accrued = half-year coupon × days since last coupon ÷ days in the coupon period. |
 | Ex-dividend | 7 business days before the coupon date. A buyer in the ex-dividend period does not get the next coupon, so accrued interest is negative (rebate interest, dirty price below clean). |
 | Settlement | T+1 through CREST. |
@@ -78,10 +115,14 @@ LO1 is over half the paper and splits into debt (12 questions), equities (8) and
 | US | Treasury bills (up to 1 year, discount, no coupon), notes (2 to 10 years), bonds (20 and 30 years), TIPS (inflation linked to CPI) | Semi-annual | Settle T+1. Deepest and most liquid government market. |
 | Germany | Bubills (up to 12 months), Schatz (2 years), Bobl (5 years), Bund (10 to 30 years) | Annual | Eurozone benchmark. |
 | France | BTF (bills), OAT (bonds) | Annual |  |
-| Japan | JGBs, including discount bills and zero coupon issues | Semi-annual | Very low yields, mostly domestically held. |
+| Japan | JGBs. Zero coupon issues (Treasury discount bills) mature in a year or less. Coupon bonds run from 2 to 40 years | Semi-annual | Very low yields, mostly domestically held. |
 | Eurobonds | Issued outside the domestic market of the currency of issue | Annual, paid gross | Bearer form, OTC traded, settle T+2 through Euroclear or Clearstream. Trade body is ICMA. |
 
 Sovereign bonds in the issuer's own currency carry the lowest credit risk in that market. Corporate bonds pay a spread over the equivalent government bond for credit and liquidity risk.
+
+- A government can also issue bonds in a foreign currency. It cannot print that currency, so these carry more credit risk.
+- US Treasury bills are issued at a discount and pay no coupon. Treasury notes and bonds pay coupons, and notes have shorter lives than bonds.
+- A government that issues more bills and fewer bonds is taking a shorter-term approach to its borrowing.
 
 #### Corporate debt
 
@@ -90,7 +131,7 @@ Sovereign bonds in the issuer's own currency carry the lowest credit risk in tha
 | Debenture | Secured. Fixed charge is over a specific asset. Floating charge is over general assets and crystallises on default. |
 | Unsecured loan stock | No security, so a higher coupon. Ranks with other unsecured creditors. |
 | Subordinated debt | Ranks behind other unsecured creditors. |
-| Convertible | Holder may convert into shares at a set ratio. Lower coupon than a straight bond. Conversion premium = (bond price ÷ conversion ratio − share price) ÷ share price. |
+| Convertible | Holder may convert into shares at a set ratio. Lower coupon than a straight bond. Conversion premium = (bond price ÷ conversion ratio − share price) ÷ share price. If it is never converted it carries on as a conventional bond until redemption. |
 | Floating rate note (FRN) | Coupon resets to a reference rate (SONIA) plus a margin. Price stays near par and duration is very low. |
 | Zero coupon | Issued at a discount, no coupon. All return comes at redemption, so Macaulay duration equals term to maturity. |
 | Callable | Issuer can redeem early, which it will do when rates fall. Investor demands a higher yield. |
@@ -122,6 +163,7 @@ Tax: interest on listed corporate bonds is paid gross and taxed as savings incom
 | Modified duration | Macaulay duration ÷ (1 + GRY). The % price change for a 1% change in yield. |
 | Price change | % change ≈ − modified duration × change in yield. |
 | Higher duration when | Longer maturity, lower coupon, lower yield. |
+| Comparing two bonds | The one with the higher modified duration rises more when yields fall and falls more when yields rise. |
 | Convexity | The price/yield line is curved. Duration alone understates a price rise and overstates a fall. |
 
 Example: modified duration 6.5, yields rise 0.5%. Price falls about 3.25%, so £94 becomes £94 × 0.9675 = £90.95.
@@ -134,6 +176,8 @@ Example: modified duration 6.5, yields rise 0.5%. Price falls about 3.25%, so £
 | Sub-investment grade (high yield, junk) | BB, B, CCC, CC, C, D | Ba, B, Caa, Ca, C |
 
 A downgrade lowers the price and raises the yield and spread. A cut from BBB− to BB+ (a fallen angel) can force sales by funds restricted to investment grade.
+
+An upgrade does the opposite: the price rises, the bond becomes easier to trade and the issuer can pay a lower coupon on new bonds. Of two otherwise similar bonds, the lower-rated one trades at a lower price and so has the higher running yield.
 
 #### Ranking on liquidation
 
@@ -158,13 +202,16 @@ Interest rate, credit or default, inflation, liquidity, reinvestment, call, curr
 | --- | --- |
 | Ordinary | Vote, variable dividend, residual claim on assets, pre-emption rights on new issues for cash. |
 | Non-voting ('A') | Ordinary rights without the vote. Usually trade at a discount to voting shares. |
-| Deferred | No dividend until a date or profit level is reached. Often founders' shares. |
-| Preference | Fixed dividend paid before ordinary dividends, priority over ordinary shares on winding up, normally no vote unless the dividend is in arrears. |
+| Deferred | Rank last for dividends: nothing is paid until every other class has had its dividend, or until a set date or profit level is reached. Often founders' shares. |
+| Partly paid | Only part of the issue price has been paid. The company can call for the balance at any time and whoever holds the shares then must pay it. |
+| Preference | Fixed dividend paid before ordinary dividends, priority over ordinary shares on winding up but behind all debt, including loan stock and debentures. No vote unless the articles give one, typically when the dividend is in arrears. |
 | Cumulative preference | Missed dividends accumulate and must be paid before any ordinary dividend. |
 | Participating preference | Fixed dividend plus a share of profits above a set level. |
 | Redeemable preference | Company will or may buy back at a set date and price. |
 | Convertible preference | Can convert to ordinary shares at a set ratio. Convert when ordinary shares received are worth more than the preference share. |
-| Bearer | Owner is whoever holds the certificate, no register. UK companies can no longer issue them. |
+| Bearer | Owner is whoever holds the certificate. There is no register, so title passes by handing it over and the company does not know who its holders are. UK companies can no longer issue them. |
+
+A company can have several classes of ordinary share with different voting and dividend rights. The articles of association set out the rights of each class.
 
 #### Shareholder thresholds
 
@@ -186,9 +233,11 @@ Interest rate, credit or default, inflation, liquidity, reinvestment, call, curr
 | Issued by | A US depositary bank against shares held in custody | A depositary bank, often for emerging market issuers |
 | Currency | US dollars, dividends paid in dollars | Usually US dollars or euros |
 | Traded and settled | US markets, settled through DTC | London (International Order Book) and Luxembourg, settled through Euroclear, Clearstream or DTC |
-| Notes | One ADR can represent several shares or a fraction. Sponsored (with the company) or unsponsored. Holders vote through the depositary. | Gives access to international investors without a full foreign listing |
+| Notes | One ADR can represent several shares or a fraction. Sponsored (with the company) or unsponsored. Lets a non-US company attract US investors. | Gives access to international investors without a full foreign listing |
 
-Transferring UK shares into a depositary receipt scheme attracts SDRT at 1.5%. Later trades in the receipt carry no SDRT.
+- The depositary bank is the registered holder of the underlying shares. Receipt holders are paid dividends in the receipt's currency and vote through the depositary.
+- Receipt holders cannot take up a rights issue. The depositary sells the rights and passes on the cash.
+- Transferring existing UK shares into a depositary receipt scheme attracts SDRT at 1.5%. Later trades in the receipt carry no SDRT. Since 1 January 2024 the 1.5% charge has not applied to new shares issued into a scheme to raise capital.
 
 #### Indices
 
@@ -214,7 +263,7 @@ In a price weighted index the highest priced share has the most influence, whate
 | Ratio | Formula | Reading |
 | --- | --- | --- |
 | Earnings per share (EPS) | Profit after tax and preference dividends ÷ ordinary shares in issue |  |
-| Price earnings (P/E) | Share price ÷ EPS | High P/E signals expected growth, or an expensive share. Compare within a sector. |
+| Price earnings (P/E) | Share price ÷ EPS | A high P/E means the market expects earnings to grow, or the share is expensive. Compare within a sector: sectors with better growth prospects trade on higher P/Es. |
 | PEG | P/E ÷ earnings growth rate | Below 1 suggests growth at a reasonable price. |
 | Earnings yield | EPS ÷ price | Inverse of P/E. |
 | Dividend yield | Dividend per share ÷ price |  |
@@ -223,6 +272,7 @@ In a price weighted index the highest priced share has the most influence, whate
 | Net asset value per share | (Total assets − liabilities − preference capital) ÷ ordinary shares | Most useful for property and investment companies. |
 | Return on capital employed (ROCE) | Profit before interest and tax ÷ capital employed | Capital employed = total assets − current liabilities. |
 | Return on equity | Profit after tax ÷ shareholders' funds |  |
+| Shareholders' funds | Share capital + reserves | Equal to net assets: total assets − total liabilities. |
 | Operating margin | Operating profit ÷ revenue | ROCE = margin × asset turnover. |
 | Asset turnover | Revenue ÷ capital employed |  |
 | Gearing | Long-term debt (plus preference capital) ÷ shareholders' funds | Higher gearing magnifies returns to equity both ways. |
@@ -249,14 +299,26 @@ Trade receivables are money owed by customers and sit in current assets. Trade p
 | Action | Type | Effect |
 | --- | --- | --- |
 | Bonus (scrip, capitalisation) issue | Mandatory | Free shares from reserves. No cash raised. Price falls pro rata, holding value unchanged. |
-| Share split | Mandatory | Nominal value divided. More shares at a lower price. |
+| Share split (subdivision) | Mandatory | Nominal value divided. More shares at a lower price. Holding value unchanged. |
 | Consolidation | Mandatory | Fewer shares at a higher nominal value and price. |
-| Dividend | Mandatory | Scrip dividend alternative or DRIP is a mandatory event with options. |
-| Rights issue | Voluntary | New shares offered to existing holders pro rata at a discount. Raises cash. |
+| Cash dividend | Mandatory | Paid to holders on the register at the record date. |
+| Dividend with a scrip alternative or DRIP | Mandatory with options | The dividend is paid whatever happens. The holder chooses cash or shares. |
+| Rights issue | Mandatory with options | New shares offered to existing holders in proportion to their holdings, at a discount. Raises cash. The issue goes ahead whatever the holder does, and the holder must choose how to respond. |
 | Open offer | Voluntary | Like a rights issue but the entitlement cannot be sold. |
 | Takeover, tender offer, buyback | Voluntary | Holder chooses whether to accept. |
 
+The three types: mandatory (no choice), mandatory with options (the event happens and the holder picks from choices, with a default if they do nothing) and voluntary (nothing happens unless the holder acts).
+
 Rights issue choices: take up in full, sell the rights nil paid, sell some to fund taking up the rest (tail swallowing), or do nothing, in which case the lapsed rights are sold and any premium is sent to the holder.
+
+|  | Scrip dividend | Dividend reinvestment plan (DRIP) |
+| --- | --- | --- |
+| Shares come from | New shares issued by the company | Existing shares bought in the market with the cash dividend |
+| Costs | None | Dealing commission and SDRT |
+| Effect on the company | Keeps the cash. Share count rises | Pays out the cash. Share count unchanged |
+| Tax | Taxed as dividend income on the cash equivalent | The cash dividend is taxed as usual |
+
+Neither has a tax advantage over the other, or over taking the cash.
 
 | Calculation | Formula | Example |
 | --- | --- | --- |
@@ -274,7 +336,7 @@ Tax on shares: dividends above the £500 allowance are taxed at 10.75%, 35.75% o
 
 | Instrument | Key features |
 | --- | --- |
-| Deposits | Instant access, notice, fixed term. FSCS deposit limit £120,000 per person per authorised firm (£85,000 before 1 December 2025). FSCS investment limit £85,000. |
+| Deposits | Instant access, notice, fixed term. FSCS deposit limit £120,000 per person per authorised firm (£85,000 before 1 December 2025). Each holder of a joint account gets the full limit. Temporary high balances are covered up to £1.4m for six months. FSCS investment limit £85,000. |
 | Treasury bills | Issued by the DMO at weekly tenders. Normally 1, 3 or 6 months. No coupon, issued at a discount, redeemed at par. Used for short-term government cash management. |
 | Certificates of deposit (CDs) | Issued by banks for a fixed term, pay interest, negotiable so can be sold before maturity. |
 | Commercial paper | Unsecured corporate promissory notes, under 1 year, issued at a discount. |
@@ -299,7 +361,7 @@ Tax on shares: dividends above the £500 allowance are taxed at 10.75%, 35.75% o
 | Risk | Geared. Can expire worthless. No dividends or votes | Geared. Loss limited to premium. Credit risk on the issuer |
 | Tax | CGT. No stamp duty on covered warrants |  |
 
-A warrant differs from a traded call option because the company issues it and exercise creates new shares. Traded options are standardised exchange contracts written by other investors over existing shares.
+A warrant differs from a traded call option because the company issues it and exercise creates new shares. Traded options are standardised exchange contracts written by other investors over existing shares. Warrants are also normally issued for longer periods than options.
 
 | Measure | Formula | Example: share 250p, exercise price 200p, warrant 80p |
 | --- | --- | --- |
@@ -316,21 +378,25 @@ A warrant differs from a traded call option because the company issues it and ex
 | Margin | Only a fraction of exposure is deposited, so gains and losses are geared. |
 | Long and short | Either. Long positions pay a daily financing charge. Long receives a dividend adjustment, short pays it. |
 | Expiry | None. Position runs until closed. |
+| Uses | Speculation, or hedging. A short CFD offsets a fall in shares the investor owns without selling them, much as buying a put option does. |
+| Costs | Spread, commission on share CFDs and overnight financing. |
 | Tax | No stamp duty or SDRT. Gains subject to CGT and losses allowable. Spread bets are free of CGT and losses are not allowable. |
 | Risks | Gearing, counterparty risk on the provider, margin calls. |
 | FCA retail limits | Leverage caps: 30:1 major currency pairs, 20:1 other currencies, gold and major indices, 10:1 other commodities and indices, 5:1 single shares. Margin close-out at 50% of required margin. Negative balance protection. Standard risk warning. No inducements. |
 
 Example: buy 2,000 share CFDs at 500p with 20% margin. Exposure £10,000, margin £2,000. Price rises to 540p. Profit = 2,000 × 40p = £800, a 40% return on margin before financing costs.
 
+Starting from the deposit: exposure = deposit ÷ margin rate. A £6,000 deposit at 20% margin controls £30,000 of shares, which is 6,000 shares at 500p. A rise to 550p makes £3,000. A fall to 450p loses £3,000, half the deposit.
+
 #### Collective investments
 
 | Vehicle | Structure | Key features |
 | --- | --- | --- |
-| Unit trust | Trust. Manager and independent trustee. Open-ended | Units created and cancelled on demand. Traditionally dual priced (offer and bid). |
-| OEIC (ICVC) | Company. Authorised corporate director and depositary. Open-ended | Usually single priced, with a dilution levy or swing price to protect existing holders from large deals. |
-| Investment trust | Listed plc. Board of directors. Closed-ended | Fixed number of shares, price set by supply and demand so trades at a discount or premium to NAV. Can borrow (gear). Approved trusts pay no tax on internal gains and may retain no more than 15% of income. |
+| Unit trust | Trust. Manager and independent trustee, who is the legal owner of the assets. Open-ended | Units created and cancelled on demand. Can be single priced or dual priced (offer and bid). |
+| OEIC (ICVC) | Company. Authorised corporate director (ACD) and depositary, both required. Open-ended | Usually single priced, at the mid-market value of the underlying investments, with a dilution levy or swing price to protect existing holders from large deals. Often an umbrella with several sub-funds. |
+| Investment trust | Listed plc. Board of directors. Closed-ended | Fixed number of shares, price set by supply and demand so trades at a discount or premium to NAV. Can gear by borrowing from a bank or issuing bonds. Approved trusts pay no tax on internal gains and may retain no more than 15% of income. |
 | REIT | Listed closed-ended company | Exempt from corporation tax on property rental profits. Must distribute at least 90% of them as property income distributions, paid net of 20% tax and taxed as property income. |
-| VCT | Listed closed-ended company in small unquoted firms | Income tax relief at 20% from 6 April 2026 (30% before) on up to £200,000 if held 5 years. Tax-free dividends and gains. |
+| VCT | Listed closed-ended company in small unquoted firms | Income tax relief at 20% from 6 April 2026 (30% before) on up to £200,000 a year of new shares subscribed for, if held 5 years. No income tax relief on shares bought second-hand in the market. Tax-free dividends and gains. |
 | Offshore fund | Often an Irish or Luxembourg UCITS | Reporting fund: gain is subject to CGT. Non-reporting fund: gain taxed as income. |
 
 - Pricing: forward pricing deals at the next valuation point. Historic pricing uses the last one. Dual pricing has a creation, offer, bid and cancellation price.
@@ -346,7 +412,9 @@ Example: buy 2,000 share CFDs at 500p with 20% margin. Exposure £10,000, margin
 | Gearing | Total assets ÷ shareholders' funds | 120 ÷ 100 = 1.2, or 20% geared |
 | Effect of gearing | Change in NAV = change in assets × gearing factor | Assets up 10%: NAV up 12% |
 
-Discounts are managed through share buybacks, tender offers and continuation votes.
+Discounts are managed through share buybacks, tender offers and continuation votes. A buyback takes shares out of the market, which supports the price and narrows the discount.
+
+Always divide by NAV, not by the share price. NAV 250p and price 210p is a discount of 40 ÷ 250 = 16.0%. Dividing by the price gives 19.0%, which will be one of the wrong options.
 
 #### Split capital trusts: asset cover and redemption yields
 
@@ -356,7 +424,7 @@ Discounts are managed through share buybacks, tender offers and continuation vot
 | Income shares | All or most of the trust's income, plus a fixed redemption amount | Middle |
 | Capital shares | No income. Whatever is left after all other classes are repaid | Highest, heavily geared |
 
-- Asset cover = assets available to the class ÷ its final redemption entitlement (including prior charges). Above 1 means covered at today's asset values.
+- Asset cover = assets available to the class ÷ its final redemption entitlement (including prior charges). Above 1 means covered at today's asset values. Cover of 1.5 means the trust already has 50% more assets than it needs to repay the zeros at redemption, so assets could fall by a third (1 − 1 ÷ 1.5) and the zeros would still be repaid.
 - Hurdle rate = annual growth in total assets needed to pay the class its redemption value. A negative hurdle rate means assets can fall and the class is still repaid in full.
 - Gross redemption yield on a zero = annual compound return from today's price to its redemption value.
 
@@ -365,13 +433,13 @@ Discounts are managed through share buybacks, tender offers and continuation vot
 | Style | Meaning |
 | --- | --- |
 | Active | Aims to beat a benchmark through stock selection or asset allocation. |
-| Passive | Tracks an index. Methods: full replication, stratified sampling, optimisation (a statistical model picks a sample), synthetic (swaps). |
+| Passive | Tracks an index. Methods: full replication (holds every constituent at its index weight, so the lowest tracking error but the most dealing), stratified sampling, optimisation (a statistical model picks a sample) and synthetic (a swap counterparty pays the index return). |
 | Top-down | Starts with economies, regions and sectors, then stocks. |
 | Bottom-up | Starts with individual companies. |
 | Growth | Buys companies with above-average earnings growth, often on high P/Es. |
 | Value | Buys shares that look cheap on P/E, yield or assets. |
-| GARP | Growth at a reasonable price. Uses the PEG ratio. |
-| Momentum | Buys recent winners, expecting trends to persist. |
+| GARP | Growth at a reasonable price. Uses the PEG ratio. Used mainly by active growth managers who will not pay any price for growth. |
+| Momentum | Buys recent winners, expecting trends to persist. The opposite of a value manager, who buys what has fallen and looks cheap. |
 | Contrarian | Buys what is out of favour, against market sentiment. |
 | Core-satellite | Passive core with active satellites. |
 | ESG | Negative screening, positive screening, best in class, engagement, impact. |
@@ -380,11 +448,11 @@ Discounts are managed through share buybacks, tender offers and continuation vot
 
 | Product | Structure | Key risks and features |
 | --- | --- | --- |
-| ETF | Open-ended fund listed on an exchange, usually UCITS | Trades all day close to NAV because authorised participants create and redeem units. Physical (holds the securities) or synthetic (swap with a counterparty, so counterparty risk). No stamp duty. |
+| ETF | Open-ended fund listed on an exchange, usually UCITS | Trades all day close to NAV because authorised participants create and redeem units. Physical (holds the securities, by full replication, sampling or optimisation) or synthetic (a swap counterparty pays the index return, so the fund does no rebalancing itself but takes counterparty risk). No stamp duty or SDRT. |
 | ETC | Debt security tracking a commodity | Not a fund. Physically backed (metal in a vault) or synthetic and collateralised. |
 | ETN | Unsecured debt of the issuing bank | No underlying assets, so full credit risk on the issuer. No tracking error. Crypto ETNs have been available to UK retail investors since 8 October 2025. |
 
-A gold ETC tracks the metal price. Gold mining shares carry company, operational and equity market risk on top and are geared to the gold price.
+A gold ETC tracks the metal price. Gold mining shares carry company, operational and equity market risk on top and are geared to the gold price. A strike, a flood or a power cut at a mine hits the miner's shares but not a physically backed gold ETC.
 
 #### Life assurance investment bonds
 
@@ -405,6 +473,7 @@ Chargeable events: death, maturity, full surrender, assignment for money's worth
 | Structured deposit | Return linked to an index, capital returned by the deposit taker. FSCS deposit cover applies. Returns taxed as interest. |
 | Structured investment | Usually a note issued by a bank, built from a zero coupon bond plus options. Capital-protected or capital-at-risk with a barrier. Counterparty risk on the issuer. Returns usually subject to CGT. |
 | Features | Participation rate, cap, kick-out (autocall), barrier level. |
+| Barrier type | American: watched throughout the term, so one close below the barrier at any time puts capital at risk. European: tested only at maturity, so a breach during the term does not matter if the index has recovered by the end. |
 | Unregulated collective investment schemes and other non-mainstream pooled investments | Cannot be promoted to ordinary retail investors. Permitted audiences include certified high net worth and sophisticated investors and professional clients. Often no FSCS or FOS recourse. |
 
 #### Foreign exchange
@@ -421,14 +490,19 @@ Chargeable events: death, maturity, full surrender, assignment for money's worth
 
 Pip example: buy £100,000 of GBP/USD at 1.2500, sell at 1.2540. Gain = 40 pips × $10 a pip = $400.
 
+Pips from two quotes: a position opened at one two-way quote is closed at a later one. Take the offer (higher figure) of the opening quote and the bid (lower figure) of the closing quote. Opened at 1.2710/1.2715 and closed at 1.2768/1.2773, the result is 1.2768 − 1.2715 = 53 pips. The 2026/27 specimen paper does exactly this with 1.6164/1.6169 and 1.6246/1.6252 and marks a profit of 77 pips as correct. The wrong options use the same side of both quotes or the two outside figures.
+
+Converting a sum: the client always gets the worse rate. With GBP/USD at 1.2500/1.2505, a client buying $50,000 gets only 1.2500 dollars per pound, so pays £40,000. A client selling $50,000 must give 1.2505 dollars per pound, so receives £39,984.01.
+
 #### Derivatives
 
 | Instrument | Key features |
 | --- | --- |
 | Future | Standardised exchange contract to buy or sell at a set price on a set date. Both sides are obliged. Initial margin plus daily variation margin. Cleared through a central counterparty. |
 | Forward | The same obligation, but OTC and bespoke, with counterparty risk. |
-| Call option | Right to buy. Holder pays a premium. Breakeven = strike + premium. Maximum loss for the holder is the premium. An uncovered writer has unlimited loss. |
-| Put option | Right to sell. Breakeven = strike − premium. Used as portfolio insurance (protective put). |
+| Call option | Right to buy. Holder pays a premium and wants the price to rise. Breakeven = strike + premium. Maximum loss for the holder is the premium. An uncovered writer has unlimited loss. |
+| Put option | Right to sell. Holder wants the price to fall. Breakeven = strike − premium. Used as portfolio insurance (protective put). |
+| In the money | A call is in the money when the share price is above the strike. A put is in the money when the share price is below the strike. Only in-the-money options have intrinsic value. |
 | American and European | American can be exercised any time up to expiry. European only at expiry. |
 | Option value | Intrinsic value plus time value. Rises with volatility and time to expiry. |
 | Greeks | Delta (price), gamma (change in delta), theta (time decay), vega (volatility), rho (interest rates). |
@@ -454,6 +528,7 @@ Uses: hedging, speculation, arbitrage, income (covered call writing) and efficie
 
 - Regulation: cryptoasset firms must register with the FCA for anti-money laundering. Crypto promotions have been within the financial promotion regime since October 2023 (risk warnings, 24 hour cooling off, appropriateness test). Retail crypto derivatives are banned. Buying unregulated crypto carries no FSCS or FOS protection.
 - Tax: individuals pay CGT on disposals, with share-style pooling. Mining and staking rewards can be taxed as income.
+- A full FCA authorisation regime for cryptoasset firms starts on 25 October 2027. That is after this exam year, so it is not examinable.
 
 ## 3. LO2: Market structure, regulation and trading (9 questions)
 
@@ -480,12 +555,23 @@ Auctions end at a random moment within 30 seconds of the scheduled time to deter
 
 | Order type | Behaviour |
 | --- | --- |
-| Limit | Specified size and price. Any unfilled part stays on the book until filled, cancelled or expired. |
+| Limit | Specified size and price. Any unfilled part stays on the book until filled, cancelled or expired. A limit order can stay on SETS for up to 90 calendar days. |
 | Market (at best) | Executes immediately at the best available prices. No price limit, and any unexecuted part is cancelled. |
-| Execute and eliminate | Executes as much as possible immediately at or better than a stated price. The rest is cancelled. |
+| Execute and eliminate | Executes as much as possible immediately at or better than a stated price. The rest is cancelled, so a partial fill is possible. |
 | Fill or kill | Executes in full immediately or is cancelled entirely. No partial fills. |
 | Iceberg | Only a 'peak' of the order is visible. The hidden balance refreshes as the peak trades. |
 | Stop and stop limit | Triggered when the price reaches a stop level. |
+
+Worked through: the best offers on the book are 30,000 shares at 150p and 20,000 at 151p.
+
+| Order to buy 50,000 with a limit of 150p | Result |
+| --- | --- |
+| Limit | Buys 30,000 at 150p. The other 20,000 sit on the book as a bid at 150p. |
+| Execute and eliminate | Buys 30,000 at 150p. The other 20,000 are cancelled. |
+| Fill or kill | Nothing trades, because the whole 50,000 cannot be filled at 150p or better. The order is cancelled. |
+| Market (at best) | No limit applies: buys 30,000 at 150p and 20,000 at 151p. |
+
+If the limit were 149p, the execute and eliminate order would buy nothing and be cancelled in full.
 
 |  | Order-driven | Quote-driven |
 | --- | --- | --- |
@@ -501,22 +587,25 @@ Participants: market makers (obliged to quote two-way prices, exempt from stamp 
 | Topic | Detail |
 | --- | --- |
 | DMO remit | Set each year by HM Treasury. Objective: minimise the long-term cost of financing, taking account of risk. Treasury bills are used for cash management, gilts for financing. |
-| Gilt-edged market makers (GEMMs) | Primary dealers. Must make continuous two-way prices in gilts and take part in auctions. Deal direct with the DMO. |
-| Inter-dealer brokers | Let GEMMs unwind positions with each other anonymously. |
-| Conventional gilt auction | Multiple price. Competitive bids are filled from the highest price down and each successful bidder pays the price it bid. Non-competitive bids receive the average accepted price. |
+| Gilt-edged market makers (GEMMs) | Primary dealers. Must make continuous two-way prices in gilts and take part in auctions. Deal direct with the DMO. Only GEMMs can send competitive auction bids direct to the DMO, so a pension fund or other investor bids through a GEMM. |
+| Inter-dealer brokers | Let GEMMs unwind positions with each other anonymously. Only GEMMs have access to them. |
+| Conventional gilt auction | Multiple price. Competitive bids are filled from the highest price down and each successful bidder pays the price it bid. Bids at the lowest accepted price may be only partly filled. Non-competitive bids receive the average accepted price. Private investors in the DMO's approved group can make small non-competitive bids. |
 | Index-linked gilt auction | Uniform price. All successful bidders pay the same strike price. |
 | Other methods | Syndication (banks build a book, used for long and index-linked issues), tenders, taps for market management. |
 | Corporate bonds | Mostly traded OTC between dealers and on electronic platforms. ICMA sets market conventions. Retail-size bonds trade on the Order book for Retail Bonds. |
+
+Auction example: £3,000m of a conventional gilt is offered after non-competitive bids. Bidder X wants £1,800m at £99.60, Y wants £1,000m at £99.55 and Z wants £900m at £99.50. X and Y are filled in full at their own prices. Only £200m is left for Z, who receives that amount at £99.50. A bid below £99.50 gets nothing.
 
 ### Trading venues under MiFID II
 
 | Venue | Definition | Example |
 | --- | --- | --- |
 | Regulated market | Multilateral, non-discretionary, run by a market operator | LSE Main Market |
-| Multilateral trading facility (MTF) | Multilateral, non-discretionary rules, run by a firm or market operator | AIM, Turquoise, Cboe Europe, Aquis |
+| Multilateral trading facility (MTF) | Multilateral, non-discretionary rules, run by a firm or market operator. Trading on the share MTFs is typically a very large number of trades of small individual value | AIM, Turquoise, Cboe Europe, Aquis |
 | Organised trading facility (OTF) | Multilateral, non-equity instruments only, operator has discretion over execution | Bond and derivative broker platforms |
 | Systematic internaliser (SI) | A firm dealing on own account against client orders on an organised, frequent, systematic and substantial basis. Bilateral, not a venue | Large investment banks |
-| Dark pool | Venue or facility with no pre-trade transparency. Hides large orders to limit market impact. Trades are still reported after execution | Operated by banks and exchanges |
+| Dark pool | Venue or facility with no pre-trade transparency. Lets institutional investors trade large orders anonymously to limit market impact. Trades are still reported after execution | Operated by banks and exchanges |
+| PISCES | Private Intermittent Securities and Capital Exchange System. A new type of platform where shares in private companies trade in occasional windows. Runs in a regulatory sandbox until 2030. No stamp duty or SDRT | The LSE's Private Securities Market was the first approved operator, in August 2025 |
 
 OTC trading offers bespoke terms, flexibility and privacy. It brings counterparty risk, lower transparency and often lower liquidity.
 
@@ -524,8 +613,8 @@ OTC trading offers bespoke terms, flexibility and privacy. It brings counterpart
 
 | Market | Main exchanges | Structure and settlement | Regulator |
 | --- | --- | --- | --- |
-| US | NYSE, Nasdaq | NYSE is an auction market with designated market makers. Nasdaq is an electronic dealer market. T+1 | SEC |
-| Japan | Tokyo Stock Exchange (Prime, Standard, Growth) | Order-driven. T+2 | Financial Services Agency |
+| US | NYSE, Nasdaq | NYSE is a continuous auction market in which each share has a designated market maker. Nasdaq is an electronic, quote-driven dealer market. T+1 | SEC |
+| Japan | Tokyo Stock Exchange (Prime, Standard, Growth) | Order-driven continuous auction with no market makers. T+2 | Financial Services Agency |
 | Germany | Deutsche Börse | Xetra electronic order book. T+2 | BaFin |
 | France, Netherlands and others | Euronext | Order-driven. T+2 | National regulators, ESMA at EU level |
 | Hong Kong and China | HKEX, Shanghai, Shenzhen | A shares (mainland, renminbi), H shares (mainland companies listed in Hong Kong). Stock Connect links the markets | SFC, CSRC |
@@ -537,9 +626,9 @@ Emerging markets compared with developed: lower liquidity, higher volatility, po
 | Term | Meaning |
 | --- | --- |
 | Primary market | New securities are issued and capital is raised. |
-| Secondary market | Existing securities are traded between investors. Gives liquidity and price discovery. |
-| Dual listing | One company's shares admitted to two exchanges. |
-| Dual-listed company | Two separate legal entities with separate listings that operate as one business under an equalisation agreement. |
+| Secondary market | Existing securities are traded between investors. Gives liquidity and price discovery. Without it investors would be reluctant to subscribe for new issues in the primary market, because they could not sell afterwards. |
+| Dual-listed company | Two corporations with separate legal identities and separate listings that work as one business under a group structure and an equalisation agreement. The share price is set separately in each market. This is what the exam means by a dual listing. |
+| Cross-listing (secondary listing) | One company has its shares admitted to trading on a second exchange as well as its home exchange. There is only one company. |
 | Two-stage admission | Admission to the Official List (FCA) and admission to trading (the exchange). |
 
 | UK listing (equity shares, commercial companies) | Requirement |
@@ -547,12 +636,12 @@ Emerging markets compared with developed: lower liquidity, higher volatility, po
 | Category | A single category replaced premium and standard listings in July 2024. |
 | Free float | At least 10% of shares in public hands. |
 | Minimum market capitalisation | £30m. |
-| Documents and advisers | FCA-approved prospectus. A sponsor is required. |
+| Documents and advisers | FCA-approved prospectus. A sponsor is required. The sponsor's fundamental role is to make sure the company is suitable for listing and to confirm to the FCA that the rules have been met. |
 | Track record | No three-year revenue track record requirement. |
 
 | Issue method | Description |
 | --- | --- |
-| Offer for sale | Shares sold to the public through an issuing house, at a fixed price or by tender. |
+| Offer for sale | Shares sold to the public through an issuing house, at a fixed price or by tender. The most common way to issue new shares to the public. |
 | Offer for subscription | The company offers new shares directly to the public. |
 | Placing | Shares placed with selected institutions. Quickest and cheapest. |
 | Introduction | Shares already widely held are admitted. No new money is raised. |
@@ -573,7 +662,7 @@ Emerging markets compared with developed: lower liquidity, higher volatility, po
 | PRA | Prudential regulation of banks, insurers and major investment firms. |
 | Bank of England | Financial stability. Supervises central counterparties and securities settlement systems. |
 | Takeover Panel | Writes and enforces the Takeover Code. Statutory footing under the Companies Act 2006. |
-| Financial Reporting Council | UK Corporate Governance Code (comply or explain) and Stewardship Code. |
+| Financial Reporting Council | UK Corporate Governance Code (comply or explain) and Stewardship Code. Under the Code directors should stand for re-election every year. The 2025/26 specimen paper words this as the directors of FTSE 350 companies. |
 | Competition and Markets Authority | Reviews mergers where the target's UK turnover exceeds £100m or a 25% share of supply is created or enhanced. |
 | IOSCO, ESMA, SEC | International standard setter, EU markets authority, US regulator. |
 | Trade associations | ICMA (bonds), ISDA (derivatives), ISLA (securities lending), PIMFA (wealth managers), Investment Association, AIC (investment companies), AFME. |
@@ -646,8 +735,8 @@ Three marks, usually one each from best execution or order handling, conflicts o
 | Topic | Detail |
 | --- | --- |
 | Conflicts policy | Identify, then prevent or manage conflicts. Written policy. Disclosure to the client is a last resort. |
-| Information barriers | Ethical walls (Chinese walls) separate areas such as corporate finance, research and trading so inside information does not flow. |
-| Front running | Dealing for the firm or yourself ahead of a client order or ahead of published research. Prohibited. |
+| Information barriers | Ethical walls (Chinese walls) separate areas such as corporate finance, research and trading so inside information does not flow. They are the main way a firm reduces the risk of front running. |
+| Front running | Dealing for the firm or yourself ahead of a client order or ahead of published research, to profit from the price move that follows. It includes buying a share personally, then encouraging clients to buy it so that you can sell at a profit. Prohibited. |
 | Personal account dealing | Staff need permission, must report deals promptly, and may not procure others to deal. Firms keep watch and restricted lists. |
 | Churning | Trading a client's account excessively to generate commission. |
 | Capacity | A firm deals as agent (for the client, charges commission) or principal (from its own book, earns a spread). The contract note must say which. |
@@ -655,6 +744,10 @@ Three marks, usually one each from best execution or order handling, conflicts o
 ### International differences
 
 Settlement cycles (US T+1, most of Europe and Asia T+2), trading hours, lot sizes, short selling restrictions, foreign ownership limits, price limits and circuit breakers, transaction taxes (0.5% UK, 1% Ireland, none in the US) and dividend withholding tax (US 30%, reduced to 15% under the treaty for UK investors with a W-8BEN).
+
+- Trading systems: London's SETS, Xetra, Euronext, New York and Tokyo are order-driven. New York and Tokyo both use a continuous auction. Nasdaq is quote-driven.
+- Index construction: the S&P 500, FTSE 100 and TOPIX are weighted by market capitalisation. The Dow Jones Industrial Average and Nikkei 225 are weighted by share price. The specimen paper tests this under dealing.
+- The settlement cycle follows the market where the trade is dealt. US shares bought on the London Stock Exchange settle T+2, the same as UK shares and corporate bonds.
 
 ### Market abuse
 
@@ -668,8 +761,8 @@ Settlement cycles (US T+1, most of Europe and Asia T+2), trading hours, lot size
 
 - Inside information: precise, not public, relates to an issuer or instrument, and likely to have a significant effect on price if made public.
 - Manipulation examples: wash trades, spoofing and layering, abusive squeezes, pump and dump, spreading false rumours.
-- Issuers must announce inside information as soon as possible, keep insider lists, and observe a closed period of 30 calendar days before results.
-- Persons discharging managerial responsibilities (PDMRs) must notify their dealings within 3 business days.
+- Issuers must announce inside information as soon as possible and keep insider lists.
+- Persons discharging managerial responsibilities (PDMRs) must not deal in the closed period of 30 calendar days before interim or year-end results are announced. They must notify their dealings within 3 business days.
 - Firms must send suspicious transaction and order reports (STORs) to the FCA without delay.
 - Safe harbours exist for share buy-back programmes and price stabilisation.
 
@@ -683,8 +776,8 @@ Four marks. An SDRT or stamp duty calculation appears in most papers, so learn t
 | --- | --- |
 | CREST | The UK's central securities depository, run by Euroclear UK & International. Electronic, dematerialised settlement of UK shares, gilts and money market instruments. |
 | Delivery versus payment | Stock and cash move simultaneously, which removes principal risk. |
-| Legal title | Passes at the moment of settlement in CREST. The CREST record is the legal register for uncertificated UK shares (electronic transfer of title). |
-| Settlement cycle | T+2 for shares and corporate bonds. T+1 for gilts. The UK moves to T+1 for shares on 11 October 2027, as does the EU. The US has been T+1 since May 2024. |
+| Legal title | Passes when the Operator register, kept by CREST, is updated at settlement. This is electronic transfer of title. The issuer's own record, kept by the registrar, is updated afterwards and does not decide who owns uncertificated shares. |
+| Settlement cycle | T+2 for shares and corporate bonds, including overseas shares dealt on the LSE. T+1 for gilts. The UK moves to T+1 for shares on 11 October 2027, as does the EU. The US has been T+1 since May 2024. |
 | Membership | Full member, or sponsored (personal) member whose name stays on the register while a broker operates the account. Otherwise holdings sit in a nominee. |
 | Overseas securities | Held through CREST depository interests (CDIs). |
 | Certificated holdings | Transfer by stock transfer form and certificate through the registrar. Slower, typically T+10. |
@@ -695,7 +788,7 @@ Four marks. An SDRT or stamp duty calculation appears in most papers, so learn t
 
 | Charge | Rate | Applies to | Rounding |
 | --- | --- | --- | --- |
-| Stamp duty reserve tax (SDRT) | 0.5% | Electronic (paperless) purchases of UK shares. Paid by the buyer, collected through CREST | To the nearest penny |
+| Stamp duty reserve tax (SDRT) | 0.5% | Electronic (paperless) purchases of UK shares, including investment trust and REIT shares. Paid by the buyer only, collected through CREST | To the nearest penny |
 | Stamp duty | 0.5% | Purchases on a stock transfer form where consideration exceeds £1,000 | Up to the next £5 |
 | Higher rate | 1.5% | Transfers of shares into depositary receipt schemes or clearance services |  |
 | PTM levy | £1.50 flat | Each purchase or sale over £10,000 |  |
@@ -708,6 +801,8 @@ Exempt from stamp duty and SDRT: gilts, ordinary corporate bonds, AIM and other 
 | Same purchase by stock transfer form | £126.70 rounded up to the next £5 | £130 stamp duty |
 | Buy £8,000 of an AIM share | Exempt, and under the PTM threshold | Nil |
 | Sell £40,000 of a FTSE 250 share | No SDRT on sales. PTM levy applies | £1.50 |
+| Buy £30,000 of an investment trust, £10,000 of an AIM share and £20,000 of a corporate bond | Only the investment trust is chargeable: 30,000 × 0.5% | £150.00 SDRT + £1.50 PTM levy on the investment trust |
+| Buy £9,000 of each of three FTSE 100 shares | 27,000 × 0.5%. Each trade is under £10,000, so no PTM levy | £135.00 SDRT |
 
 ### Custody and client assets
 
@@ -791,10 +886,14 @@ Behavioural finance explains departures from efficiency: herding, overconfidence
 | Annual financial report | Published within 4 months of the year end. |
 | Half-yearly report | Published within 3 months of the period end. Quarterly reporting is not mandatory. |
 | Inside information | Announced through a regulatory information service as soon as possible. |
-| Major shareholdings, UK issuer (DTR 5) | Notify at 3% of voting rights and each 1% above. The holder notifies the issuer within 2 trading days. The issuer announces by the end of the next trading day. |
+| Major shareholdings, UK issuer (DTR 5) | Notify when a holding reaches, exceeds or falls below 3% of voting rights or any whole percentage above it. The holder notifies the issuer within 2 trading days. The issuer announces by the end of the next trading day. |
+| DTR 5 examples | 4.2% to 4.9%: no notice, because no whole percentage is crossed. 4.9% to 5.1%: notify. 3.4% to 2.8%: notify, because the holding has fallen below 3%. 2.5% to 2.9%: no notice. |
+| DTR 5 aggregation | The test applies to the combined holding of an individual and their spouse or civil partner, and to parties acting together. |
 | Major shareholdings, non-UK issuer | Thresholds of 5%, 10%, 15%, 20%, 25%, 30%, 50% and 75%. |
 | PDMR dealings | Notified within 3 business days and announced. |
 | Trade publication | On-book trades are published automatically. Off-book trades must be reported for publication as close to real time as possible. Deferred publication is allowed for large trades. |
+| Who reports an off-book trade | A market maker reports when dealing with a non-market maker. When the two firms have the same status, the seller reports. The same timescales apply to gilts as to shares. |
+| Trades before the open | The 2026/27 specimen paper's answer is that an off-book trade on the LSE made between 07:15 and 08:00 must be reported by 08:03 at the latest, which is three minutes after the market opens. It is not 'within 24 hours'. |
 | Short selling | Uncovered (naked) short sales of shares are prohibited. A net short position of 0.2% of issued share capital, and each 0.1% above, is notified to the FCA. |
 | Short position publication | From 13 July 2026 the FCA publishes only aggregate net short positions per company. Before that, individual positions of 0.5% and above were public. Your study text may describe either. |
 
@@ -822,7 +921,7 @@ Behavioural finance explains departures from efficiency: herding, overconfidence
 
 - Liquidity is the ability to deal in size quickly without moving the price. Indicators: narrow spread, deep order book, high turnover.
 - Large caps are liquid with tight spreads. Small caps and AIM stocks have wide spreads and larger price impact.
-- Rising price on rising volume confirms a trend. A move on thin volume is less reliable.
+- Rising price on rising volume confirms a trend. A move on thin volume is less reliable. A jump in volume matters less when the price has hardly moved.
 - Price reacts to results against expectations, profit warnings, dividend changes (price falls by about the dividend on the ex-date), buybacks (raise EPS), rights issues, index inclusion, bid speculation, directors' dealings and broker rating changes.
 
 ## 7. LO6: Investment recommendations and the case studies (15 questions)
@@ -858,11 +957,12 @@ The three case studies are worth 15 marks, a fifth of the paper, and draw on eve
 
 | Portfolio | Decisions |
 | --- | --- |
-| Bond | Duration, credit quality, government or corporate, conventional or index-linked. Structures: ladder (even maturities), barbell (short and long), bullet (one maturity). |
+| Bond | Duration, credit quality, government or corporate, conventional or index-linked. Structures: ladder (spread evenly across maturities), barbell (short and long maturities with nothing in between), bullet (all around one maturity). |
 | Equity | Region, sector, size, style, number of holdings, direct or collective. |
 | Balanced | Mix of equities, bonds, cash and alternatives set by risk profile and horizon. |
 | Strategic and tactical | Strategic is the long-term mix. Tactical is a short-term tilt around it. |
 | Rebalancing | Restores target weights by selling outperformers and buying laggards. Under an advisory mandate each trade needs the client's agreement. A discretionary manager can act without asking. |
+| Equal weighting | Target for each holding = portfolio value ÷ number of holdings. £360,000 across 30 shares is £12,000 each, so a holding that has grown to £15,000 is cut by £3,000. |
 
 ### Measuring risk and return
 
@@ -872,9 +972,12 @@ The three case studies are worth 15 marks, a fifth of the paper, and draw on eve
 | Standard deviation | Dispersion of returns around the mean. About 68% of outcomes within 1, 95% within 2 and 99.7% within 3 standard deviations | Mean 7%, SD 12%: 95% range is −17% to +31% |
 | Beta | Sensitivity to the market. 1 = market, above 1 = more volatile, below 1 = defensive | Beta 1.2: market +10% implies +12% |
 | CAPM expected return | Risk-free rate + beta × (market return − risk-free rate) | 4% + 1.2 × (9% − 4%) = 10% |
+| Market return implied by CAPM | Risk-free rate + (expected return − risk-free rate) ÷ beta | Expected 10%, beta 1.2, risk-free 4%: 4% + 6% ÷ 1.2 = 9%. A share with a beta of 1 is expected to return exactly the market return |
 | Alpha | Actual return − CAPM expected return | 11.5% − 10% = +1.5% |
 | Sharpe ratio | (Portfolio return − risk-free rate) ÷ standard deviation | (10% − 4%) ÷ 12% = 0.5 |
+| Standard deviation from a Sharpe ratio | (Portfolio return − risk-free rate) ÷ Sharpe ratio | Return 10%, risk-free 4%, Sharpe 0.5: 12% |
 | Information ratio | (Portfolio return − benchmark return) ÷ tracking error |  |
+| Correlation | Covariance ÷ (standard deviation of A × standard deviation of B) | Runs from −1 to +1. Covariance shows the direction two assets move in. Correlation also shows how strongly |
 | Future value | PV × (1 + r)^n | £10,000 at 5% for 10 years: £16,289 |
 | Present value | FV ÷ (1 + r)^n | £20,000 in 8 years at 4%: £14,614 |
 | Real return | (1 + nominal) ÷ (1 + inflation) − 1 | 6% nominal, 2.5% inflation: 3.41% |
@@ -894,14 +997,18 @@ The three case studies are worth 15 marks, a fifth of the paper, and draw on eve
 
 | Item | 2026/27 position |
 | --- | --- |
-| ISA | £20,000 annual subscription. Income and gains tax-free. |
-| Dividend income | £500 allowance, then 10.75%, 35.75%, 39.35%. |
-| Savings income | Personal savings allowance £1,000 basic, £500 higher, nil additional. Starting rate band £5,000. |
-| CGT | £3,000 exempt amount. 18% within the basic rate band, 24% above. Spouse transfers at no gain, no loss. Losses can be carried forward. |
-| CGT-exempt assets | Gilts, qualifying corporate bonds, ISAs, VCT shares. |
-| AIM shares | No stamp duty. IHT business relief at 50% after two years. |
-| Dealing costs | Commission, bid-offer spread, SDRT 0.5%, PTM levy £1.50 over £10,000, custody or platform fee, FX charges. |
-| VAT | Execution-only dealing commission is exempt. Discretionary management fees carry VAT at 20%. |
+| ISA | £20,000 annual subscription. Income and gains tax-free. AIM shares, investment trusts, gilts and corporate bonds can all be held. |
+| Moving shares into an ISA | Shares held directly cannot be transferred in as they stand. They must be sold and bought back inside the ISA ('bed and ISA'). The sale is a disposal for CGT and the repurchase costs commission and SDRT. |
+| Dividend income | £500 allowance, then 10.75%, 35.75%, 39.35%. The allowance uses up part of the tax band it falls in. |
+| Savings income | Personal savings allowance £1,000 basic, £500 higher, nil additional. Starting rate band £5,000. Gilt and corporate bond interest is savings income. |
+| CGT | £3,000 exempt amount. 18% within the basic rate band, 24% above. Spouse transfers at no gain, no loss. |
+| CGT losses | Losses of the same tax year are set against gains first, even if that wastes the exempt amount. Losses brought forward are used only to bring gains down to the exempt amount. Unused losses are carried forward without time limit. |
+| CGT-exempt assets | Gilts, qualifying corporate bonds, ISAs, VCT shares. A loss on any of them is not allowable. |
+| Bed and breakfasting | Shares bought back within 30 days are matched with the sale, so the gain or loss on the old holding is not realised. |
+| AIM shares | No stamp duty. IHT business relief at 50% after two years. No CGT deferral for reinvesting a gain in them. |
+| VCT and EIS | VCT: 20% income tax relief on new shares held for five years. EIS: 30% on up to £1m a year (£2m if the excess is in knowledge-intensive companies), shares held three years, and gains can be deferred. Neither figure is in the tax tables. |
+| Dealing costs | Commission, bid-offer spread, SDRT 0.5%, PTM levy £1.50 over £10,000, custody or platform fee, FX charges. Commission and SDRT form part of the cost for CGT. |
+| VAT | Execution-only dealing commission is exempt. Discretionary management fees carry VAT at 20%. Management fees and the VAT on them are not allowable costs for CGT. |
 
 ### Worked case study calculations
 
@@ -917,16 +1024,48 @@ The three case studies are worth 15 marks, a fifth of the paper, and draw on eve
 | At 24% | £8,130 | £1,951.20 |
 | CGT due |  | £2,899.80 |
 
-**Dividend tax.** Salary £48,000 and dividends £6,000.
+**Dividend tax.** Salary £48,270 and dividends £6,000.
 
 | Step | Working | Result |
 | --- | --- | --- |
-| Taxable salary | £48,000 − £12,570 | £35,430 |
-| Basic rate band left | £37,700 − £35,430 | £2,270 |
+| Taxable salary | £48,270 − £12,570 | £35,700 |
+| Basic rate band left | £37,700 − £35,700 | £2,000 |
 | Dividend allowance | First £500 at 0%, using basic rate band | £0 |
-| Basic rate dividends | £1,770 × 10.75% | £190.28 |
-| Higher rate dividends | £3,730 × 35.75% | £1,333.48 |
-| Tax on dividends |  | £1,523.76 |
+| Basic rate dividends | £1,500 × 10.75% | £161.25 |
+| Higher rate dividends | £4,000 × 35.75% | £1,430.00 |
+| Tax on dividends |  | £1,591.25 |
+
+If the client already pays higher rate tax on earnings, the sum is one line: (dividends − £500) × 35.75%. For an additional rate taxpayer use 39.35%.
+
+**CGT with losses.** A higher rate taxpayer sells share A for a gain of £21,000 and share B for a loss of £4,000 in the same tax year, and has £5,000 of losses brought forward. A gilt sold in the year made a gain of £2,500.
+
+| Step | Working | Result |
+| --- | --- | --- |
+| Net gains of the year | £21,000 − £4,000. The gilt gain is exempt and ignored | £17,000 |
+| Less losses brought forward | £5,000 | £12,000 |
+| Less exempt amount | £3,000 | £9,000 taxable |
+| CGT at 24% | £9,000 × 24% | £2,160 |
+
+**Gilt held to redemption.** A client buys £40,000 nominal of a 1½% gilt at £92 with exactly five years to run.
+
+| Step | Working | Result |
+| --- | --- | --- |
+| Cost | £40,000 × 92 ÷ 100 | £36,800 |
+| Interest to redemption | £40,000 × 1.5% × 5 years, taxed as savings income | £3,000 |
+| Gain at redemption | £40,000 − £36,800, free of CGT | £3,200 |
+| Running yield | 1.5 ÷ 92 | 1.63% |
+| Simplified redemption yield | 1.63% + (8 ÷ 5) ÷ 92 | 3.37% |
+
+Low-coupon gilts bought below par suit higher and additional rate taxpayers, because most of the return is a tax-free gain.
+
+**Reading risk figures backwards.** A fund returned 9% with a beta of 1.25, an alpha of +1% and a Sharpe ratio of 0.5. The risk-free rate is 3%.
+
+| Question | Working | Result |
+| --- | --- | --- |
+| Standard deviation | (9% − 3%) ÷ 0.5 | 12% |
+| CAPM expected return | 9% − 1% alpha | 8% |
+| Market return | 3% + (8% − 3%) ÷ 1.25 | 7% |
+| Range for two years in three | 9% ± 12% | −3% to +21% |
 
 ### Regulation in recommendations
 
@@ -943,6 +1082,9 @@ The three case studies are worth 15 marks, a fifth of the paper, and draw on eve
 - Read the five questions before the scenario, then mark the facts each one needs.
 - Typical question set: one tax calculation, one ratio or CAPM comparison, one product feature, one macro or risk point, one regulatory or process point.
 - Check whether the question wants the gain, the taxable gain or the tax. Distractors are built on each.
+- The scenario gives the client's tax position in words ('a higher-rate taxpayer'). Use the matching rate from the tax tables and do not rebuild the income tax computation unless income figures are given.
+- Some facts in the scenario are there to mislead. A gilt or qualifying corporate bond in a list of disposals is exempt, an AIM purchase carries no SDRT, and a trade under £10,000 carries no PTM levy.
+- The specimen case studies have covered: rebalancing to equal weights, physical gold against mining shares, costs of a set of trades, AIM and inheritance tax, CGT across gains and losses, the range of returns from a standard deviation, the effect of quantitative easing on gilts, income from a gilt held to redemption, market return implied by CAPM, P/E ratios, dividend cover and yield, investment trust discounts, DRIP against scrip, rights issues, ISAs and VCTs.
 
 ## 8. Formula sheet and 2026/27 figures
 
@@ -955,6 +1097,7 @@ No formula sheet is provided in the exam, so these need to be memorised. Tax tab
 | Bonds | Running yield | Coupon ÷ clean price |
 | Bonds | Simplified redemption yield | Running yield + \[(100 − price) ÷ years to redemption\] ÷ price |
 | Bonds | Dirty price | Clean price + accrued interest |
+| Bonds | Nominal bought with a cash sum | Cash ÷ clean price × 100 |
 | Bonds | Accrued interest (gilt) | Half-year coupon × days since last coupon ÷ days in period |
 | Bonds | Modified duration | Macaulay duration ÷ (1 + yield) |
 | Bonds | Price change | − modified duration × yield change |
@@ -971,25 +1114,38 @@ No formula sheet is provided in the exam, so these need to be memorised. Tax tab
 | Equities | Acid test | (Current assets − inventory) ÷ current liabilities |
 | Equities | TERP | (Old shares × cum price + new shares × issue price) ÷ total shares |
 | Equities | Nil paid value | TERP − issue price |
+| Equities | Price after a bonus issue or split | Old price × old shares ÷ new total of shares |
+| Equities | Shareholders' funds | Share capital + reserves |
 | Equities | Dividend discount model | Next dividend ÷ (required return − growth) |
 | Warrants | Intrinsic value | Share price − exercise price |
+| Warrants | Time value | Warrant price − intrinsic value |
 | Warrants | Conversion premium | (Warrant price + exercise price − share price) ÷ share price |
 | Warrants | Gearing | Share price ÷ warrant price |
 | Funds | NAV per share | (Assets − liabilities) ÷ shares |
 | Funds | Discount or premium | (Price − NAV) ÷ NAV |
 | Funds | Gearing | Total assets ÷ shareholders' funds |
+| Funds | Asset cover for zeros | Assets available ÷ redemption value of the zeros and any prior charges |
+| CFDs | Exposure from a deposit | Deposit ÷ margin rate |
+| CFDs | Profit or loss | Number of shares × change in price |
 | Cash | Effective annual rate | (1 + r ÷ n)^n − 1 |
 | Cash | Discount yield | (Par − price) ÷ price × 365 ÷ days |
 | FX | Forward rate | Spot × (1 + quote rate × t) ÷ (1 + base rate × t) |
+| FX | Pips made or lost | Closing bid − opening offer, counted in units of 0.0001 |
 | Derivatives | Futures fair value | Cash × \[1 + (interest − dividend yield) × t\] |
 | Derivatives | Call breakeven | Strike + premium |
 | Derivatives | Put breakeven | Strike − premium |
 | Derivatives | Hedge contracts | Portfolio × beta ÷ (index × £10) |
 | Portfolio | CAPM | Rf + beta × (Rm − Rf) |
+| Portfolio | Market return implied by CAPM | Rf + (expected return − Rf) ÷ beta |
 | Portfolio | Alpha | Actual return − CAPM return |
 | Portfolio | Sharpe ratio | (Return − Rf) ÷ standard deviation |
+| Portfolio | Standard deviation from a Sharpe ratio | (Return − Rf) ÷ Sharpe ratio |
+| Portfolio | Correlation | Covariance ÷ (standard deviation of A × standard deviation of B) |
+| Portfolio | Holding period return | (End value − start value + income) ÷ start value |
+| Portfolio | Equal-weight target | Portfolio value ÷ number of holdings |
 | Portfolio | Real return | (1 + nominal) ÷ (1 + inflation) − 1 |
 | Portfolio | Future value | PV × (1 + r)^n |
+| Portfolio | Present value | FV ÷ (1 + r)^n |
 
 ### Tax table figures you will be given (2026/27)
 
@@ -1003,12 +1159,18 @@ No formula sheet is provided in the exam, so these need to be memorised. Tax tab
 | Starting rate for savings | 0% on up to £5,000 |
 | CGT rates | 18% and 24%. Trustees and personal representatives 24% |
 | CGT annual exempt amount | £3,000 individuals, £1,500 trusts |
+| CGT chattels exemption | £6,000 |
+| Business asset disposal relief | 18% on lifetime gains up to £1m |
 | Trust income rates | Discretionary: 39.35% dividends, 45% other. Interest in possession: 10.75% dividends, 20% other |
-| IHT | Nil-rate band £325,000, 40% on death. Business relief 100% on the first £2.5m of qualifying assets, 50% for AIM shares |
+| IHT | Nil-rate band £325,000, residence nil-rate band £175,000, 40% on death, 36% if 10% of the net estate goes to charity |
+| IHT business and agricultural relief | 100% on the first £2.5m of combined qualifying assets, 50% above that, and 50% for AIM shares |
+| Pensions | Annual allowance £60,000, money purchase annual allowance £10,000, lump sum allowance £268,275 |
 | Corporation tax | 19% small profits, 25% main rate |
 | VAT | 20% |
 
-Source: specimen tax tables in the [2026/27 exam guide](https://media.umbraco.io/ciigroup-dxp/atzhke4k/j12_examination_guide_for_exams_from_1_september_2026_to_31_august_2027.pdf).
+The tables also give National Insurance, stamp duty land tax on property and social security benefits, none of which matter for J12. They do NOT give ISA limits, stamp duty and SDRT on shares, the PTM levy, FSCS limits or VCT and EIS rates. Learn those from the next table.
+
+Source: the [CII tax tables for 2026/27](https://media.umbraco.io/ciigroup-dxp/opdjxmi3/cii-tax-tables-2026-27-final-26112026.pdf) and the specimen tables in the [2026/27 exam guide](https://media.umbraco.io/ciigroup-dxp/atzhke4k/j12_examination_guide_for_exams_from_1_september_2026_to_31_august_2027.pdf).
 
 ### Figures not in the tax tables
 
@@ -1018,11 +1180,15 @@ Source: specimen tax tables in the [2026/27 exam guide](https://media.umbraco.io
 | Depositary receipt and clearance entry | 1.5% |
 | PTM levy | £1.50 on trades over £10,000 ([Takeover Panel](https://thetakeoverpanel.org.uk/wp-content/uploads/2024/08/Panel-Statement-2024_19.pdf)) |
 | ISA allowance | £20,000 |
-| FSCS | £120,000 deposits, £85,000 investments |
+| FSCS | £120,000 deposits per person per firm, £1.4m for temporary high balances, £85,000 investments |
 | Settlement | Shares T+2, gilts T+1, US T+1. UK shares move to T+1 on 11 October 2027 ([FCA](https://www.fca.org.uk/markets/about-t1-settlement)) |
 | Gilt ex-dividend period | 7 business days |
 | Index-linked gilt lag | 8 months (pre-2005 issues), 3 months (later issues) |
-| Shareholding disclosure | 3% then every 1% (UK issuers) |
+| Shareholding disclosure | 3% then every 1% (UK issuers), counted together with a spouse's holding |
+| Issuer reports | Annual within 4 months, half-yearly within 3 months |
+| PDMR dealings | Notified within 3 business days. No dealing in the 30 days before results |
+| SETS limit order | Can stay on the order book for up to 90 calendar days |
+| SETS trading day | Opening auction 07:50 to 08:00, continuous trading to 16:30, closing auction to 16:35 |
 | Net short position | 0.2% to the FCA, then every 0.1% ([FCA](https://www.fca.org.uk/markets/short-selling)) |
 | Takeover thresholds | 30% mandatory bid, over 50% acceptance, 90% squeeze-out, 1% dealing disclosure, 28 days put up or shut up |
 | Company votes | Over 50% ordinary resolution, 75% special resolution |
@@ -1030,562 +1196,596 @@ Source: specimen tax tables in the [2026/27 exam guide](https://media.umbraco.io
 | Prospectus exceptions | Fewer than 150 people, £5m, 75% for further issues ([FCA PS25/9](https://www.fca.org.uk/publications/policy-statements/ps25-9-new-rules-public-offers-admissions-trading-regime)) |
 | REIT | 90% of rental profits distributed, 20% withheld |
 | Investment trust | Retain no more than 15% of income |
-| VCT relief | 20% from 6 April 2026 ([HMRC](https://www.gov.uk/government/publications/enterprise-investment-scheme-eis-and-venture-capital-trusts-vct-changes)) |
+| VCT relief | 20% from 6 April 2026, on new shares up to £200,000 a year, held 5 years ([HMRC](https://www.gov.uk/government/publications/enterprise-investment-scheme-eis-and-venture-capital-trusts-vct-changes)) |
+| EIS relief | 30% on up to £1m a year, shares held 3 years |
 | Insider dealing | Up to 10 years |
 | CFD leverage (retail) | 30:1, 20:1, 10:1, 5:1. Close-out at 50% of margin |
 | Normal distribution | 68%, 95%, 99.7% |
 
+### Announced changes that are not examinable
+
+The exam tests the law as it stands for 2026/27. These changes have been announced for later dates and will not be tested this year, so do not let the news confuse you.
+
+- Tax on savings and property income rises to 24%, 44% and 49% from 6 April 2027. Dividend rates stay the same.
+- The business asset disposal relief limit halves to £500,000 from 6 April 2027, when a new Founders' Relief starts.
+- A Securities Transfer Tax is due to replace stamp duty and SDRT on shares from late 2027.
+- UK and EU share settlement moves to T+1 on 11 October 2027.
+- The FCA's full authorisation regime for cryptoasset firms starts on 25 October 2027.
+
 ## 9. Practice exam 1
 
-75 questions, 2 hours, one mark each. Pass mark 49. Assume tax year 2026/27 and UK resident clients. Use the tax figures in section 8 as your tax tables. Answers are in section 11. These questions are written for this guide to match the syllabus weighting. They are not CII questions.
+75 questions, 2 hours, one mark each. Pass mark 49. Assume tax year 2026/27 and that every client has long-term UK residence status. Use the tax table figures in section 8 as your tax tables. Answers are in section 11. These questions are written for this guide in the style of the CII specimen papers and follow the syllabus weighting. They are not CII questions.
 
 ### Section A: 60 standalone questions
 
-**1.** A 4½% Treasury gilt has a clean price of £96.40. What is its running yield?
+**1.** Priya buys a conventional gilt for settlement four business days before its next coupon date. She should be aware that
 
-- A. 4.34%
-- B. 4.50%
-- C. 4.67%
-- D. 4.82%
+- A. she will pay the clean price plus a full half-year of accrued interest.
+- B. she will pay the clean price less rebate interest, because the seller keeps the next coupon.
+- C. the next coupon will be split between her and the seller by the registrar.
+- D. the trade cannot settle until after the coupon has been paid.
 
-**2.** An investor buys £10,000 nominal of a 5% gilt at a clean price of £98.50, 73 days after the last coupon in a 182 day coupon period. What is the total consideration?
+**2.** Marcus buys £20,000 nominal of a 4% Treasury gilt at a clean price of £97.25. Settlement is 45 days after the last coupon date, in a coupon period of 182 days. Ignoring dealing costs, how much does he pay?
 
-- A. £9,850.00
-- B. £9,950.27
-- C. £10,050.55
-- D. £10,100.00
+- A. £19,351.10
+- B. £19,450.00
+- C. £19,548.90
+- D. £19,647.80
 
-**3.** A gilt is bought for settlement during its ex-dividend period. Which statement is correct?
+**3.** A corporate bond with a 3.5% coupon is priced at £94.00 and will be redeemed at par in exactly four years. Using the simplified method, what is its gross redemption yield?
 
-- A. The buyer receives the next coupon and pays accrued interest to the seller
-- B. Settlement is delayed until after the coupon date
-- C. No accrued interest adjustment is made
-- D. The buyer does not receive the next coupon and the dirty price is below the clean price
-
-**4.** A 3% bond with exactly 5 years to redemption at par is priced at £90. What is its simplified gross redemption yield?
-
-- A. 3.33%
+- A. 3.72%
 - B. 5.00%
-- C. 5.33%
-- D. 5.56%
+- C. 5.22%
+- D. 5.32%
 
-**5.** A bond priced at £105 has a modified duration of 8.2. If yields fall by 0.25%, the price will be approximately:
+**4.** Bond X has a modified duration of 3.2 and bond Y has a modified duration of 11.5. If the yields on both bonds fall by 0.5%, it can be expected that
 
-- A. £107.15
-- B. £102.85
-- C. £105.26
-- D. £113.61
+- A. bond X will rise in price by about 3.2%.
+- B. bond X will rise in price by more than bond Y.
+- C. bond Y will fall in price by about 5.75%.
+- D. bond Y will rise in price by about 5.75%.
 
-**6.** Which of these bonds has the highest modified duration, assuming similar yields?
+**5.** Farah is comparing an index-linked gilt issued in 1992 with one issued in 2013. She should be aware that the 2013 gilt
 
-- A. 6% coupon, 5 years to maturity
-- B. 2% coupon, 20 years to maturity
-- C. 6% coupon, 20 years to maturity
-- D. Zero coupon, 5 years to maturity
+- A. has its payments linked to the Consumer Prices Index rather than the Retail Prices Index.
+- B. is uplifted with a three-month lag, compared with eight months for the 1992 gilt.
+- C. is uplifted with an eight-month lag, compared with three months for the 1992 gilt.
+- D. has an index-linked redemption payment but fixed coupons.
 
-**7.** An index-linked gilt first issued in 2012 has its cash flows adjusted by reference to:
+**6.** A fund manager wants a German government bond that is issued with a five-year maturity. He is most likely to buy
 
-- A. RPI with a 3 month lag
-- B. RPI with an 8 month lag
-- C. CPI with a 3 month lag
-- D. CPI with an 8 month lag
+- A. a Bobl.
+- B. a Bubill.
+- C. a Bund.
+- D. a Schatz.
 
-**8.** How do US Treasury notes differ from US Treasury bills?
+**7.** Company X issues two bonds that are identical except that one can be called by the company from year five. An investor comparing them should expect the callable bond to
 
-- A. Notes are issued at a discount and pay no coupon
-- B. Notes have original maturities of more than 20 years
-- C. Notes have maturities of 2 to 10 years and pay semi-annual coupons
-- D. Notes pay coupons annually
+- A. have a higher duration than the non-callable bond.
+- B. offer a higher yield, to compensate for the risk of early redemption when interest rates fall.
+- C. offer a lower yield, because the call option benefits the investor.
+- D. trade at a higher price than the non-callable bond.
 
-**9.** Standard & Poor's cuts a company's bond rating from BBB− to BB+. The most likely result is that:
+**8.** Fitch cuts its rating on company Y's bonds from BBB− to BB+. What is the most likely consequence?
 
-- A. the price rises and the yield falls
-- B. the bond stays investment grade with no price effect
-- C. the coupon automatically increases
-- D. the bond becomes sub-investment grade, its price falls and its spread widens
+- A. Company Y will be able to issue new bonds with a lower coupon.
+- B. The bonds remain investment grade and their price is unaffected.
+- C. The bonds' price rises because their running yield has increased.
+- D. Funds restricted to investment grade bonds may be forced to sell, pushing the price down.
 
-**10.** On a company's liquidation, which of these ranks highest?
+**9.** Company Z is being wound up. Its capital includes a debenture secured by a fixed charge, unsecured loan stock, subordinated loan stock and preference shares. In which order will these holders be repaid?
 
-- A. Unsecured loan stock
-- B. Preference shares
-- C. A debenture secured by a floating charge
-- D. Subordinated bonds
+- A. Debenture, subordinated loan stock, unsecured loan stock, preference shares.
+- B. Debenture, unsecured loan stock, subordinated loan stock, preference shares.
+- C. Preference shares, debenture, unsecured loan stock, subordinated loan stock.
+- D. Unsecured loan stock, debenture, subordinated loan stock, preference shares.
 
-**11.** Compared with an otherwise identical non-callable bond, a callable bond will normally offer:
+**10.** Sanjay holds permanent interest bearing shares (PIBS) issued by a building society. He should be aware that
 
-- A. a higher yield, because the call option benefits the issuer
-- B. a lower yield, because the call option benefits the investor
-- C. the same yield
-- D. a lower yield, because it has a shorter life
+- A. a missed interest payment must be made up in a later year.
+- B. his capital is protected by the Financial Services Compensation Scheme as a deposit.
+- C. the society must redeem them at par after 20 years.
+- D. they are irredeemable and rank behind the society's depositors and other creditors.
 
-**12.** Permanent interest bearing shares (PIBS) are:
+**11.** A bond fund manager expects interest rates to rise sharply and wants the holding whose price will be least affected. Which should she choose?
 
-- A. covered by the FSCS deposit limit
-- B. irredeemable, with non-cumulative interest
-- C. redeemable at par on a fixed date
-- D. ranked ahead of depositors on a winding up
+- A. A 20-year conventional gilt.
+- B. A 20-year zero coupon bond.
+- C. A five-year fixed rate corporate bond.
+- D. A floating rate note.
 
-**13.** A company announces a 1 for 5 rights issue at 300p. The cum-rights share price is 360p. What is the theoretical ex-rights price?
+**12.** Elena invests £50,000 in Treasury 3¾% stock at a clean price of £93.75. Ignoring accrued interest and dealing costs, how much interest will she receive each year?
 
-- A. 330p
-- B. 348p
-- C. 350p
-- D. 355p
+- A. £1,757.81
+- B. £1,875.00
+- C. £2,000.00
+- D. £2,133.33
 
-**14.** A company has profit after tax of £8m, pays preference dividends of £0.5m and has 30m ordinary shares priced at 400p. What is its price earnings ratio?
+**13.** Company X announces a 2 for 9 rights issue at 310p a share when its shares are trading at 365p. What is the theoretical ex-rights price?
 
-- A. 12.5
-- B. 16.0
-- C. 15.0
-- D. 18.8
+- A. 338p
+- B. 355p
+- C. 360p
+- D. 365p
 
-**15.** A company has earnings per share of 24p and pays a dividend of 9.6p per share. What is its payout ratio?
+**14.** Company Y has earnings per share of 32p, pays a dividend of 12.8p a share and has a share price of 480p. It can be deduced that
 
-- A. 40%
-- B. 25%
-- C. 60%
-- D. 250%
+- A. the dividend cover is 2.5.
+- B. the dividend yield is 6.67%.
+- C. the payout ratio is 60%.
+- D. the price earnings ratio is 37.5.
 
-**16.** A company has current assets of £900,000, including inventory of £300,000, and current liabilities of £500,000. What is its acid test ratio?
+**15.** Companies X and Y both have a current ratio of 1.8. Company X has an acid test ratio of 0.7 and company Y has an acid test ratio of 1.5. This indicates that company X
 
-- A. 0.6
-- B. 1.67
-- C. 1.8
-- D. 1.2
+- A. has less long-term debt than company Y.
+- B. holds a larger proportion of its current assets as inventory.
+- C. is more profitable than company Y.
+- D. owes more to its trade suppliers than company Y.
 
-**17.** An investor holds 600 shares priced at 450p. After a 1 for 2 bonus issue, and assuming no other price movement, the investor will hold:
+**16.** Company Z subdivides each of its £1 ordinary shares into four 25p shares. Before the change Tomasz held 500 shares priced at 1,260p. Immediately afterwards he is most likely to hold
 
-- A. 900 shares at 300p
-- B. 900 shares at 450p
-- C. 1,200 shares at 225p
-- D. 600 shares at 300p
+- A. 125 shares priced at about 5,040p.
+- B. 500 shares priced at about 315p.
+- C. 2,000 shares priced at about 315p.
+- D. 2,000 shares priced at about 1,260p.
 
-**18.** What distinguishes cumulative preference shares?
+**17.** Company X has paid no dividend on its 6% cumulative preference shares for the last two years. Before it can pay an ordinary dividend this year, it must pay its preference shareholders
 
-- A. A missed dividend is lost permanently
-- B. They share in profits above a set level
-- C. They always carry full voting rights
-- D. Dividend arrears must be paid before any ordinary dividend
+- A. nothing, because preference dividends are paid at the directors' discretion.
+- B. this year's dividend only.
+- C. this year's dividend and one year of arrears.
+- D. this year's dividend and two years of arrears.
 
-**19.** An American depositary receipt (ADR) over a UK company's shares is:
+**18.** Kwame holds American depositary receipts (ADRs) representing shares in a UK company. He should be aware that
 
-- A. denominated in sterling and settled through CREST
-- B. denominated in US dollars, issued by a depositary bank, with dividends paid in dollars
-- C. available only for emerging market companies
-- D. a derivative with no entitlement to dividends
+- A. he is entered on the company's register of members as the owner of the shares.
+- B. his dividends are paid in sterling and he must arrange the conversion himself.
+- C. the receipts can only be traded on the London Stock Exchange.
+- D. the depositary bank is the registered holder of the underlying shares.
 
-**20.** Which of these indices is price weighted?
+**19.** An investor compares the FTSE 100, the Dow Jones Industrial Average and the Nikkei 225. Which statement is correct?
 
-- A. FTSE 100
-- B. S&P 500
-- C. Dow Jones Industrial Average
-- D. TOPIX
+- A. All three are weighted by market capitalisation.
+- B. Only the Dow Jones Industrial Average is weighted by share price.
+- C. Only the FTSE 100 is weighted by market capitalisation.
+- D. Only the Nikkei 225 is weighted by market capitalisation.
 
-**21.** An account pays a nominal 4.8% a year with interest credited monthly. What is the effective annual rate?
+**20.** Company Y owes £2m to a supplier, payable in 60 days. On its balance sheet this amount appears within
 
-- A. 4.80%
-- B. 4.85%
-- C. 4.91%
-- D. 5.04%
+- A. current assets.
+- B. current liabilities.
+- C. non-current liabilities.
+- D. shareholders' funds.
 
-**22.** UK Treasury bills are:
+**21.** A deposit account pays a nominal rate of 5.2% a year, with interest credited quarterly. What is its annual equivalent rate (AER)?
 
-- A. issued at a discount by the DMO and redeemed at par
-- B. issued with a semi-annual coupon
-- C. issued by the Bank of England with a five year term
-- D. long-dated instruments used to fund the government's capital spending
+- A. 1.30%
+- B. 5.20%
+- C. 5.27%
+- D. 5.30%
 
-**23.** A warrant priced at 45p gives the right to subscribe for one share at 150p. The share price is 180p. What is the conversion premium?
+**22.** A 91-day Treasury bill is bought at £98.90 per £100 nominal and held to maturity. What is the annualised yield on the purchase price?
 
-- A. 8.3%
-- B. 10.0%
-- C. 16.7%
-- D. 25.0%
+- A. 1.11%
+- B. 4.41%
+- C. 4.46%
+- D. 4.51%
 
-**24.** A share is priced at 320p and a warrant over it at 64p. What is the gearing ratio?
+**23.** A warrant priced at 62p gives the right to subscribe for one share in company X at 240p. The share price is 280p. What is the warrant's conversion premium?
 
-- A. 0.2
-- B. 4.0
-- C. 6.4
-- D. 5.0
+- A. 7.86%
+- B. 9.17%
+- C. 22.14%
+- D. 35.48%
 
-**25.** How does a covered warrant differ from a conventional company warrant?
+**24.** Leila is comparing a warrant issued by company Y with a covered warrant over company Y's shares issued by an investment bank. She should be aware that
 
-- A. It is issued by the company and dilutes shareholders on exercise
-- B. It is issued by a financial institution and no new shares are created on exercise
-- C. It can only give a right to buy
-- D. Purchases carry SDRT at 0.5%
+- A. both will lead to company Y issuing new shares if they are exercised.
+- B. only the covered warrant exposes her to the credit risk of a third-party issuer.
+- C. only the warrant issued by company Y can be bought as a put.
+- D. the covered warrant is likely to have the longer life.
 
-**26.** A retail client buys a CFD over 5,000 shares at 240p with a 20% margin requirement and closes the position at 252p. Ignoring financing, what were the initial margin and the profit?
+**25.** Ravi deposits £15,000 as margin with a CFD provider that requires 20% margin on shares in company Z. He uses the full amount to open a long position at 600p and closes it at 570p. Ignoring financing and other costs, what is his loss?
 
-- A. £2,400 margin and £600 profit
-- B. £12,000 margin and £600 profit
-- C. £2,400 margin and £120 profit
-- D. £600 margin and £2,400 profit
+- A. £750
+- B. £3,000
+- C. £3,750
+- D. £3,947
 
-**27.** How is a UK individual's share CFD position treated for tax?
+**26.** An investor who expects company X's share price to fall opens a short contract for difference (CFD) instead of selling shares. One feature of the CFD is that
 
-- A. Stamp duty at 0.5% on opening, gains exempt from CGT
-- B. SDRT at 0.5% on opening, profits subject to income tax
-- C. No stamp duty, profits free of all tax
-- D. No stamp duty, gains subject to CGT
+- A. it expires on a fixed date set by the exchange.
+- B. she has the right to vote at company X's general meetings.
+- C. no stamp duty reserve tax is payable when the position is opened.
+- D. she will be credited with any dividend paid while the position is open.
 
-**28.** An investment trust has total assets of £260m, borrowings of £40m and 110m shares in issue priced at 172p. The shares trade at:
+**27.** In an authorised unit trust, the legal owner of the fund's investments is the
 
-- A. a 14.0% premium
-- B. a 16.3% discount
-- C. a 14.0% discount
-- D. a 27.2% discount
+- A. authorised corporate director.
+- B. depositary.
+- C. manager.
+- D. trustee.
 
-**29.** A single-priced OEIC protects continuing investors from the dealing costs of large redemptions by applying:
+**28.** An investment trust has total assets of £412m, borrowings of £52m and 150 million shares in issue. Its share price is 216p. The shares are trading at
 
-- A. a bid-offer spread
-- B. a dilution levy
-- C. equalisation
-- D. a performance fee
+- A. a discount of 10.0%.
+- B. a discount of 11.1%.
+- C. a discount of 21.4%.
+- D. a premium of 10.0%.
 
-**30.** The zero dividend preference shares of a split capital trust have a hurdle rate of −3%. This means that:
+**29.** An investment trust has total assets of £200m, financed by £40m of borrowings and £160m of shareholders' funds. If its total assets fall in value by 10%, its net asset value will fall by
 
-- A. the trust's assets must grow by 3% a year to repay the zeros
-- B. the zeros yield 3% a year to redemption
-- C. the zeros trade at a 3% discount
-- D. the trust's assets can fall by 3% a year and the zeros will still be repaid in full
+- A. 2.5%
+- B. 8.0%
+- C. 10.0%
+- D. 12.5%
 
-**31.** A fund manager who buys shares that are out of favour, against prevailing market sentiment, is following which style?
+**30.** The zero dividend preference shares of a split capital investment trust have a hurdle rate of −4% a year. This means that
 
-- A. Contrarian
-- B. Momentum
-- C. Growth at a reasonable price
-- D. Passive
+- A. the trust's assets can fall by 4% a year until wind-up and the zeros will still be repaid in full.
+- B. the trust's assets must grow by 4% a year for the zeros to be repaid in full.
+- C. the zeros are guaranteed to return 4% a year less than the trust's income shares.
+- D. the zeros will lose 4% of their value each year.
 
-**32.** An index fund uses a computer model, based on historic returns and correlations, to select a subset of shares expected to track the index. This method is:
+**31.** Fund manager X buys shares that have risen strongly over the past year, expecting the trend to continue. Fund manager Y buys neglected shares that trade on low price earnings ratios. Their styles are best described as
 
-- A. full replication
-- B. synthetic replication
-- C. optimisation
-- D. active quantitative management
+- A. X contrarian and Y growth.
+- B. X growth at a reasonable price and Y momentum.
+- C. X momentum and Y value.
+- D. X value and Y momentum.
 
-**33.** Which risk is specific to a synthetic ETF compared with a physical ETF?
+**32.** Compared with a physically replicated ETF that tracks the same index, a synthetic ETF exposes an investor to additional
 
-- A. The risk of a persistent discount to NAV because it is closed-ended
-- B. Counterparty risk on the swap provider
-- C. Liability to stamp duty on purchase
-- D. Inability to trade during market hours
+- A. counterparty risk, because the index return is delivered through a swap.
+- B. currency risk, because the swap is always priced in US dollars.
+- C. liquidity risk, because it cannot be traded during market hours.
+- D. stamp duty reserve tax on purchases.
 
-**34.** An exchange-traded note (ETN) is best described as:
+**33.** Amit wants exposure to the gold price and is choosing between a physically backed gold exchange-traded commodity (ETC) and shares in a gold mining company. He should be aware that the mining shares
 
-- A. a security physically backed by the commodity it tracks
-- B. a UCITS fund listed on an exchange
-- C. a closed-ended investment company
-- D. an unsecured debt security carrying the credit risk of its issuer
+- A. are exempt from stamp duty reserve tax because their value depends on a commodity.
+- B. are exposed to operational and management risks that do not affect the ETC.
+- C. will always move by the same percentage as the gold price.
+- D. give him legal ownership of gold bullion held in a vault.
 
-**35.** A UK resident higher rate taxpayer fully surrenders an offshore investment bond. The chargeable gain is:
+**34.** Grace, a higher-rate taxpayer, fully surrenders a UK (onshore) investment bond and makes a chargeable gain. The gain is
 
-- A. subject to income tax at 40% with no tax credit
-- B. subject to CGT at 24%
-- C. subject to income tax at 20% after a 20% credit
-- D. free of tax
+- A. subject to capital gains tax at 24%.
+- B. subject to income tax, with basic rate tax treated as already paid.
+- C. subject to income tax at 40%, with no credit for tax paid within the fund.
+- D. tax-free, because the life fund has already paid tax.
 
-**36.** An authorised firm may promote an unregulated collective investment scheme to:
+**35.** Henry invested £80,000 in an investment bond and has taken no withdrawals. In the fifth policy year, what is the most he can withdraw without an immediate tax charge?
 
-- A. any retail client on an execution-only basis
-- B. any person, provided a risk warning is given
-- C. certified high net worth and certified sophisticated investors
-- D. retail clients only within an ISA
+- A. £4,000
+- B. £20,000
+- C. £24,000
+- D. £80,000
 
-**37.** A dealer quotes GBP/USD at 1.2640/1.2645. A UK client wants to buy $50,000. What is the sterling cost?
+**36.** Mei holds a structured deposit and a structured investment in the form of a listed note, both outside an ISA. The returns on these are normally
 
-- A. £39,541.32
-- B. £39,556.96
-- C. £63,200.00
-- D. £63,225.00
+- A. both subject to capital gains tax.
+- B. both subject to income tax.
+- C. subject to capital gains tax on the deposit and income tax on the note.
+- D. subject to income tax on the deposit and capital gains tax on the note.
 
-**38.** An investor buys a put option with a strike price of 400p for a premium of 22p. At expiry the share price is 355p. What is the result per share?
+**37.** A UK company must pay a US supplier $250,000. Its bank quotes GBP/USD at 1.3320/1.3328. How much sterling will the payment cost?
 
-- A. 22p loss
-- B. 45p profit
-- C. 23p profit
-- D. 67p profit
+- A. £187,575.03
+- B. £187,631.34
+- C. £187,687.69
+- D. £333,000.00
 
-**39.** A UK retail investor buys bitcoin directly on a crypto exchange. Which statement is correct?
+**38.** Company X's shares are priced at 370p. An investor holds a call option with an exercise price of 380p and a put option with an exercise price of 390p, both over company X's shares. Which statement is correct?
 
-- A. The holding is protected by the FSCS up to £85,000
-- B. Gains are exempt from tax because bitcoin is a currency
-- C. Direct purchases by retail investors are prohibited by the FCA
-- D. Gains are subject to CGT and the purchase has no FSCS protection
+- A. Both options have intrinsic value.
+- B. Neither option has intrinsic value.
+- C. Only the call option has intrinsic value.
+- D. Only the put option has intrinsic value.
 
-**40.** Which SETS order type executes immediately for as much as possible at the stated price or better, with any remainder cancelled?
+**39.** Dylan buys bitcoin directly through an overseas exchange and sells it a year later at a profit. He should be aware that
 
-- A. Fill or kill
-- B. Execute and eliminate
-- C. Iceberg
-- D. Limit
+- A. his gain is subject to capital gains tax and the holding had no FSCS protection.
+- B. his gain is tax-free, because bitcoin is a currency.
+- C. his holding was protected by the FSCS up to £85,000.
+- D. the FCA guaranteed the value of his holding while he owned it.
 
-**41.** On a normal trading day, at what time does SETS continuous trading end and the closing auction call begin?
+**40.** A broker enters a fill or kill order on SETS to buy 50,000 shares in company Y with a limit of 402p. The order book shows 35,000 shares offered at 401p and 40,000 offered at 404p. What happens?
 
-- A. 16:00
-- B. 16:20
-- C. 16:30
-- D. 16:35
+- A. 35,000 shares are bought at 401p and 15,000 at 404p.
+- B. 35,000 shares are bought at 401p and the balance is cancelled.
+- C. 35,000 shares are bought at 401p and the balance stays on the order book.
+- D. No shares are bought and the order is cancelled.
 
-**42.** The SETSqx trading service is best described as:
+**41.** A fund manager wants to deal at the official closing price of a FTSE 100 share on SETS. Her order should take part in the
 
-- A. market maker quotes combined with scheduled auctions, for less liquid securities
-- B. a continuous order-driven book for FTSE 100 shares
-- C. the DMO's platform for gilt auctions
-- D. the order book for international depositary receipts
+- A. closing auction between 4.30pm and 4.35pm.
+- B. intraday auction at 12 noon.
+- C. last minute of continuous trading before 4.30pm.
+- D. opening auction between 7.50am and 8.00am.
 
-**43.** In an auction of a conventional gilt, successful competitive bidders pay:
+**42.** At an auction of a conventional gilt, £3,600m of stock is available to competitive bidders. X bids for £2,000m at £99.80, Y for £1,500m at £99.75 and Z for £1,000m at £99.70. There are no other bids. What is the outcome?
 
-- A. the lowest accepted price
-- B. the average accepted price
-- C. a price fixed in advance by the DMO
-- D. the price they each bid
+- A. All three are scaled back in proportion and pay £99.75.
+- B. X and Y are filled in full and Z receives £100m, with all three paying £99.70.
+- C. X and Y are filled in full and Z receives £100m, with each paying the price it bid.
+- D. X and Y are filled in full at £99.80 and Z receives nothing.
 
-**44.** Under MiFID II, an organised trading facility (OTF) is a venue that:
+**43.** An investment bank regularly executes client orders in shares against its own book, outside any trading venue, on an organised, frequent, systematic and substantial basis. Under MiFID II the bank is acting as
 
-- A. trades equities only, under non-discretionary rules
-- B. trades non-equity instruments, with the operator exercising discretion
-- C. is an investment firm dealing bilaterally on own account
-- D. must be operated by a recognised investment exchange
+- A. a multilateral trading facility.
+- B. a regulated market.
+- C. a systematic internaliser.
+- D. an organised trading facility.
 
-**45.** The main attraction of a dark pool for an institutional investor is:
+**44.** A pension fund wants to sell a very large shareholding without revealing the order to the market before it trades. It is most likely to use a dark pool because
 
-- A. reduced market impact for large orders, because there is no pre-trade transparency
-- B. exemption from post-trade reporting
-- C. exemption from best execution
-- D. guaranteed execution at the mid price
+- A. orders are not displayed before execution, which limits market impact.
+- B. trades are never reported, so other investors cannot learn of the sale.
+- C. a dark pool guarantees a better price than the lit order book.
+- D. only market makers are allowed to trade in a dark pool.
 
-**46.** A company admitted to AIM must at all times retain:
+**45.** On Monday a UK investor buys shares on the New York Stock Exchange and shares on Xetra in Frankfurt. Assuming no public holidays, the trades settle on
 
-- A. a sponsor approved by the FCA
-- B. a gilt-edged market maker
-- C. a nominated adviser
-- D. a free float of at least 25%
+- A. Tuesday for both.
+- B. Tuesday for New York and Wednesday for Frankfurt.
+- C. Wednesday for both.
+- D. Wednesday for New York and Tuesday for Frankfurt.
 
-**47.** Under the Takeover Code, a mandatory offer is triggered when a person, with any concert parties, acquires an interest in shares carrying what percentage of voting rights?
+**46.** Company Z is applying for its ordinary shares to be admitted to the Official List in the equity shares (commercial companies) category. It must
 
-- A. 25%
-- B. 30%
-- C. 50%
-- D. 75%
+- A. appoint a nominated adviser for as long as it remains listed.
+- B. appoint a sponsor.
+- C. have a market capitalisation of at least £700m.
+- D. show a three-year revenue-earning track record.
 
-**48.** Which method of bringing a company to market raises no new money?
+**47.** Company X holds 27% of the voting shares of company Y. It buys a further 4% at 480p a share, the highest price it has paid in the last 12 months. Under the Takeover Code, company X must
 
-- A. Placing
-- B. Offer for sale
-- C. Offer for subscription
-- D. Introduction
+- A. make a cash offer to all other shareholders at not less than 480p a share.
+- B. make an offer to all other shareholders at any price, provided it is in cash.
+- C. sell shares to bring its holding back below 30% within 28 days.
+- D. take no action until its holding passes 50%.
 
-**49.** When executing an order for a retail client, the best possible result is determined mainly by:
+**48.** Company Z's shares are already widely held by the public. It wants them admitted to listing without raising new money. The most suitable method is
 
-- A. price alone
-- B. speed of execution
-- C. total consideration
-- D. likelihood of settlement
+- A. an introduction.
+- B. an offer for sale.
+- C. an offer for subscription.
+- D. a placing.
 
-**50.** A firm aggregates a client's order with an order for its own account and the combined order is only partly filled. The firm should normally:
+**49.** A firm executes an order for a retail client. To meet its best execution obligation, the firm must judge the best possible result in terms of
 
-- A. allocate to the client in priority to itself
-- B. always allocate pro rata
-- C. allocate to itself first
-- D. cancel the whole trade
+- A. the likelihood of settlement.
+- B. the price alone.
+- C. the speed of execution.
+- D. the total consideration, being the price and the costs of execution.
 
-**51.** What is the maximum penalty for insider dealing under the Criminal Justice Act 1993?
+**50.** A firm aggregates a client's order to buy 10,000 shares with its own order for 10,000 of the same shares. Only 12,000 shares can be bought. In normal circumstances the firm should allocate
 
-- A. 2 years' imprisonment
-- B. 7 years' imprisonment and an unlimited fine
-- C. A civil fine only
-- D. 10 years' imprisonment and an unlimited fine
+- A. 2,000 shares to the client and 10,000 to itself.
+- B. 6,000 shares to the client and 6,000 to itself.
+- C. 10,000 shares to the client and 2,000 to itself.
+- D. no shares to either until the whole order has been completed.
 
-**52.** An investor buys 3,000 shares at 412p through CREST in a company that has been on the LSE Main Market for many years. How much SDRT is payable?
+**51.** A trader places a series of large buy orders in company Y's shares, intending to cancel them before they trade, so that the price rises and he can sell his own holding at a profit. This is
 
-- A. £60.00
-- B. £61.80
-- C. £65.00
-- D. £185.40
+- A. churning.
+- B. front running.
+- C. insider dealing.
+- D. market manipulation.
 
-**53.** For uncertificated UK shares, legal title passes to the buyer:
+**52.** Through CREST, Nadia buys £36,400 of shares in a UK-incorporated FTSE 100 company, £12,000 of shares in an AIM company and £15,000 of an ETF listed in London. How much stamp duty reserve tax is payable in total?
 
-- A. at settlement, when the CREST register is updated
-- B. when the company's registrar later updates its own record
-- C. on the trade date
-- D. when a share certificate is issued
+- A. £182.00
+- B. £242.00
+- C. £257.00
+- D. £317.00
 
-**54.** In a stock lending transaction, the lender:
+**53.** Shares in a UK company are sold and the trade settles in CREST. Legal title passes to the buyer when
 
-- A. keeps legal title and the right to vote
-- B. pays a fee to the borrower
-- C. transfers legal title and receives manufactured dividends
-- D. is liable to SDRT at 0.5% on the loan
+- A. the Operator register is updated.
+- B. the buyer's broker issues the contract note.
+- C. the company's registrar issues a new share certificate.
+- D. the trade is matched on the order book.
 
-**55.** Under the FCA's client money rules, client money must be:
+**54.** A pension fund lends shares in company X to a hedge fund over the company's dividend record date. The pension fund will
 
-- A. held in the firm's office account
-- B. available for the firm's working capital if disclosed
-- C. reconciled once a year
-- D. held on statutory trust in a segregated client bank account
+- A. lose the dividend altogether.
+- B. receive a manufactured dividend from the borrower.
+- C. receive the dividend directly from company X.
+- D. receive the dividend only if it recalls the shares after the record date.
 
-**56.** An investor's holding in a UK company listed on the Main Market rises from 2.8% to 3.4% of voting rights. The investor must:
+**55.** Olu's shares are held in his stockbroker's pooled nominee account. Which statement is correct?
 
-- A. make no notification until the holding reaches 5%
-- B. notify the issuer within 2 trading days
-- C. notify only the FCA, within 4 trading days
-- D. notify the Takeover Panel within 10 business days
+- A. Olu is the legal owner and the nominee company is the beneficial owner.
+- B. Olu's name appears on each company's share register.
+- C. The stockbroker may use the shares for its own purposes without Olu's consent.
+- D. The nominee company is the legal owner and Olu is the beneficial owner.
 
-**57.** A net short position in a UK listed share must first be notified to the FCA when it reaches what percentage of issued share capital?
+**56.** Which change in an investor's holding of voting rights in a UK company listed on the Main Market does NOT have to be notified to the company?
 
-- A. 0.2%
-- B. 0.5%
-- C. 1%
-- D. 3%
+- A. A fall from 3.2% to 2.9%.
+- B. A rise from 2.8% to 3.1%.
+- C. A rise from 5.2% to 5.9%.
+- D. A rise from 9.9% to 10.1%.
 
-**58.** The semi-strong form of the efficient market hypothesis implies that:
+**57.** A hedge fund's net short position in company Y, a UK listed company, rises from 0.15% to 0.24% of the issued share capital. The fund must
 
-- A. technical analysis will consistently outperform
-- B. even inside information cannot produce excess returns
-- C. analysis of publicly available information cannot consistently produce excess returns
-- D. prices do not respond to new information
+- A. notify company Y within two trading days.
+- B. notify the FCA.
+- C. publish the position through a regulatory information service.
+- D. take no action until the position reaches 0.5%.
 
-**59.** The most likely immediate effect of a new programme of quantitative easing is that:
+**58.** The Bank of England unexpectedly cuts Bank Rate by 0.5%. The most likely immediate effect is that
 
-- A. gilt prices fall and yields rise
-- B. gilt prices rise and yields rise
-- C. gilt prices fall and yields fall
-- D. gilt prices rise and yields fall
+- A. conventional gilt prices fall and sterling strengthens.
+- B. conventional gilt prices fall and sterling weakens.
+- C. conventional gilt prices rise and sterling strengthens.
+- D. conventional gilt prices rise and sterling weakens.
 
-**60.** FTSE 100 index futures are trading well above fair value. Arbitrageurs will:
+**59.** If the UK equity market is efficient in the semi-strong form, it follows that
 
-- A. sell futures and buy the underlying shares
-- B. buy futures and sell the underlying shares
-- C. buy both futures and shares
-- D. sell both futures and shares
+- A. a chartist can outperform consistently but a fundamental analyst cannot.
+- B. a fundamental analyst can outperform consistently but a chartist cannot.
+- C. neither a chartist nor a fundamental analyst can outperform consistently using public information.
+- D. not even an investor with inside information can outperform.
+
+**60.** The FTSE 100 future is trading well below its fair value relative to the cash index. An arbitrageur would be expected to
+
+- A. buy the future and buy the underlying shares.
+- B. buy the future and sell the underlying shares.
+- C. sell the future and buy the underlying shares.
+- D. sell the future and sell the underlying shares.
 
 ### Section B: case studies
 
 #### Case study 1: Helen
 
-Helen is 58 with a salary of £70,000. She has an advisory portfolio of £400,000 with your firm, of which £300,000 is in UK equities with a beta of 1.2. It includes 5,000 shares in Bramley plc bought at £3.00 and now priced at £7.40. She will receive £4,000 of dividends in 2026/27 outside any tax wrapper. She has no capital losses and no other disposals this year. She is worried about a short-term fall in UK shares and is considering a 0.5% Treasury gilt priced at £91 with three years to redemption.
+Helen is 58 and a higher-rate taxpayer with earnings of £78,000. She uses your firm's advisory service and holds the following investments outside any tax wrapper.
 
-**61.** If Helen sells all her Bramley plc shares, how much CGT is due?
+| Holding | Size | Bought at | Price now |
+| --- | --- | --- | --- |
+| Bramley plc, a FTSE 100 company | 6,000 ordinary shares | 250p | 610p |
+| Treasury 0.5% gilt, three years to redemption | £40,000 nominal | £88.00 | £92.00 |
+| Corvid plc, an AIM company | 10,000 ordinary shares | 180p | 135p |
 
-- A. £3,420
-- B. £4,560
-- C. £5,280
-- D. £3,960
+Bramley plc has just paid a dividend of 18p a share, which is Helen's only dividend income this tax year. She has made no disposals so far this tax year and has no losses brought forward. She plans to sell all her Bramley plc and Corvid plc shares and to put £24,000 of the proceeds into the shares of three FTSE 250 companies, £8,000 in each. She thinks UK shares could fall sharply over the next three months.
 
-**62.** Why might the 0.5% gilt suit Helen's tax position?
+**61.** If Helen sells all her Bramley plc and Corvid plc shares at the prices shown, how much capital gains tax will be due?
 
-- A. Its coupons are free of income tax
-- B. Its interest is paid net of 20% tax
-- C. Most of its return is a capital gain, which is exempt from CGT
-- D. It has a higher running yield than higher coupon gilts
+- A. £3,384
+- B. £4,104
+- C. £4,464
+- D. £5,184
 
-**63.** How much income tax is due on Helen's dividends?
+**62.** How much income tax is due on Helen's dividend from Bramley plc?
 
-- A. £376.25
-- B. £1,430.00
-- C. £1,377.25
-- D. £1,251.25
+- A. £62.35
+- B. £207.35
+- C. £228.23
+- D. £386.10
 
-**64.** Which strategy would hedge Helen's UK equity exposure against a short-term market fall without selling shares?
+**63.** If Helen holds the gilt until it is redeemed, her capital gain on it will be
 
-- A. Buy FTSE 100 call options
-- B. Sell FTSE 100 index futures
-- C. Buy FTSE 100 index futures
-- D. Write FTSE 100 put options
+- A. £3,200 and exempt from capital gains tax.
+- B. £3,200 and subject to capital gains tax.
+- C. £4,800 and exempt from capital gains tax.
+- D. £4,800 and subject to capital gains tax.
 
-**65.** You believe Helen's portfolio should be rebalanced. Under her advisory agreement you:
+**64.** Which would protect Helen against a sharp fall in UK shares while leaving her able to benefit if the market rises instead?
 
-- A. may rebalance without reference to her
-- B. may rebalance only at the annual review
-- C. must obtain her agreement to each transaction
-- D. may rebalance and notify her afterwards
+- A. Buying FTSE 100 call options.
+- B. Buying FTSE 100 put options.
+- C. Selling FTSE 100 futures.
+- D. Writing FTSE 100 call options.
 
-#### Case study 2: Marcus
-
-Marcus is 45 and is choosing between two Main Market companies, both listed for many years. The risk-free rate is 4% and the expected market return is 9%.
-
-|  | Company X | Company Y |
-| --- | --- | --- |
-| Share price | 250p | 480p |
-| Earnings per share | 20p | 24p |
-| Dividend per share | 8p | 18p |
-| Beta | 1.4 | 0.7 |
-
-**66.** Which statement about the price earnings ratios is correct?
-
-- A. X is on 8.0 and Y is on 5.0
-- B. X is on 12.5 and Y is on 20.0, so X is the more highly rated
-- C. X is on 20.0 and Y is on 12.5
-- D. X is on 12.5 and Y is on 20.0, so Y is the more highly rated
-
-**67.** What is Company Y's dividend cover?
-
-- A. 0.75
-- B. 1.33
-- C. 3.75
-- D. 20.0
-
-**68.** Using CAPM, the expected returns of X and Y are:
-
-- A. 11.0% and 7.5%
-- B. 12.6% and 6.3%
-- C. 16.6% and 10.3%
-- D. 9.6% and 6.8%
-
-**69.** If the market falls by 10%, the betas suggest that:
-
-- A. X falls 7% and Y falls 14%
-- B. both fall 10%
-- C. X falls 10% and Y is unchanged
-- D. X falls 14% and Y falls 7%
-
-**70.** Marcus buys £24,000 of Company X shares electronically through a broker. Apart from commission, what charges apply?
+**65.** Helen buys the three FTSE 250 holdings through CREST as planned. What will she pay in stamp duty reserve tax and PTM levy in total?
 
 - A. £120.00
-- B. £125.00
-- C. £121.50
-- D. £361.50
+- B. £121.50
+- C. £124.50
+- D. £240.00
+
+#### Case study 2: Daniel
+
+Daniel is 49 and an additional-rate taxpayer. Exactly a year ago he invested £20,000 in each of four securities, all held outside any tax wrapper. He has made no disposals in this tax year and has no losses brought forward.
+
+| Security | Description | Price paid | Price now |
+| --- | --- | --- | --- |
+| Bond W | 6% sterling bond issued by a UK bank, four years to redemption, a qualifying corporate bond | £80.00 | £96.00 |
+| Gilt X | 3% Treasury gilt, three years to redemption | £100.00 | £97.00 |
+| Share Y | FTSE 100 company | 400p | 520p |
+| Share Z | FTSE 250 company | 250p | 300p |
+
+His adviser has produced these figures for the two shares using the capital asset pricing model. The risk-free rate is 3%.
+
+| Share | Expected return | Beta | Standard deviation |
+| --- | --- | --- | --- |
+| Share Y | 7.0% | 0.8 | 4% |
+| Share Z | 11.5% | 1.7 | 9% |
+
+**66.** What return on the market has Daniel's adviser assumed?
+
+- A. 8.0%
+- B. 8.75%
+- C. 9.25%
+- D. 11.5%
+
+**67.** If share Z's returns are normally distributed, in about 95% of years its return can be expected to fall between
+
+- A. −15.5% and +38.5%.
+- B. −6.5% and +29.5%.
+- C. −6.5% and +20.5%.
+- D. +2.5% and +20.5%.
+
+**68.** How much interest does Daniel receive each year from bond W?
+
+- A. £1,200
+- B. £1,440
+- C. £1,500
+- D. £1,875
+
+**69.** Daniel sells all four holdings at the prices shown. How much capital gains tax is due?
+
+- A. £1,680
+- B. £2,400
+- C. £2,496
+- D. £2,640
+
+**70.** Which statement about Daniel's two shares is correct?
+
+- A. Share Y carries more market risk than share Z, because its beta is lower.
+- B. Share Y would be expected to fall by more than the market in a downturn.
+- C. Share Z's higher standard deviation means that it must have a positive alpha.
+- D. Share Z has the higher expected return because it carries more systematic risk.
 
 #### Case study 3: Ingrid
 
-Ingrid is 67, retired and wants income. Her portfolio has an expected return of 6% a year with a standard deviation of 8%, and returns are assumed to be normally distributed. She holds a 5% Treasury gilt with exactly 6 years to redemption, priced at £104. She also holds a Zeta plc convertible bond priced at £115 per £100 nominal, convertible into 25 Zeta shares per £100 nominal. Zeta shares are priced at 420p.
+Ingrid is 66 and a basic-rate taxpayer. Your firm manages her portfolio on a discretionary basis, outside any tax wrapper. It includes the holdings below.
 
-**71.** What is the simplified gross redemption yield on the gilt?
+| Holding | Size | Price now |
+| --- | --- | --- |
+| Alder plc 6% cumulative preference shares of £1 | 20,000 shares | 120p |
+| Zeta plc 4% convertible loan stock, each £100 nominal convertible into 25 ordinary shares | £30,000 nominal | £115.00 |
+| Kestrel Investment Trust plc ordinary shares | 8,000 shares | 540p |
 
-- A. 4.17%
-- B. 4.81%
-- C. 5.00%
-- D. 5.45%
+Zeta plc's ordinary shares are priced at 420p. Kestrel has declared its only dividend of the year, 15p a share, and offers a scrip dividend alternative. The Alder and Kestrel dividends are Ingrid's only dividend income and all of it falls within her basic rate band.
 
-**72.** What is the conversion premium on the Zeta convertible?
+**71.** What are the dividend yield and the annual dividend income on Ingrid's Alder plc preference shares?
 
-- A. 8.7%
-- B. 9.5%
-- C. 15.0%
-- D. 25.0%
+- A. 5.0% and £1,200.
+- B. 5.0% and £1,440.
+- C. 6.0% and £1,200.
+- D. 6.0% and £1,440.
 
-**73.** In about 95% of years, Ingrid's portfolio return would be expected to fall between:
+**72.** If the Kestrel dividend is taken in cash, how much income tax is due on Ingrid's dividend income for the year?
 
-- A. −10% and +22%
-- B. −2% and +14%
-- C. −18% and +30%
-- D. +6% and +22%
+- A. £129.00
+- B. £204.25
+- C. £258.00
+- D. £380.00
 
-**74.** Ingrid expects interest rates to rise sharply. Which holding would fall most in price?
+**73.** What is the conversion premium on the Zeta plc convertible loan stock?
 
-- A. A floating rate note
-- B. A 3 month Treasury bill
-- C. A long-dated, low coupon gilt
-- D. A 1 year fixed term deposit
+- A. 4.8%
+- B. 8.7%
+- C. 9.5%
+- D. 15.0%
 
-**75.** Which of these is one of the four outcomes under the Consumer Duty?
+**74.** If the scrip dividend alternative is taken on the Kestrel shares instead of cash, Ingrid will
 
-- A. Market integrity
-- B. Capital adequacy
-- C. Treating customers fairly
-- D. Price and value
+- A. avoid income tax on the dividend, because no cash is received.
+- B. pay stamp duty reserve tax on the new shares.
+- C. receive existing shares bought for her in the market.
+- D. receive new shares issued by Kestrel and be taxed as if she had taken the cash.
+
+**75.** Because Ingrid's portfolio is managed on a discretionary basis, your firm
+
+- A. does not need to assess suitability, because Ingrid has delegated the decisions.
+- B. must get Ingrid's agreement before each purchase or sale.
+- C. must make sure that each decision to trade is suitable for her and send her periodic statements.
+- D. need only report to Ingrid when she asks for a valuation.
 
 ## 10. Practice exam 2
 
@@ -1593,544 +1793,569 @@ Ingrid is 67, retired and wants income. Her portfolio has an expected return of 
 
 ### Section A: 60 standalone questions
 
-**1.** A gilt strip is:
+**1.** An investor holds a UK gilt, a US Treasury bond and a German Bund. She should expect to receive coupons
 
-- A. an index-linked gilt with a 3 month indexation lag
-- B. a zero coupon instrument created by separating a gilt's coupons and principal
-- C. a gilt with no redemption date
-- D. a Treasury bill with a term over one year
+- A. annually on all three.
+- B. annually on the Bund and twice a year on the other two.
+- C. twice a year on all three.
+- D. twice a year on the Bund and annually on the other two.
 
-**2.** A typical Eurobond is:
+**2.** Company X, a UK company, issues a US dollar Eurobond. A typical feature of the bond is that
 
-- A. in registered form, paying interest semi-annually net of tax
-- B. issued only in euros
-- C. settled through CREST on a T+1 basis
-- D. in bearer form, paying an annual coupon gross, and settled through Euroclear or Clearstream
+- A. interest is paid annually, without deduction of tax.
+- B. it is a registered security settled through CREST.
+- C. it must be listed on the New York Stock Exchange.
+- D. it can be sold only to investors resident in the United States.
 
-**3.** For a bond priced above par, which relationship holds?
+**3.** A gilt with a 6% coupon and five years to redemption is trading at £108. It can be deduced that its
 
-- A. Coupon is greater than running yield, which is greater than gross redemption yield
-- B. Gross redemption yield is greater than running yield, which is greater than coupon
-- C. Coupon, running yield and gross redemption yield are equal
-- D. Running yield is greater than coupon, which is greater than gross redemption yield
+- A. gross redemption yield is higher than its coupon.
+- B. gross redemption yield is higher than its running yield.
+- C. running yield is higher than its coupon.
+- D. running yield is higher than its gross redemption yield.
 
-**4.** A floating rate note:
+**4.** Two-year gilts yield 4.8% and 20-year gilts yield 4.1%. This yield curve is
 
-- A. is highly sensitive to changes in interest rates
-- B. pays a fixed coupon set at issue
-- C. pays a coupon that resets to a reference rate, so its price stays close to par
-- D. pays no coupon and is issued at a deep discount
+- A. flat, suggesting that investors expect interest rates to stay unchanged.
+- B. inverted, suggesting that investors expect interest rates to fall.
+- C. inverted, suggesting that investors expect interest rates to rise.
+- D. normal, suggesting that investors expect interest rates to rise.
 
-**5.** What is the Macaulay duration of a zero coupon bond with 7 years to maturity?
+**5.** A bond has a Macaulay duration of 7.35 years and a gross redemption yield of 5%. If yields rise by 1%, its price can be expected to fall by approximately
 
-- A. 3.5 years
-- B. 6.5 years
-- C. 7.0 years
-- D. It cannot be calculated
+- A. 5.00%
+- B. 7.00%
+- C. 7.35%
+- D. 7.72%
 
-**6.** A bond paying annual coupons has a Macaulay duration of 6.3 years and a gross redemption yield of 5%. What is its modified duration?
+**6.** Two gilts both mature in 15 years. Gilt X has a 1% coupon and gilt Y has a 5% coupon. Compared with gilt Y, gilt X will have
 
-- A. 6.0
-- B. 6.3
-- C. 6.6
-- D. 1.26
+- A. a higher duration and be more sensitive to changes in yields.
+- B. a higher duration and be less sensitive to changes in yields.
+- C. a lower duration and be more sensitive to changes in yields.
+- D. a lower duration and be less sensitive to changes in yields.
 
-**7.** Compared with an equivalent straight bond from the same issuer, a convertible bond normally:
+**7.** A principal strip created from a gilt will be redeemed in exactly 12 years. Its Macaulay duration is
 
-- A. pays a higher coupon
-- B. must be converted at maturity
-- C. ranks behind ordinary shares on liquidation
-- D. pays a lower coupon, because the conversion right has value
+- A. nil.
+- B. less than 12 years.
+- C. 12 years.
+- D. more than 12 years.
 
-**8.** The accrued income scheme applies to an individual whose nominal holdings of securities exceed what amount at any time in the tax year or the previous one?
+**8.** Company Y could issue a five-year conventional bond with a coupon of 6%. If it issues a five-year convertible bond instead, the coupon is likely to be
 
-- A. £1,000
-- B. £5,000
-- C. £10,000
-- D. No threshold applies
+- A. higher, because conversion dilutes the existing shareholders.
+- B. higher, because convertible bonds rank behind ordinary shares.
+- C. lower, because investors value the right to convert into shares.
+- D. the same, because both bonds carry the same credit risk.
 
-**9.** The German federal government's 5 year note is known as a:
+**9.** Moody's raises its rating on company Z's bonds from Ba1 to Baa3. As a result the bonds
 
-- A. Schatz
-- B. Bund
-- C. Bobl
-- D. Bubill
+- A. become investment grade, which widens the range of funds able to hold them.
+- B. become sub-investment grade and are likely to fall in price.
+- C. remain investment grade with a higher rating.
+- D. remain sub-investment grade with a higher rating.
 
-**10.** An inverted yield curve is one where:
+**10.** Isabel holds £30,000 nominal of gilts and sells £10,000 nominal between coupon dates. The accrued interest included in her sale proceeds is
 
-- A. short-term yields are higher than long-term yields
-- B. long-term yields are higher than short-term yields
-- C. yields are the same at all maturities
-- D. index-linked yields exceed conventional yields
+- A. exempt from tax, because gains on gilts are exempt.
+- B. ignored, because the accrued income scheme applies only to corporate bonds.
+- C. taxed as a capital gain.
+- D. taxed as income under the accrued income scheme.
 
-**11.** A debenture secured by a fixed charge is secured on:
+**11.** Company X's debenture is secured by a floating charge over its stock and receivables. The charge
 
-- A. the company's assets generally, which it can deal with freely until default
-- B. nothing, as it is unsecured
-- C. the personal guarantee of the directors
-- D. specific assets that the company cannot dispose of without the holders' consent
+- A. attaches to one named property that company X cannot sell without consent.
+- B. gives the debenture holders the right to vote at general meetings.
+- C. ranks ahead of every fixed charge on a winding up.
+- D. crystallises into a fixed charge over the assets if company X defaults.
 
-**12.** A bond priced at £98 has a modified duration of 4.5. If yields rise by 0.8%, the price will be approximately:
+**12.** A bond priced at £96.00 has a modified duration of 5.5. If its yield falls by 0.4%, its price will be approximately
 
-- A. £93.59
-- B. £94.47
-- C. £97.22
-- D. £101.53
+- A. £93.80
+- B. £93.89
+- C. £98.11
+- D. £98.20
 
-**13.** A company announces a 2 for 7 rights issue at 180p. The cum-rights price is 225p. What is the theoretical value of a nil paid right?
+**13.** Company Y announces a 1 for 4 rights issue at 240p when its shares are priced at 300p. Aisha holds 2,000 shares and sells all her rights nil paid. Ignoring costs, she should receive about
 
-- A. 35p
-- B. 45p
-- C. 215p
-- D. 10p
+- A. £60
+- B. £240
+- C. £300
+- D. £960
 
-**14.** A company has profit before interest and tax of £12m, total assets of £100m and current liabilities of £20m. What is its return on capital employed?
+**14.** Company X trades on a price earnings ratio of 12 with forecast earnings growth of 15% a year. Company Y trades on a price earnings ratio of 24 with forecast earnings growth of 16% a year. A manager who follows a growth at a reasonable price style would prefer
 
-- A. 10%
-- B. 12%
-- C. 15%
-- D. 60%
+- A. company X, because its PEG ratio of 0.8 is the lower.
+- B. company X, because its PEG ratio of 1.25 is the higher.
+- C. company Y, because its PEG ratio of 0.67 is the lower.
+- D. company Y, because its PEG ratio of 1.5 is the higher.
 
-**15.** A company has profit before interest and tax of £9m and interest payable of £1.5m. What is its interest cover?
+**15.** Company Z reports operating profit of £45m, interest payable of £10m and tax of £9m. What is its interest cover?
 
-- A. 0.17 times
-- B. 4.5 times
-- C. 7.5 times
-- D. 6.0 times
+- A. 2.6
+- B. 3.5
+- C. 3.6
+- D. 4.5
 
-**16.** A share priced at 420p pays an annual dividend of 12.6p. What is its dividend yield?
+**16.** Company X has total assets of £500m, current liabilities of £100m and long-term borrowings of £150m. Its profit before interest and tax is £48m. What is its return on capital employed?
 
-- A. 2.5%
-- B. 3.0%
-- C. 3.3%
-- D. 33.3%
+- A. 9.6%
+- B. 12.0%
+- C. 19.2%
+- D. 32.0%
 
-**17.** What proportion of votes cast is needed to pass a special resolution?
+**17.** Company Y has ordinary shares, preference shares and deferred shares in issue. The holders of the deferred shares will normally receive a dividend
 
-- A. Over 50%
-- B. Two thirds
-- C. 75%
-- D. 90%
+- A. at a fixed rate, before the preference shareholders.
+- B. at the same time and rate as the ordinary shareholders.
+- C. only after the other classes of share have received theirs.
+- D. only if the company is wound up.
 
-**18.** How does an open offer differ from a rights issue?
+**18.** Company X announces a rights issue. From a shareholder's point of view this corporate action is
 
-- A. The entitlement cannot be sold nil paid
-- B. New shares are issued at a premium to the market price
-- C. No cash is raised
-- D. Shares are offered only to new investors
+- A. mandatory, because every shareholder must subscribe for the new shares.
+- B. mandatory with options, because the issue goes ahead and each shareholder chooses how to respond.
+- C. voluntary, because a shareholder who does nothing is unaffected.
+- D. voluntary, because the issue goes ahead only if shareholders take up their rights.
 
-**19.** A share is expected to pay a dividend of 10p next year, growing at 4% a year. Investors require a return of 9%. Using the dividend discount model, what is the share worth?
+**19.** Company Z wants to issue new shares for cash to a new investor without first offering them to its existing shareholders. To disapply pre-emption rights it needs
 
-- A. 111p
-- B. 250p
-- C. 77p
-- D. 200p
+- A. a special resolution passed by at least 75% of the votes cast.
+- B. an ordinary resolution passed by more than 50% of the votes cast.
+- C. the approval of the Takeover Panel.
+- D. the consent of every existing shareholder.
 
-**20.** The FTSE All-Share index comprises the:
+**20.** The FTSE All-Share Index is made up of the constituents of the
 
-- A. FTSE 100 and FTSE 250 only
-- B. FTSE 100, FTSE 250 and FTSE SmallCap
-- C. FTSE 350 and all AIM companies
-- D. FTSE 350, FTSE Fledgling and FTSE AIM All-Share
+- A. FTSE 100 and FTSE 250 only.
+- B. FTSE 100, FTSE 250 and FTSE AIM All-Share.
+- C. FTSE 100, FTSE 250 and FTSE SmallCap.
+- D. FTSE 350 and FTSE Fledgling.
 
-**21.** A certificate of deposit is:
+**21.** Lin and Wei have a joint deposit account with a balance of £260,000 at a UK authorised bank. Neither has any other account with the bank. If the bank fails, the FSCS will normally pay them a total of
 
-- A. an unsecured corporate note issued at a discount
-- B. a government bill sold at weekly tender
-- C. a sale and repurchase agreement
-- D. a negotiable instrument issued by a bank evidencing a fixed-term deposit
+- A. £85,000
+- B. £120,000
+- C. £170,000
+- D. £240,000
 
-**22.** An investment returns 7% in a year when inflation is 4%. What is the real return?
+**22.** A company treasurer wants a short-term instrument that is issued by a bank, pays interest and can be sold before it matures. The most suitable is
 
-- A. 3.00%
-- B. 2.88%
-- C. 2.80%
-- D. 11.28%
+- A. a certificate of deposit.
+- B. a fixed-term deposit.
+- C. a Treasury bill.
+- D. commercial paper.
 
-**23.** A warrant priced at 95p gives the right to subscribe for one share at 350p. The share price is 410p. What is the warrant's time value?
+**23.** A warrant priced at 56p carries the right to subscribe for one share at 220p. The share price is 252p. What is the warrant's gearing ratio?
 
-- A. 60p
-- B. 95p
-- C. 35p
-- D. 25p
+- A. 0.22
+- B. 1.15
+- C. 3.93
+- D. 4.50
 
-**24.** What is the maximum leverage the FCA allows a retail client on a CFD over an individual share?
+**24.** A call option over company X's shares has an exercise price of 450p and costs 85p. The share price is 500p. The option has
 
-- A. 5:1
-- B. 10:1
-- C. 20:1
-- D. 30:1
+- A. no intrinsic value and time value of 85p.
+- B. intrinsic value of 35p and time value of 50p.
+- C. intrinsic value of 50p and time value of 35p.
+- D. intrinsic value of 85p and no time value.
 
-**25.** In an authorised unit trust, who is the legal owner of the fund's assets?
+**25.** An FCA-authorised provider offers contracts for difference to retail clients. The minimum margin it must require is
 
-- A. The manager
-- B. The trustee
-- C. The unitholders
-- D. The authorised corporate director
+- A. 3.33% for single shares and 20% for major currency pairs.
+- B. 5% for both single shares and major currency pairs.
+- C. 20% for both single shares and major currency pairs.
+- D. 20% for single shares and 3.33% for major currency pairs.
 
-**26.** An investment trust has total assets of £150m and borrowings of £30m. If total assets rise by 10% and borrowings are unchanged, net asset value rises by:
+**26.** Ben holds a short CFD position over company Y's shares when they go ex-dividend. His account will be
 
-- A. 8.0%
-- B. 10.0%
-- C. 12.0%
-- D. 12.5%
+- A. closed automatically by the provider.
+- B. credited with an amount equal to the dividend.
+- C. debited with an amount equal to the dividend.
+- D. unaffected, because CFD holders have no right to dividends.
 
-**27.** A property income distribution from a UK REIT to an individual is:
+**27.** A large investor redeems 8% of a single-priced OEIC in one deal. To protect the remaining shareholders from the dealing costs, the authorised corporate director is most likely to
 
-- A. paid net of 20% tax and taxed as property income
-- B. taxed as a dividend with the £500 dividend allowance
-- C. free of income tax
-- D. paid gross and taxed as savings income
+- A. apply a dilution levy or swing the price.
+- B. charge the investor stamp duty reserve tax.
+- C. suspend dealing in the fund for 28 days.
+- D. switch the fund to historic pricing.
 
-**28.** What rate of income tax relief applies to a subscription for new VCT shares in 2026/27?
+**28.** Maria, a basic-rate taxpayer, receives a property income distribution from a UK REIT that she holds outside an ISA. The distribution is
 
-- A. 10%
-- B. 30%
-- C. 20%
-- D. 50%
+- A. paid gross and taxed as dividend income, so her dividend allowance applies.
+- B. paid gross and taxed as savings income.
+- C. paid net of 20% tax and taxed as property income.
+- D. tax-free, because the REIT has already paid corporation tax on its profits.
 
-**29.** The capital shares of a split capital investment trust are entitled to:
+**29.** The shares of an investment trust have traded at a 15% discount to net asset value for two years. Which action by the board is most likely to narrow the discount?
 
-- A. no income, and the assets remaining after all other classes are repaid
-- B. all of the trust's income
-- C. a predetermined redemption value in priority to other classes
-- D. a fixed cumulative dividend
+- A. Buying back the trust's own shares in the market.
+- B. Increasing the management fee.
+- C. Issuing new shares at the current share price.
+- D. Reducing the dividend.
 
-**30.** A manager following a growth at a reasonable price (GARP) style would pay most attention to which ratio?
+**30.** The zero dividend preference shares of a split capital trust have asset cover of 1.8. This indicates that
 
-- A. Dividend cover
-- B. PEG ratio
-- C. Acid test ratio
-- D. Discount to net asset value
+- A. the trust's assets must grow by 80% for the zeros to be repaid in full.
+- B. the zeros are guaranteed to be repaid in full.
+- C. the zeros will be repaid at 1.8 times their issue price.
+- D. the trust's assets today are 1.8 times the amount needed to repay the zeros at redemption.
 
-**31.** A physically backed gold exchange-traded commodity (ETC) is:
+**31.** A fund manager first decides how much to hold in each region and sector, based on his view of the world economy, and only then selects individual shares. This approach is
 
-- A. a UCITS fund holding gold mining shares
-- B. a closed-ended investment trust
-- C. an unsecured bank note with no underlying assets
-- D. a debt security backed by allocated metal
+- A. bottom-up.
+- B. contrarian.
+- C. passive.
+- D. top-down.
 
-**32.** An investor pays £100,000 into an onshore investment bond and withdraws £7,000 in the first policy year. What chargeable gain arises for that year?
+**32.** A passive fund manager wants the lowest possible tracking error against the FTSE 100 from a fund that holds the shares directly, and will accept higher dealing costs. She should use
+
+- A. full replication.
+- B. optimisation.
+- C. stratified sampling.
+- D. a total return swap.
+
+**33.** An exchange-traded note (ETN) differs from a physically backed exchange-traded fund (ETF) because the ETN
+
+- A. cannot be traded during the day.
+- B. holds the underlying assets in a ring-fenced custody account.
+- C. is an unsecured debt of its issuer, so the investor bears the issuer's credit risk.
+- D. is covered by the FSCS as a deposit.
+
+**34.** Paul is an additional-rate taxpayer with no unused allowances. He surrenders an offshore investment bond and makes a chargeable gain of £30,000. Ignoring top slicing relief, how much income tax is due on the gain?
+
+- A. £6,000
+- B. £7,200
+- C. £7,500
+- D. £13,500
+
+**35.** Sara invested £200,000 in an investment bond. She withdrew £8,000 in each of the first three policy years and £25,000 in the fourth. What chargeable gain arises in the fourth year?
 
 - A. Nil
-- B. £7,000
-- C. £2,000
-- D. £5,000
+- B. £9,000
+- C. £15,000
+- D. £25,000
 
-**33.** The main additional risk of a capital-protected structured investment issued as a bank note, compared with a structured deposit, is:
+**36.** A six-year structured product returns capital in full unless the FTSE 100 is more than 40% below its starting level, measured only on the final day. In year three the index falls 50%, and by the final day it has recovered to 10% below its starting level. The investor's capital is
 
-- A. default by the issuing counterparty without FSCS deposit cover
-- B. liability to stamp duty
-- C. dilution on exercise
-- D. daily margin calls
+- A. lost in full, because the barrier was breached.
+- B. reduced by 10%, in line with the final index level.
+- C. reduced by 50%, in line with the lowest index level.
+- D. returned in full, because the barrier is tested only at maturity.
 
-**34.** Spot GBP/USD is 1.2500. One year interest rates are 5% for sterling and 3% for US dollars. What is the one year forward rate?
+**37.** The GBP/USD spot rate is 1.3000. One-year interest rates are 4% for sterling and 2% for the US dollar. The one-year forward rate will be approximately
 
-- A. 1.2500
-- B. 1.2262
-- C. 1.2743
-- D. 1.2750
+- A. 1.2740
+- B. 1.2750
+- C. 1.3255
+- D. 1.3260
 
-**35.** A trader sells €200,000 of EUR/USD at 1.0920 and buys it back at 1.0895. What is the result?
+**38.** A fund manager wants to hedge a £6.0m UK equity portfolio with a beta of 1.2 using FTSE 100 futures. The future is priced at 10,000 and is worth £10 a point. She should
 
-- A. $250 profit
-- B. $500 loss
-- C. $500 profit
-- D. $5,000 profit
+- A. buy 60 contracts.
+- B. buy 72 contracts.
+- C. sell 60 contracts.
+- D. sell 72 contracts.
 
-**36.** On a futures contract, variation margin is:
+**39.** A non-fungible token (NFT) differs from a cryptocurrency such as bitcoin because each NFT
 
-- A. a one-off deposit paid when the position is opened
-- B. the premium paid to the writer
-- C. a fee charged by the exchange
-- D. the daily payment or receipt of gains and losses as the position is marked to market
+- A. is backed by a reserve of government bonds.
+- B. is issued and guaranteed by a central bank.
+- C. is unique and cannot be exchanged one-for-one with another.
+- D. must be traded on a regulated market.
 
-**37.** An investor buys a call option with a strike price of 600p for a premium of 35p. What is the breakeven share price at expiry?
+**40.** A broker enters an execute and eliminate order on SETS to buy 80,000 shares in company X with a limit of 255p. The order book shows 50,000 shares offered at 254p and 40,000 offered at 256p. The result is that
 
-- A. 565p
-- B. 635p
-- C. 600p
-- D. 670p
+- A. 50,000 shares are bought at 254p and 30,000 at 256p.
+- B. 50,000 shares are bought at 254p and the remaining 30,000 are cancelled.
+- C. 50,000 shares are bought at 254p and the remaining 30,000 stay on the order book at 255p.
+- D. no shares are bought and the whole order is cancelled.
 
-**38.** A manager wants to hedge a £1.8m UK equity portfolio with a beta of 0.9. The FTSE 100 future is at 9,000 and is worth £10 a point. The manager should:
+**41.** Shares in company Y, a small company, trade on SETSqx. An investor should expect dealing to take place through
 
-- A. sell 18 contracts
-- B. buy 18 contracts
-- C. sell 20 contracts
-- D. sell 162 contracts
+- A. a continuous electronic order book with no market makers.
+- B. a single auction held once a week.
+- C. telephone negotiation with a gilt-edged market maker.
+- D. market makers' quotes during the day, together with periodic auctions.
 
-**39.** A non-fungible token (NFT) is:
+**42.** A UK pension fund wants to bid at a specific price for £50m of stock at a conventional gilt auction. It must
 
-- A. a cryptoasset designed to hold a stable value against a currency
-- B. a token carrying rights equivalent to a share
-- C. a unique token recording ownership of a specific digital item, not interchangeable with any other
-- D. a digital currency issued by a central bank
+- A. place its bid through a gilt-edged market maker.
+- B. apply to the Bank of England on a public application form.
+- C. submit a competitive bid directly to the Debt Management Office.
+- D. wait and buy in the secondary market, because only banks may bid at auctions.
 
-**40.** Which order type displays only part of its total size to the market, with the rest refreshed as the visible part trades?
+**43.** The Debt Management Office holds an auction of a conventional gilt and an auction of an index-linked gilt. Successful competitive bidders will pay
 
-- A. Limit
-- B. Fill or kill
-- C. Market
-- D. Iceberg
+- A. the price they bid at both auctions.
+- B. the price they bid for the conventional gilt and a single strike price for the index-linked gilt.
+- C. a single strike price at both auctions.
+- D. a single strike price for the conventional gilt and the price they bid for the index-linked gilt.
 
-**41.** In a quote-driven market:
+**44.** A company arranges an interest rate swap directly with its bank instead of using an exchange-traded contract. An advantage and a disadvantage of doing so are, respectively,
 
-- A. market makers quote firm two-way prices at which they must deal
-- B. buy and sell orders are matched automatically on price and time priority
-- C. all trading takes place in a single daily auction
-- D. prices are set by the regulator
+- A. bespoke terms and exposure to counterparty risk.
+- B. greater price transparency and less flexibility.
+- C. no need for documentation and higher exchange fees.
+- D. standardised terms and daily margin calls.
 
-**42.** What is the role of an inter-dealer broker in the gilt market?
+**45.** The foreign exchange market is best described as
 
-- A. To sell gilts to retail investors
-- B. To conduct gilt auctions for the DMO
-- C. To let gilt-edged market makers trade anonymously with one another
-- D. To settle gilt trades
+- A. a quote-driven market run by the London Stock Exchange.
+- B. an exchange-based market open only during London trading hours.
+- C. an over-the-counter market regulated solely by the Bank of England.
+- D. an over-the-counter market that trades around the clock, with London the largest centre.
 
-**43.** Auctions of index-linked gilts are held on a:
+**46.** X plc is listed in London and X NV is listed in Amsterdam. They are separate legal entities with separate shareholders, but they operate as one business under an equalisation agreement. This arrangement is
 
-- A. multiple price basis
-- B. uniform price basis
-- C. fixed price tap basis
-- D. syndicated basis only
+- A. a cross-listing.
+- B. a depositary receipt programme.
+- C. a dual-listed company structure.
+- D. a scheme of arrangement.
 
-**44.** A systematic internaliser is:
+**47.** In 2026 an unlisted UK company wants to raise £3m by offering new shares to the public. Under the Public Offers and Admissions to Trading Regulations, the offer
 
-- A. a multilateral venue run by a recognised investment exchange
-- B. a venue for non-equity instruments where the operator has discretion
-- C. a venue offering no pre-trade transparency
-- D. an investment firm that deals on own account when executing client orders outside a trading venue on an organised, frequent, systematic and substantial basis
+- A. cannot be made, because an unlisted company may not offer shares to the public.
+- B. does not need a prospectus, because the total consideration is no more than £5m.
+- C. must be made through a public offer platform.
+- D. needs a prospectus approved by the FCA.
 
-**45.** Compared with developed markets, emerging markets typically have:
+**48.** Company Z's shares are admitted to AIM. Its nominated adviser resigns and is not replaced. The consequence is that
 
-- A. lower liquidity and higher political risk
-- B. lower volatility
-- C. stronger corporate governance
-- D. no currency risk for sterling investors
+- A. the FCA takes over the role of nominated adviser.
+- B. the company moves automatically to the Main Market.
+- C. trading in the shares is suspended, and admission is cancelled if no replacement is appointed within one month.
+- D. there is no consequence, because a nominated adviser is needed only on admission.
 
-**46.** What is the minimum free float for a company seeking a listing in the equity shares (commercial companies) category?
+**49.** A retail client gives a firm a limit order to buy shares that are admitted to trading on a regulated market. The order cannot be executed immediately under prevailing market conditions. Unless the client instructs otherwise, the firm must
 
-- A. 5%
-- B. 10%
-- C. 25%
-- D. 50%
+- A. cancel the order at the end of the day.
+- B. execute it at the best available price, whatever the limit.
+- C. hold the order privately until the limit price is reached.
+- D. make the order public immediately, in a way that is easily accessible to other market participants.
 
-**47.** Under the Takeover Code's 'put up or shut up' rule, a named potential bidder must announce a firm intention to bid or withdraw within:
+**50.** An analyst at a stockbroking firm is about to publish a buy recommendation on company X. Before publication, the firm's dealers buy company X shares for the firm's own account. This is
 
-- A. 7 days
-- B. 14 days
-- C. 28 days
-- D. 60 days
+- A. churning.
+- B. front running.
+- C. stabilisation.
+- D. stock lending.
 
-**48.** Which offer of securities to the public can be made without a prospectus or public offer platform?
+**51.** Under the Criminal Justice Act 1993, the insider dealing offences
 
-- A. An offer to fewer than 500 people
-- B. An offer raising up to £50m
-- C. Any offer made only to retail investors
-- D. An offer to fewer than 150 people who are not qualified investors
+- A. apply to individuals and carry a maximum prison sentence of 10 years.
+- B. apply to individuals and firms and are decided on the balance of probabilities.
+- C. apply only to dealing, and not to encouraging others to deal.
+- D. carry a maximum penalty of a fine of £5,000.
 
-**49.** A client gives a limit order in a listed share that cannot be executed immediately. Unless the client instructs otherwise, the firm must:
+**52.** Fiona buys certificated shares in a UK company for £18,460 using a stock transfer form. How much stamp duty is payable?
 
-- A. hold the order privately until the limit is reached
-- B. make the order public immediately so it can be executed as soon as possible
-- C. cancel the order at the end of the day
-- D. execute at the market price
+- A. £90.00
+- B. £92.30
+- C. £95.00
+- D. £100.00
 
-**50.** A firm's proprietary desk buys shares knowing that the firm's analyst is about to publish a buy recommendation on them. This is:
+**53.** On Monday an investor buys UK gilts, shares in a FTSE 100 company and shares on the New York Stock Exchange. Assuming no public holidays, on which days do the trades settle?
 
-- A. churning
-- B. a wash trade
-- C. front running
-- D. stabilisation
+- A. All three on Tuesday.
+- B. All three on Wednesday.
+- C. The gilts and the New York shares on Tuesday, and the FTSE 100 shares on Wednesday.
+- D. The gilts on Tuesday, and the FTSE 100 shares and the New York shares on Wednesday.
 
-**51.** Which of these is market manipulation under UK MAR?
+**54.** A trade on SETS is cleared through a central counterparty. Through novation, the central counterparty
 
-- A. Placing large orders with no intention of executing them to give a misleading impression of demand, then cancelling them
-- B. A share buy-back carried out within the safe harbour conditions
-- C. Price stabilisation carried out in line with the rules
-- D. Executing a large client order in a dark pool
+- A. becomes the buyer to every seller and the seller to every buyer.
+- B. guarantees the share price until settlement.
+- C. holds the shares as custodian for the buyer.
+- D. reports the trade to HMRC for stamp duty reserve tax.
 
-**52.** An investor buys certificated shares for £7,250 using a stock transfer form. How much stamp duty is payable?
+**55.** Under the FCA's client money rules, money that a firm holds for its clients must be
 
-- A. £35.00
-- B. £36.25
-- C. £37.00
-- D. £40.00
+- A. held on statutory trust in a client bank account, separate from the firm's own money.
+- B. invested in gilts in the firm's name.
+- C. paid into the firm's office account and recorded as a liability.
+- D. placed with the Bank of England.
 
-**53.** An investor sells £15,000 of shares in a long-established Main Market company through CREST. Apart from commission, what is payable?
+**56.** The finance director of a UK listed company buys shares in the company. The transaction must be notified to the company and the FCA
 
-- A. SDRT of £75 and a PTM levy of £1.50
-- B. SDRT of £75 only
-- C. A PTM levy of £1.50 only
-- D. Nothing
+- A. before the order is placed.
+- B. by the end of the same day.
+- C. within three business days.
+- D. within 30 calendar days.
 
-**54.** The process by which a central counterparty becomes the buyer to every seller and the seller to every buyer is:
+**57.** Two member firms of the same status agree an off-book trade in a FTSE 100 share during the trading day. Responsibility for reporting the trade for publication falls on
 
-- A. novation
-- B. netting
-- C. rehypothecation
-- D. immunisation
+- A. both firms jointly.
+- B. the buying firm.
+- C. the central counterparty.
+- D. the selling firm.
 
-**55.** A client's shares are held in a broker's pooled nominee account. Who holds legal and beneficial title?
+**58.** Company X's share price rises 6% in a day. Which accompanying feature would give a technical analyst most confidence that the rise will continue?
 
-- A. The client holds both
-- B. The nominee company holds legal title and the client holds beneficial title
-- C. The custodian bank holds beneficial title and the client holds legal title
-- D. The registrar holds both until the shares are sold
+- A. Trading volume was far above average.
+- B. Trading volume was far below average.
+- C. The bid-offer spread widened sharply.
+- D. The rise happened on the ex-dividend date.
 
-**56.** A listed company must publish its half-yearly financial report within how long of the period end?
+**59.** UK CPI inflation is announced well above market expectations. The most likely immediate effect on gilts is that
 
-- A. 1 month
-- B. 2 months
-- C. 3 months
-- D. 4 months
+- A. conventional gilt prices fall as yields rise.
+- B. conventional gilt prices rise as yields fall.
+- C. index-linked gilts fall by more than conventional gilts.
+- D. there is no effect, because gilt coupons are fixed.
 
-**57.** The Bank of England raises Bank Rate unexpectedly. The most likely immediate effect is that:
+**60.** Company Y's shares close at 500p on Wednesday and go ex-dividend on Thursday for a dividend of 15p. All else being equal, the shares would be expected to open on Thursday at about
 
-- A. gilt prices rise and sterling weakens
-- B. gilt prices rise and sterling strengthens
-- C. gilt prices fall and sterling weakens
-- D. gilt prices fall and sterling strengthens
-
-**58.** Technical analysis is primarily concerned with:
-
-- A. a company's published accounts
-- B. patterns in price and trading volume
-- C. macroeconomic forecasts
-- D. the quality of management
-
-**59.** Which of these indicates a liquid share?
-
-- A. A narrow bid-offer spread and a deep order book
-- B. A wide bid-offer spread
-- C. Low daily trading volume
-- D. A high price earnings ratio
-
-**60.** On the day a share goes ex-dividend, its price would normally be expected to:
-
-- A. rise by the amount of the dividend
-- B. be unaffected
-- C. fall by the tax due on the dividend
-- D. fall by approximately the amount of the dividend
+- A. 470p
+- B. 485p
+- C. 500p
+- D. 515p
 
 ### Section B: case studies
 
 #### Case study 1: Oliver
 
-Oliver is 52 with income of £160,000. In 2026/27 he has realised a gain of £41,000 on one shareholding and a loss of £9,500 on another. He receives £10,000 of dividends outside any tax wrapper. He is considering subscribing £50,000 for new shares in a VCT and building a portfolio of AIM shares. He also plans to sell another holding to realise a gain and buy the same shares back a week later.
+Oliver is 52 and has employment income of £160,000. He holds shares directly, outside any tax wrapper, and uses your firm's advisory service. His transactions and income so far in 2026/27 are shown below.
 
-**61.** How much income tax relief would the VCT subscription give?
+| Item | Amount |
+| --- | --- |
+| Sale of shares in company X: proceeds | £68,000 |
+| Shares in company X: cost | £27,000 |
+| Sale of shares in company Y: proceeds | £14,500 |
+| Shares in company Y: cost | £24,000 |
+| Capital losses brought forward from earlier years | £6,000 |
+| Dividends received | £10,000 |
 
-- A. £5,000
-- B. £10,000
-- C. £15,000
-- D. £25,000
+Oliver is thinking of subscribing £50,000 for new shares in a venture capital trust (VCT) and of buying shares in qualifying AIM trading companies to reduce the inheritance tax on his estate. He also holds shares in company Z that stand at a loss. He proposes to sell them and buy them back ten days later.
 
-**62.** How much CGT is due on the gain and loss already realised?
+**61.** How much capital gains tax is due on Oliver's disposals of shares in companies X and Y?
 
-- A. £5,130
-- B. £7,560
+- A. £4,050
+- B. £5,400
 - C. £6,840
 - D. £9,120
 
-**63.** How much income tax is due on Oliver's dividends?
+**62.** How much income tax is due on Oliver's dividends?
 
-- A. £3,738.25
-- B. £3,935.00
-- C. £3,396.25
-- D. £1,021.25
+- A. £1,021.25
+- B. £3,396.25
+- C. £3,738.25
+- D. £3,935.00
 
-**64.** Which statement about directly held AIM shares is correct?
+**63.** If Oliver subscribes £50,000 for new VCT shares in 2026/27, he can claim income tax relief of
 
-- A. Purchases carry SDRT at 0.5% and the shares get 100% IHT relief immediately
-- B. They cannot be held in a stocks and shares ISA
-- C. Gains are exempt from CGT
-- D. Purchases are exempt from stamp duty and SDRT, and qualifying shares can attract 50% IHT business relief after two years
+- A. £10,000, with no minimum holding period.
+- B. £10,000, which is withdrawn if he sells within three years.
+- C. £10,000, which is withdrawn if he sells within five years.
+- D. £15,000, which is withdrawn if he sells within five years.
 
-**65.** How do the share matching rules treat Oliver's planned sale and repurchase?
+**64.** Oliver buys the AIM shares and dies four years later still holding them. For inheritance tax, the shares will
 
-- A. The disposal is matched with the shares bought within the following 30 days
-- B. The disposal is matched first with the section 104 pool
-- C. The disposal is matched on a first in, first out basis
-- D. The disposal is exempt because the holding is restored
+- A. qualify for no relief, because they are traded on a market.
+- B. qualify for 50% business relief.
+- C. qualify for 100% business relief on the first £2.5m.
+- D. fall outside his estate altogether.
+
+**65.** If Oliver sells his company Z shares and buys them back ten days later, the effect is that
+
+- A. the sale is matched with the repurchase, so the loss on his original holding is not realised.
+- B. the loss on his original holding is allowable in full, because the shares were sold in the market.
+- C. the loss is doubled, because two transactions have taken place.
+- D. the loss can be set only against his income.
 
 #### Case study 2: Amara
 
-Amara is 38 and wants more overseas equity exposure. She is comparing direct holdings of US shares with a global investment trust that has a net asset value of 500p and a share price of 525p. Her existing portfolio was worth £200,000 at the start of the year and £214,000 at the end. It paid out £4,000 of income during the year and there were no contributions. Its beta is 1.1. Over the year the risk-free rate was 3% and the market returned 8%.
+Amara has two discretionary portfolios with different managers. Each was worth £200,000 at the start of last year. No money was added, and nothing was withdrawn apart from the income shown. The risk-free rate over the year was 3%.
 
-**66.** What tax is withheld from dividends on directly held US shares?
+| Measure | Portfolio P | Portfolio Q |
+| --- | --- | --- |
+| Total return for the year | 11.0% | 7.0% |
+| Beta | 1.5 | 0.5 |
+| Alpha | −1.0% | +1.0% |
+| Standard deviation | 16% | 5% |
+| Income paid out to Amara during the year | Nil | £5,000 |
 
-- A. None
-- B. 30% in all cases
-- C. 30%, reduced to 15% if a valid W-8BEN is in place
-- D. 20% UK basic rate tax
+**66.** What was the return on the market over the year?
 
-**67.** What is the standard settlement period for US share trades?
+- A. 6%
+- B. 9%
+- C. 10%
+- D. 12%
 
-- A. Same day
-- B. T+1
-- C. T+2
-- D. T+3
+**67.** Which statement about the portfolios' risk-adjusted returns is correct?
 
-**68.** The investment trust's shares trade at:
+- A. Portfolio P has the higher Sharpe ratio, at 0.50.
+- B. Portfolio P has the higher Sharpe ratio, at 0.69.
+- C. Portfolio Q has the higher Sharpe ratio, at 0.80.
+- D. Portfolio Q has the higher Sharpe ratio, at 1.40.
 
-- A. a 4.8% discount
-- B. a 5.0% discount
-- C. a 4.8% premium
-- D. a 5.0% premium
+**68.** Portfolio P's alpha of −1.0% indicates that its manager
 
-**69.** What was the holding period return on Amara's portfolio?
+- A. lost 1% of the portfolio's value over the year.
+- B. returned 1% less than the risk-free rate.
+- C. returned 1% less than expected for the market risk taken.
+- D. took 1% less risk than the market.
 
-- A. 7.0%
-- B. 9.0%
-- C. 5.0%
-- D. 8.4%
+**69.** If the market falls by 12% next year and both portfolios behave in line with their betas, the falls to expect are about
 
-**70.** What was the portfolio's alpha?
+- A. 6% for portfolio P and 18% for portfolio Q.
+- B. 12% for both portfolios.
+- C. 16% for portfolio P and 5% for portfolio Q.
+- D. 18% for portfolio P and 6% for portfolio Q.
 
-- A. +0.5%
-- B. +1.0%
-- C. −0.5%
-- D. +6.0%
+**70.** What was portfolio Q worth at the end of the year?
+
+- A. £205,000
+- B. £209,000
+- C. £214,000
+- D. £219,000
 
 #### Case study 3: George
 
-George is 72 and holds his investments through your firm's pooled nominee. He owns 6% preference shares with a nominal value of £1, priced at 120p. Last year his portfolio returned 8% with a standard deviation of 9%, when the risk-free rate was 3.5%. He needs a known sum in six years' time to fund a gift, and you are advising him on a bond portfolio to meet it.
+George is 72, a retail client and a higher-rate taxpayer who has already used his personal savings allowance. His investments are held in your firm's pooled nominee account. He needs £60,000 in six years' time to help a grandchild buy a home, and he wants to take little risk with it. He is considering three bonds, each with exactly six years to redemption.
 
-**71.** What is the running yield on the preference shares?
+| Bond | Coupon | Price | Credit rating |
+| --- | --- | --- | --- |
+| Gilt A | 0.5% | £86.00 | AA |
+| Gilt B | 4.5% | £103.00 | AA |
+| Corporate bond C | 6.0% | £98.00 | BB |
 
-- A. 6.0%
-- B. 7.2%
-- C. 5.0%
-- D. 4.2%
+**71.** Using the simplified method, what is the gross redemption yield on gilt A?
 
-**72.** What was the portfolio's Sharpe ratio?
+- A. 0.58%
+- B. 2.83%
+- C. 2.91%
+- D. 3.29%
 
-- A. 0.89
-- B. 0.39
-- C. 2.00
-- D. 0.50
+**72.** For George, the main attraction of gilt A compared with gilt B is that
 
-**73.** Setting the duration of George's bond portfolio equal to his six year horizon is known as:
+- A. its interest is paid net of basic rate tax.
+- B. it carries less credit risk.
+- C. most of its return comes as a capital gain, which is free of tax.
+- D. its higher coupon gives him more income.
 
-- A. hedging
-- B. immunisation
-- C. a barbell strategy
-- D. diversification
+**73.** Corporate bond C offers a higher yield than the gilts mainly because
 
-**74.** If your firm failed and there was a shortfall in client assets, what is the maximum FSCS compensation for George's investment claim?
+- A. corporate bond interest is paid gross.
+- B. it has a longer term than the gilts.
+- C. it is exempt from capital gains tax.
+- D. its BB rating is below investment grade, so investors want compensation for credit risk.
 
-- A. £85,000
-- B. £120,000
-- C. £50,000
-- D. Unlimited
+**74.** What is the purpose of matching the duration of George's bond holdings to his six-year horizon?
 
-**75.** When must George, as a retail client, receive a suitability report for your personal recommendation?
+- A. To make price risk and reinvestment risk offset each other, so that the target sum is protected against changes in interest rates.
+- B. To maximise the running yield on the holdings.
+- C. To remove the credit risk of the issuers.
+- D. To make the interest exempt from income tax.
 
-- A. Within 14 days after the transaction
-- B. Only if he asks for one
-- C. Before the transaction is concluded
-- D. At the next annual review
+**75.** Because George's holdings are in your firm's pooled nominee account,
+
+- A. George is the beneficial owner and could claim up to £85,000 from the FSCS if the firm failed leaving a shortfall in client assets.
+- B. George is the legal owner and his name is on each issuer's register.
+- C. the holdings belong to the firm and would be available to its creditors.
+- D. the holdings are protected by the FSCS up to £120,000 as deposits.
 
 ## 11. Answers and explanations
 
@@ -2151,158 +2376,158 @@ Mark each paper out of 75 and then by block. A block under 65% tells you which s
 
 | Q | Answer | Why |
 | --- | --- | --- |
-| 1 | C | 4.5 ÷ 96.40 = 4.67%. |
-| 2 | B | Clean £9,850 plus accrued £250 × 73 ÷ 182 = £100.27. C wrongly uses the full annual coupon. |
-| 3 | D | In the ex-dividend period the seller keeps the coupon, so the buyer is compensated with rebate interest. |
-| 4 | D | 3 ÷ 90 = 3.33%, plus (10 ÷ 5) ÷ 90 = 2.22%. |
-| 5 | A | 8.2 × 0.25% = 2.05% rise. £105 × 1.0205 = £107.15. |
-| 6 | B | Longest maturity and lowest coupon gives the highest duration. The 5 year zero has a duration of only 5. |
-| 7 | A | Index-linked gilts issued since September 2005 use a 3 month RPI lag. |
-| 8 | C | Bills are discount instruments of up to a year. Bonds are 20 and 30 years. |
-| 9 | D | BB+ is below the BBB− investment grade floor. |
-| 10 | C | Secured debt ranks ahead of unsecured, subordinated debt and all share capital. |
-| 11 | A | The issuer will call when rates fall, to the investor's cost, so the investor demands more yield. |
-| 12 | B | PIBS are irredeemable, non-cumulative, subordinated and outside the FSCS. |
-| 13 | C | (5 × 360 + 300) ÷ 6 = 350p. |
-| 14 | B | EPS = (£8m − £0.5m) ÷ 30m = 25p. 400 ÷ 25 = 16. C forgets the preference dividend. |
-| 15 | A | 9.6 ÷ 24 = 40%. Dividend cover is 2.5. |
-| 16 | D | (900 − 300) ÷ 500 = 1.2. C is the current ratio. |
-| 17 | A | 600 × 3 ÷ 2 = 900 shares. 450p × 2 ÷ 3 = 300p. Value unchanged at £2,700. |
-| 18 | D | B describes participating preference shares. |
-| 19 | B | Dollar denominated, issued by a US depositary bank, dividends converted to dollars. |
-| 20 | C | The Dow and the Nikkei 225 are price weighted. |
-| 21 | C | 1.004^12 − 1 = 4.91%. |
-| 22 | A | Zero coupon, issued at a discount by the DMO for cash management. |
-| 23 | A | (45 + 150 − 180) ÷ 180 = 8.3%. |
-| 24 | D | 320 ÷ 64 = 5.0. |
-| 25 | B | Issued by a bank, no dilution, calls and puts, no stamp duty. |
-| 26 | A | Margin = 20% × £12,000. Profit = 5,000 × 12p. |
-| 27 | D | No share changes hands, so no stamp duty. Gains are within CGT and losses allowable. |
-| 28 | C | NAV = (260 − 40) ÷ 110 = 200p. (172 − 200) ÷ 200 = −14%. |
-| 29 | B | A dilution levy or swing price passes dealing costs to the investor causing them. |
-| 30 | D | The hurdle rate is the annual asset growth needed to pay the redemption value. Negative means a cushion. |
-| 31 | A | Momentum is the opposite: buying what is already rising. |
-| 32 | C | Full replication holds every constituent. Synthetic uses swaps. |
-| 33 | B | A synthetic ETF relies on a swap counterparty to deliver the index return. |
-| 34 | D | An ETN is an unsecured promise by the issuer, with no ring-fenced assets. |
-| 35 | A | Offshore bond gains are savings income taxed in full with no basic rate credit. |
-| 36 | C | The scheme promotion restriction limits promotion to exempt categories. |
-| 37 | B | The client sells sterling at the dealer's bid of 1.2640. 50,000 ÷ 1.2640. |
-| 38 | C | Intrinsic value 45p less 22p premium. |
-| 39 | D | Cryptoassets are chargeable assets for CGT. Direct purchases are not FSCS protected. |
-| 40 | B | Fill or kill needs the whole order to execute or nothing does. |
-| 41 | C | Closing auction call runs 16:30 to 16:35. |
-| 42 | A | SETSqx supports less liquid shares with quotes plus five auctions a day. |
-| 43 | D | Conventional gilt auctions are multiple price. Non-competitive bids get the average. |
-| 44 | B | OTFs are for bonds, derivatives and similar, with operator discretion. |
-| 45 | A | Orders are hidden before execution. Trades are still published afterwards. |
-| 46 | C | A Nomad is required at all times. Sponsors relate to the Official List. |
-| 47 | B | Rule 9: 30% of voting rights. |
-| 48 | D | An introduction admits existing, widely held shares. |
-| 49 | C | For retail clients: price plus costs. |
-| 50 | A | The client takes priority unless the firm can show its participation got the client better terms. |
-| 51 | D | Raised from 7 to 10 years in 2021. |
-| 52 | B | 3,000 × £4.12 = £12,360 × 0.5% = £61.80, to the penny. A PTM levy of £1.50 is also due. |
-| 53 | A | Electronic transfer of title: the CREST record is the register. |
-| 54 | C | Title passes to the borrower. The lender receives a fee, collateral and manufactured dividends. |
-| 55 | D | CASS 7: segregation, statutory trust, daily internal reconciliation. |
-| 56 | B | 3% is the first threshold for a UK issuer. The holder has 2 trading days. |
-| 57 | A | 0.2%, then each 0.1%. |
-| 58 | C | B describes the strong form. |
-| 59 | D | Central bank buying pushes gilt prices up and yields down. |
-| 60 | A | Sell the expensive future and buy the cheap cash shares until the gap closes. |
-| 61 | B | Gain £37,000 − £15,000 = £22,000. Less £3,000 = £19,000 at 24%. |
-| 62 | C | Gilt gains are exempt from CGT and the taxable coupon is small. |
-| 63 | D | (£4,000 − £500) × 35.75%. |
-| 64 | B | A short futures position gains if the index falls. Buying puts would also work. |
-| 65 | C | Advisory clients make each decision. Only a discretionary mandate allows action without consent. |
-| 66 | D | 250 ÷ 20 = 12.5. 480 ÷ 24 = 20. The higher multiple is the higher rating. |
-| 67 | B | 24 ÷ 18 = 1.33. |
-| 68 | A | X: 4% + 1.4 × 5% = 11%. Y: 4% + 0.7 × 5% = 7.5%. |
-| 69 | D | Beta × market move. |
-| 70 | C | SDRT £120 plus PTM levy £1.50, as the trade is over £10,000. |
-| 71 | A | 5 ÷ 104 = 4.81%, less (4 ÷ 6) ÷ 104 = 0.64%. |
-| 72 | B | £115 ÷ 25 = £4.60 a share against £4.20. 0.40 ÷ 4.20 = 9.5%. |
-| 73 | A | Two standard deviations either side of 6%. |
-| 74 | C | Long maturity and low coupon means the highest duration. |
-| 75 | D | The four outcomes: products and services, price and value, consumer understanding, consumer support. |
+| 1 | B | The ex-dividend period starts 7 business days before the coupon date. The seller keeps the coupon, so the buyer pays the clean price less rebate interest for the days from settlement to the coupon date. |
+| 2 | C | Clean cost £20,000 × 97.25% = £19,450. Accrued interest = £400 half-year coupon × 45 ÷ 182 = £98.90. Total £19,548.90. D uses the full annual coupon and A subtracts the accrued interest. |
+| 3 | D | Running yield 3.5 ÷ 94 = 3.72%. Annual gain to redemption (6 ÷ 4) ÷ 94 = 1.60%. Total 5.32%. C forgets to divide the gain by the price. |
+| 4 | D | Price change is about modified duration × yield change. Y: 11.5 × 0.5% = 5.75% up, because prices rise when yields fall. X rises only 1.6%. |
+| 5 | B | Index-linked gilts issued before September 2005 have an 8-month lag and later issues a 3-month lag. Both coupons and redemption are linked to RPI. |
+| 6 | A | Bobls are 5-year notes. Bubills are bills of up to 12 months, Schatz are 2-year notes and Bunds run from 10 to 30 years. |
+| 7 | B | The issuer will call the bond when rates have fallen, leaving the investor to reinvest at lower rates. Investors want a higher yield for that risk, so the price is lower. |
+| 8 | D | BBB− is the lowest investment grade rating, so BB+ is sub-investment grade. Forced selling by restricted funds pushes the price down and the yield up. |
+| 9 | B | Fixed charge holders first, then unsecured creditors, then subordinated debt, then preference shares, with ordinary shares last. |
+| 10 | D | PIBS are irredeemable, non-cumulative and subordinated, and have no FSCS cover. |
+| 11 | D | A floating rate note's coupon resets to market rates, so its price stays near par. The 20-year zero has the highest duration and would fall most. |
+| 12 | C | Nominal bought = £50,000 ÷ 93.75 × 100 = £53,333.33. Interest at 3.75% of nominal = £2,000. B applies the coupon to the cash invested. |
+| 13 | B | (9 × 365p + 2 × 310p) ÷ 11 = 3,905 ÷ 11 = 355p. A is a simple average of the two prices. |
+| 14 | A | Cover = 32 ÷ 12.8 = 2.5. Yield = 12.8 ÷ 480 = 2.67%, payout = 40% and P/E = 480 ÷ 32 = 15. |
+| 15 | B | The only difference between the two ratios is inventory. X's acid test falls much further below its current ratio, so more of its current assets are inventory. |
+| 16 | C | A subdivision gives four shares for each one held and divides the price by four. The value of the holding is unchanged at £6,300. |
+| 17 | D | Arrears on cumulative preference shares must be cleared, along with the current year's dividend, before any ordinary dividend is paid. |
+| 18 | D | The depositary bank holds the underlying shares and is the registered holder. Dividends are converted and paid in US dollars, and ADRs trade in the US. |
+| 19 | C | The FTSE 100 is weighted by free float market capitalisation. The Dow Jones Industrial Average and the Nikkei 225 are both weighted by share price, so B is wrong. |
+| 20 | B | A trade payable due within a year is a current liability. Money owed to the company by customers would be a current asset. |
+| 21 | D | (1 + 0.052 ÷ 4)^4 − 1 = 1.013^4 − 1 = 5.30%. C compounds only twice a year. |
+| 22 | C | (100 − 98.90) ÷ 98.90 × 365 ÷ 91 = 4.46%. B divides by par, which gives the discount rate. A is not annualised. |
+| 23 | A | (62 + 240 − 280) ÷ 280 = 22 ÷ 280 = 7.86%. The premium is divided by the share price, not by the exercise price (B) or the warrant price (D). |
+| 24 | B | A covered warrant is issued by a bank, so the holder relies on the bank. It creates no new shares, can be a call or a put, and usually has a shorter life. |
+| 25 | C | Exposure = £15,000 ÷ 20% = £75,000, which is 12,500 shares at 600p. Loss = 12,500 × 30p = £3,750. A ignores the gearing. |
+| 26 | C | CFDs carry no stamp duty or SDRT, have no fixed expiry and give no vote. A short position is debited with dividends, not credited. |
+| 27 | D | The trustee is the legal owner of a unit trust's assets and holds them for the unitholders, who are the beneficial owners. An OEIC has an ACD and a depositary. |
+| 28 | A | NAV = (£412m − £52m) ÷ 150m = 240p. Discount = (216 − 240) ÷ 240 = 10.0%. B divides by the share price and C ignores the borrowings. |
+| 29 | D | Assets fall by £20m to £180m. Debt stays at £40m, so NAV falls from £160m to £140m, which is 12.5%. Gearing magnifies the fall. |
+| 30 | A | The hurdle rate is the annual asset growth needed to repay the class in full. A negative rate means assets can shrink at that rate and the zeros are still covered. Nothing is guaranteed. |
+| 31 | C | Buying recent winners is momentum. Buying cheap, neglected shares on low P/Es is value. |
+| 32 | A | A synthetic ETF receives the index return from a swap counterparty, which adds counterparty risk. ETFs trade all day and carry no SDRT. |
+| 33 | B | A miner's shares carry company risks such as strikes, accidents, costs and management decisions. The ETC simply tracks the metal. Ownership of bullion comes with the ETC, not the shares. |
+| 34 | B | Gains on investment bonds are subject to income tax, not CGT. For an onshore bond basic rate tax is treated as paid, leaving a higher-rate taxpayer a further 20% to pay. |
+| 35 | B | 5% of the premium for each policy year, cumulative: 5 × £4,000 = £20,000. |
+| 36 | D | A structured deposit pays interest, which is savings income. A structured investment is normally taxed under CGT. |
+| 37 | C | The company is buying dollars, so it gets the lower rate: $250,000 ÷ 1.3320 = £187,687.69. The client always gets the worse side of the quote. |
+| 38 | D | A put has intrinsic value when the share price is below the exercise price: 390p − 370p = 20p. The call is out of the money because 370p is below 380p. |
+| 39 | A | Individuals pay CGT on cryptoasset disposals. Buying unregulated crypto carries no FSCS or Financial Ombudsman protection. |
+| 40 | D | A fill or kill order must be filled in full at 402p or better. Only 35,000 are available within the limit, so nothing trades. An execute and eliminate order would have bought the 35,000. |
+| 41 | A | The closing auction runs from 4.30pm to 4.35pm and sets the official closing price. |
+| 42 | C | Conventional gilt auctions are multiple price. Bids are filled from the highest price down and each bidder pays what it bid. After X and Y only £100m is left for Z. |
+| 43 | C | A systematic internaliser deals on own account against client orders outside a trading venue. The other three are multilateral venues. |
+| 44 | A | Dark pools have no pre-trade transparency, so the order is hidden until it executes. Trades are still reported afterwards. |
+| 45 | B | US shares settle T+1, so Tuesday. Xetra settles T+2, so Wednesday. |
+| 46 | B | A sponsor is required. The minimum market capitalisation is £30m, the three-year track record rule was dropped in July 2024, and nominated advisers belong to AIM. |
+| 47 | A | Crossing 30% triggers a mandatory bid under Rule 9, in cash or with a cash alternative, at not less than the highest price paid in the previous 12 months. |
+| 48 | A | An introduction admits shares that are already widely held and raises no new money. The other three all involve selling shares. |
+| 49 | D | For a retail client the best possible result is judged on total consideration: the price plus all the costs of execution. |
+| 50 | C | When a client order is aggregated with the firm's own order and only partly filled, the client is allocated first. |
+| 51 | D | Placing orders with no intention of trading them, to move the price, is spoofing. It is market manipulation under UK MAR. |
+| 52 | A | Only the FTSE 100 purchase is chargeable: £36,400 × 0.5% = £182.00. AIM shares and ETFs are exempt. |
+| 53 | A | Title to uncertificated shares passes by electronic transfer of title when the Operator register kept by CREST is updated. No certificate is issued. |
+| 54 | B | Legal title passes to the borrower, who receives the real dividend and pays the lender a manufactured dividend of the same amount. |
+| 55 | D | The nominee company is the registered, legal owner. Olu is the beneficial owner. A firm needs express consent before using client assets. |
+| 56 | C | Notification is needed when a holding reaches, passes or falls below 3% or any whole percentage above it. A move from 5.2% to 5.9% crosses nothing. A crosses 3% on the way down. |
+| 57 | B | Net short positions are notified to the FCA at 0.2% of issued share capital and at each 0.1% above that. |
+| 58 | D | Lower rates push gilt yields down, so prices rise. Lower returns on sterling assets make the currency less attractive, so sterling tends to weaken. |
+| 59 | C | In the semi-strong form prices reflect all public information, so neither charts nor published accounts give an edge. D describes the strong form. |
+| 60 | B | An arbitrageur buys what is cheap and sells what is dear: buy the future and sell the shares, until the gap closes. |
+| 61 | A | Bramley gain 6,000 × 360p = £21,600. Corvid loss 10,000 × 45p = £4,500. Net £17,100, less the £3,000 exempt amount, leaves £14,100 at 24% = £3,384. B forgets the exempt amount and C forgets the loss. |
+| 62 | B | Dividend 6,000 × 18p = £1,080. Less the £500 allowance leaves £580 at the higher rate of 35.75% = £207.35. D forgets the allowance. |
+| 63 | C | She paid £88 per £100 nominal, so the gain to redemption is £12 × 400 = £4,800. Gains on gilts are exempt. A measures from today's price. |
+| 64 | B | A put gives the right to sell at a fixed level, so it pays out if the market falls and simply lapses if it rises. Selling futures would also remove the upside. |
+| 65 | A | SDRT £24,000 × 0.5% = £120. The PTM levy applies only to trades over £10,000 and each of these is £8,000. |
+| 66 | A | Share Y: 7% = 3% + 0.8 × (market − 3%), so the market premium is 5% and the market return 8%. Share Z confirms it: 3% + 1.7 × 5% = 11.5%. |
+| 67 | B | About 95% of outcomes lie within two standard deviations of the mean: 11.5% ± 18%. D uses one standard deviation and A uses three. |
+| 68 | C | Nominal = £20,000 ÷ 80 × 100 = £25,000. Interest at 6% = £1,500. A applies the coupon to the cash invested. |
+| 69 | A | Share Y gain 5,000 shares × 120p = £6,000. Share Z gain 8,000 shares × 50p = £4,000. Total £10,000, less £3,000, at 24% = £1,680. Bond W is a qualifying corporate bond and the gilt is exempt, so their gain and loss are ignored. |
+| 70 | D | Under CAPM expected return rises with beta, the measure of systematic risk. Share Y has a beta below 1, so it should fall by less than the market. |
+| 71 | A | The dividend is 6% of the £1 nominal value: 6p a share, or £1,200 on 20,000 shares. Yield = 6p ÷ 120p = 5.0%. |
+| 72 | B | Dividends £1,200 + £1,200 = £2,400. Less the £500 allowance leaves £1,900 at 10.75% = £204.25. C forgets the allowance. |
+| 73 | C | Buying shares through the loan stock costs £115 ÷ 25 = 460p each. Premium = (460 − 420) ÷ 420 = 9.5%. B divides by 460p. |
+| 74 | D | A scrip dividend is paid in new shares issued by the company, with no dealing costs or SDRT. It is taxed as dividend income in the same way as cash. C describes a DRIP. |
+| 75 | C | Suitability applies to discretionary management as well as to advice. The manager does not need consent to each trade but must send periodic statements. |
 
 ### Paper 2
 
 | Q | Answer | Why |
 | --- | --- | --- |
-| 1 | B | Each coupon and the principal trade as separate zero coupon instruments. |
-| 2 | D | Bearer, gross annual coupon, international settlement. |
-| 3 | A | A premium price pulls running yield below the coupon, and the capital loss to redemption pulls GRY lower still. |
-| 4 | C | Regular coupon resets keep the price near par and duration low. |
-| 5 | C | With a single cash flow, duration equals maturity. |
-| 6 | A | 6.3 ÷ 1.05 = 6.0. |
-| 7 | D | Investors accept a lower coupon in return for the option to convert. |
-| 8 | B | £5,000 nominal in the tax year or the previous one. |
-| 9 | C | Schatz 2 years, Bobl 5 years, Bund 10 years and over. |
-| 10 | A | Short yields above long yields, often read as a sign of expected rate cuts. |
-| 11 | D | A describes a floating charge. |
-| 12 | B | 4.5 × 0.8% = 3.6% fall. £98 × 0.964 = £94.47. |
-| 13 | A | TERP = (7 × 225 + 2 × 180) ÷ 9 = 215p. 215p − 180p = 35p. |
-| 14 | C | £12m ÷ (£100m − £20m). |
-| 15 | D | £9m ÷ £1.5m. |
-| 16 | B | 12.6 ÷ 420. |
-| 17 | C | 75% of votes cast. |
-| 18 | A | An open offer entitlement has no nil paid market, so it is take up or lose. |
-| 19 | D | 10p ÷ (9% − 4%). |
-| 20 | B | About 98% of UK market capitalisation. |
-| 21 | D | A is commercial paper. B is a Treasury bill. |
-| 22 | B | 1.07 ÷ 1.04 − 1. Subtracting gives only an approximation. |
-| 23 | C | Intrinsic value 60p. 95p − 60p = 35p. |
-| 24 | A | 5:1, so 20% margin. |
-| 25 | B | The trustee holds the assets on trust for unitholders, who are beneficial owners. |
-| 26 | D | NAV rises from £120m to £135m. |
-| 27 | A | 20% is withheld and the gross amount is taxed as property income. |
-| 28 | C | Cut from 30% to 20% from 6 April 2026. |
-| 29 | A | C describes zeros. B describes income shares. |
-| 30 | B | P/E relative to growth. |
-| 31 | D | An ETC is a debt security, not a fund. C describes an ETN. |
-| 32 | C | 5% of £100,000 is allowed. The £2,000 excess is a chargeable gain. |
-| 33 | A | A structured deposit has FSCS deposit cover. A note depends on the issuer. |
-| 34 | B | 1.2500 × 1.03 ÷ 1.05. Sterling has the higher rate, so it is weaker forward. |
-| 35 | C | 25 pips × €200,000 × 0.0001 = $500, a profit as the sale price was higher. |
-| 36 | D | A describes initial margin. |
-| 37 | B | Strike plus premium. |
-| 38 | A | £1.8m × 0.9 ÷ (9,000 × £10) = 18. Sell to hedge. |
-| 39 | C | A is a stablecoin. B is a security token. |
-| 40 | D | Only the peak shows. |
-| 41 | A | B describes an order-driven market. |
-| 42 | C | Anonymity lets GEMMs unwind positions without revealing them to competitors. |
-| 43 | B | Uniform price reduces the winner's curse in a less liquid market. |
-| 44 | D | Bilateral and not a venue. B is an OTF. |
-| 45 | A | Also higher volatility, weaker governance and currency risk. |
-| 46 | B | 10% in public hands. |
-| 47 | C | 28 days from being named. |
-| 48 | D | Other exceptions: qualified investors only, and total consideration up to £5m. |
-| 49 | B | Publication gives other participants the chance to trade against it. |
-| 50 | C | Dealing ahead of research or client orders with knowledge of them. |
-| 51 | A | This is spoofing or layering. B and C are safe harbours. |
-| 52 | D | £7,250 × 0.5% = £36.25, rounded up to the next £5. |
-| 53 | C | SDRT is paid only by buyers. The PTM levy applies to buys and sells over £10,000. |
-| 54 | A | Novation replaces one contract with two, each with the CCP. |
-| 55 | B | The nominee is on the register. The client has the beneficial interest. |
-| 56 | C | 3 months. The annual report has 4 months. |
-| 57 | D | Higher yields mean lower gilt prices and attract capital into sterling. |
-| 58 | B | A, C and D are fundamental analysis. |
-| 59 | A | Tight spread, depth and turnover indicate liquidity. |
-| 60 | D | The buyer no longer receives the dividend. |
-| 61 | B | £50,000 × 20%. |
-| 62 | C | £41,000 − £9,500 = £31,500. Less £3,000 = £28,500 at 24%. |
-| 63 | A | (£10,000 − £500) × 39.35%. |
-| 64 | D | AIM shares are ISA eligible and within CGT. Business relief is 50% from 6 April 2026. |
-| 65 | A | Order: same day, next 30 days, then the pool. The intended gain is not crystallised. |
-| 66 | C | The UK/US treaty rate is 15% with a W-8BEN on file. |
-| 67 | B | The US moved to T+1 in May 2024. |
-| 68 | D | (525 − 500) ÷ 500. |
-| 69 | B | (£214,000 − £200,000 + £4,000) ÷ £200,000. |
-| 70 | A | CAPM return = 3% + 1.1 × 5% = 8.5%. 9% − 8.5%. |
-| 71 | C | 6p ÷ 120p. |
-| 72 | D | (8% − 3.5%) ÷ 9%. |
-| 73 | B | Price risk and reinvestment risk offset when duration equals the horizon. |
-| 74 | A | £85,000 for investment claims. £120,000 is the deposit limit. |
-| 75 | C | Before the transaction, so the client can decide on an informed basis. |
+| 1 | B | Gilts and US Treasuries pay coupons twice a year. German Bunds pay once a year. |
+| 2 | A | Eurobonds are bearer securities that pay interest gross, normally once a year, and settle through Euroclear or Clearstream. |
+| 3 | D | Above par, the order is coupon, then running yield, then redemption yield. Running yield = 6 ÷ 108 = 5.56%, and the loss to redemption pulls the redemption yield lower still. |
+| 4 | B | Short yields above long yields is an inverted curve. It implies that investors expect rates to fall and is often read as a recession signal. |
+| 5 | B | Modified duration = 7.35 ÷ 1.05 = 7.0, so a 1% rise in yields cuts the price by about 7%. C uses Macaulay duration unadjusted. |
+| 6 | A | A lower coupon means more of the value arrives at redemption, so duration is higher and the price is more sensitive to yields. |
+| 7 | C | A strip is a zero coupon instrument with a single payment, so its Macaulay duration equals its term. |
+| 8 | C | The conversion right has value, so investors accept a lower coupon than on a conventional bond. |
+| 9 | A | Baa3 is Moody's lowest investment grade rating and Ba1 is the highest sub-investment grade. The upgrade lets investment grade funds buy the bonds. |
+| 10 | D | The accrued income scheme applies because her nominal holdings exceed £5,000. Accrued interest sold is taxed as income, even though gains on gilts are exempt. |
+| 11 | D | A floating charge hovers over a class of assets that the company can trade, and crystallises into a fixed charge on default. It ranks behind fixed charges. |
+| 12 | C | Price change = 5.5 × 0.4% = 2.2% up, because the yield has fallen. £96 × 1.022 = £98.11. D adds 2.2 points instead of 2.2%. |
+| 13 | B | TERP = (4 × 300p + 240p) ÷ 5 = 288p. Nil paid value = 288p − 240p = 48p. She has 500 rights: £240. C uses 300p − 240p. |
+| 14 | A | PEG = P/E ÷ growth. X: 12 ÷ 15 = 0.8. Y: 24 ÷ 16 = 1.5. A GARP manager wants growth cheaply, so prefers the lower PEG. |
+| 15 | D | Interest cover = profit before interest and tax ÷ interest = 45 ÷ 10 = 4.5. Tax is not deducted. |
+| 16 | B | Capital employed = total assets − current liabilities = £400m. ROCE = 48 ÷ 400 = 12.0%. |
+| 17 | C | Deferred shares rank last for dividends. They receive nothing until the other classes have been paid. |
+| 18 | B | A rights issue is mandatory with options. It happens whatever the holder does, and the holder chooses to take up, sell or let the rights lapse. |
+| 19 | A | Disapplying pre-emption rights needs a special resolution, which is 75% of the votes cast. |
+| 20 | C | The All-Share combines the FTSE 100, FTSE 250 and FTSE SmallCap. AIM and Fledgling companies are outside it. |
+| 21 | D | The deposit limit is £120,000 per person per authorised firm, and each joint holder has a full limit: 2 × £120,000 = £240,000. |
+| 22 | A | A certificate of deposit is issued by a bank, pays interest and is negotiable. Bills and commercial paper are issued at a discount, and a fixed-term deposit cannot be sold. |
+| 23 | D | Gearing ratio = share price ÷ warrant price = 252 ÷ 56 = 4.5. |
+| 24 | C | Intrinsic value = 500p − 450p = 50p. Time value is the rest of the premium: 85p − 50p = 35p. |
+| 25 | D | Retail leverage is capped at 5:1 for single shares, which is 20% margin, and 30:1 for major currency pairs, which is 3.33%. |
+| 26 | C | A long CFD is credited with dividends and a short CFD is debited, because the share price falls by the dividend on the ex-date. |
+| 27 | A | A dilution levy or swing price makes the leaving investor bear the dealing costs. No SDRT applies to units in authorised funds. |
+| 28 | C | Property income distributions are paid net of 20% tax and taxed as property income. The dividend allowance does not apply. |
+| 29 | A | A buyback removes shares from the market, which supports the price and narrows the discount. Issuing shares below NAV would dilute existing holders. |
+| 30 | D | Asset cover of 1.8 means assets are 1.8 times what is needed, so they could fall by about 44% and the zeros would still be repaid. Nothing is guaranteed. |
+| 31 | D | Top-down starts with economies, regions and sectors. Bottom-up starts with individual companies. |
+| 32 | A | Full replication holds every constituent at its index weight. It gives the lowest tracking error of the physical methods and the highest dealing costs. |
+| 33 | C | An ETN is an unsecured debt of the issuing bank with no pool of assets behind it. A physical ETF holds the assets in segregated custody. |
+| 34 | D | An offshore bond gain is savings income with no tax credit: £30,000 × 45% = £13,500. C is the further 25% that would be due on an onshore bond. |
+| 35 | B | Allowance to date = 4 × 5% × £200,000 = £40,000. Already used: £24,000. So £16,000 can be taken in year four, and the excess is £25,000 − £16,000 = £9,000. |
+| 36 | D | This is a European barrier, tested only at maturity. The index ends 10% down, which is inside the 40% barrier, so capital is returned in full. |
+| 37 | B | Forward = spot × (1 + dollar rate) ÷ (1 + sterling rate) = 1.3000 × 1.02 ÷ 1.04 = 1.2750. The higher-rate currency trades at a forward discount. |
+| 38 | D | £6.0m × 1.2 ÷ (10,000 × £10) = 72 contracts. She sells futures so that a profit on the futures offsets a fall in the shares. |
+| 39 | C | Non-fungible means each token is unique. Units of bitcoin are interchangeable. |
+| 40 | B | Execute and eliminate fills what it can at 255p or better and cancels the rest. A limit order would leave the balance on the book, as in C. |
+| 41 | D | SETSqx combines market maker quotes with auctions through the day. SETS is the continuous order book. |
+| 42 | A | Only gilt-edged market makers can send competitive bids direct to the DMO. Other investors bid through a GEMM. |
+| 43 | B | Conventional gilt auctions are multiple price, so each bidder pays what it bid. Index-linked auctions are uniform price. |
+| 44 | A | OTC contracts can be tailored but there is no central counterparty, so each side takes the other's credit risk. |
+| 45 | D | Foreign exchange has no central exchange. It trades over the counter 24 hours a day, and London is the largest centre. |
+| 46 | C | Two companies with separate legal identities and listings working as one business is a dual-listed company. A cross-listing is one company on two exchanges. |
+| 47 | B | A public offer of no more than £5m is one of the exceptions. Above that an unlisted company would use a public offer platform. |
+| 48 | C | An AIM company must have a nominated adviser at all times. Without one, trading is suspended and admission is cancelled after a month. |
+| 49 | D | Unexecuted client limit orders in listed shares must be made public immediately, unless the client says otherwise, so that others can trade against them. |
+| 50 | B | Dealing ahead of research that is likely to move the price is front running. Ethical walls between research and dealing are the control. |
+| 51 | A | The criminal offences are dealing, encouraging and disclosing. They apply only to individuals, with up to 10 years in prison, and need proof beyond reasonable doubt. |
+| 52 | C | £18,460 × 0.5% = £92.30, and stamp duty is rounded up to the next £5: £95. B would be right for SDRT on an electronic purchase. |
+| 53 | C | Gilts and US shares settle T+1. UK shares settle T+2 until October 2027. |
+| 54 | A | Novation replaces the original contract with two new ones, each with the central counterparty. This removes bilateral counterparty risk. |
+| 55 | A | Client money is held on statutory trust in client bank accounts, with a trust acknowledgement from the bank, and reconciled every business day. |
+| 56 | C | Dealings by persons discharging managerial responsibilities must be notified within three business days. |
+| 57 | D | When both firms have the same status, the seller reports. A market maker reports when it deals with a firm that is not one. |
+| 58 | A | Chartists treat high volume as confirmation of a price move. A rise on thin volume is less reliable. |
+| 59 | A | Higher inflation erodes fixed payments and raises expected interest rates, so yields rise and conventional gilt prices fall. Index-linked gilts are better protected. |
+| 60 | B | A buyer on Thursday will not receive the dividend, so the price falls by about the amount of the dividend: 500p − 15p. |
+| 61 | B | Gain on X £41,000 less loss on Y £9,500 = £31,500. Less losses brought forward £6,000 and the £3,000 exempt amount = £22,500 at 24% = £5,400. C forgets the losses brought forward. |
+| 62 | C | His income is above £125,140, so the dividends are taxed at the additional rate. (£10,000 − £500) × 39.35% = £3,738.25. D forgets the allowance. |
+| 63 | C | VCT relief is 20% from 6 April 2026: £50,000 × 20% = £10,000. The shares must be held for five years. D uses the old 30% rate. |
+| 64 | B | AIM shares held for two years qualify for business relief at 50% from 6 April 2026. The 100% rate on the first £2.5m is for unquoted business assets. |
+| 65 | A | Shares bought within 30 days after a sale are matched with that sale. The loss on the original holding is therefore not realised. |
+| 66 | B | P's CAPM return = 11% + 1% = 12% = 3% + 1.5 × market premium, so the premium is 6% and the market returned 9%. Q confirms it: 3% + 0.5 × 6% = 6%, plus 1% alpha = 7%. |
+| 67 | C | Sharpe = (return − risk-free rate) ÷ standard deviation. P: 8 ÷ 16 = 0.50. Q: 4 ÷ 5 = 0.80. B and D forget to deduct the risk-free rate. |
+| 68 | C | Alpha is the actual return less the return CAPM predicts for the portfolio's beta. P made 11% when its market risk warranted 12%. |
+| 69 | D | Expected move = beta × market move. P: 1.5 × 12% = 18%. Q: 0.5 × 12% = 6%. C uses the standard deviations. |
+| 70 | B | Total return 7% of £200,000 = £14,000. £5,000 of that was paid out, so the value rose by £9,000 to £209,000. |
+| 71 | D | Running yield 0.5 ÷ 86 = 0.58%. Annual gain (14 ÷ 6) ÷ 86 = 2.71%. Total 3.29%. |
+| 72 | C | George pays 40% on coupons, but gains on gilts are tax-free. Gilt A's return is nearly all gain, giving him about 3.1% a year after tax against about 2.1% on gilt B. |
+| 73 | D | BB is sub-investment grade. The extra yield is the credit spread for the higher risk of default. |
+| 74 | A | This is immunisation. If rates rise, the lower bond price is offset by reinvesting coupons at higher rates, and the reverse if rates fall. |
+| 75 | A | The nominee company is the legal owner and George the beneficial owner. Client assets are ring-fenced from the firm's creditors, and the FSCS investment limit is £85,000. |

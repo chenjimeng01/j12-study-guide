@@ -173,8 +173,17 @@
     });
     h += '</tbody></table></div><div class="row"><button class="btn primary" data-act="menu">Back to mock exams</button>' +
       '<button class="btn" data-act="wrongonly">Show wrong answers only</button></div><h2>Review</h2><div id="review">';
+    var lastCase = null;
+    function caseKey(it) { return it.q.caseHtml ? it.p + '|' + it.q['case'] : null; }
     qs.forEach(function (it, i) {
-      var q = it.q, mine = run.answers[String(i)], ok = mine === q.a;
+      var q = it.q, mine = run.answers[String(i)], ok = mine === q.a, ck = caseKey(it);
+      // The scenario is shown once, folded away, above the first question of each case study.
+      if (ck && ck !== lastCase) {
+        var allOk = qs.every(function (x, j) { return caseKey(x) !== ck || run.answers[String(j)] === x.q.a; });
+        h += '<details class="revcase' + (allOk ? ' ok' : '') + '"><summary>' + esc(q['case']) + ': show the scenario</summary>' +
+          '<div class="case">' + q.caseHtml + '</div></details>';
+      }
+      lastCase = ck;
       h += '<div class="rev ' + (ok ? 'ok' : 'no') + '"><p><strong>' + (i + 1) + '.</strong> ' + esc(q.q) + '</p>' +
         '<p>Your answer: ' + (mine ? '<strong>' + mine + '</strong>. ' + esc(q.o[LETTERS.indexOf(mine)]) : '<em>not answered</em>') + '</p>' +
         (ok ? '' : '<p>Correct answer: <strong>' + q.a + '</strong>. ' + esc(q.o[LETTERS.indexOf(q.a)]) + '</p>') +
@@ -207,7 +216,7 @@
       case 'menu': return menu();
       case 'wrongonly':
         var rev = document.getElementById('review'), on = rev.classList.toggle('wo');
-        Array.prototype.forEach.call(rev.querySelectorAll('.rev.ok'), function (el) { el.style.display = on ? 'none' : ''; });
+        Array.prototype.forEach.call(rev.querySelectorAll('.rev.ok, .revcase.ok'), function (el) { el.style.display = on ? 'none' : ''; });
         t.textContent = on ? 'Show all answers' : 'Show wrong answers only';
         return;
     }

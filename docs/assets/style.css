@@ -73,6 +73,7 @@ td:first-child{font-weight:600}
 .qbox .qtext{font-size:1.12rem;font-weight:600;margin:0 0 16px;max-width:70ch}
 .case{background:var(--soft);border-radius:10px;padding:2px 18px 8px;margin-bottom:16px;font-size:.95rem}
 .case h4{margin:.9em 0 .3em}
+.case .tw{margin:.8em 0}.case th{white-space:normal}
 .opt{display:flex;gap:12px;width:100%;text-align:left;padding:12px 14px;margin:8px 0;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);font:inherit;cursor:pointer}
 .opt b{flex:none;width:1.4em} .opt:hover:not([disabled]){border-color:var(--accent)}
 .opt.sel{border-color:var(--accent);background:var(--soft);box-shadow:inset 0 0 0 1px var(--accent)}
@@ -93,6 +94,8 @@ td:first-child{font-weight:600}
 .rev{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:14px 18px;margin:10px 0}
 .rev.no{border-left:4px solid var(--bad)} .rev.ok{border-left:4px solid var(--good)}
 .rev p{margin:.3em 0}
+.revcase{border:1px solid var(--line);border-radius:10px;background:var(--panel);padding:10px 18px;margin:22px 0 10px}
+.revcase summary{cursor:pointer;font-weight:600}.revcase .case{margin:12px 0 6px}
 /* flashcards */
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
 .chip{padding:6px 12px;border-radius:99px;border:1px solid var(--line);background:var(--panel);color:var(--ink);font:inherit;font-size:.86rem;cursor:pointer}
@@ -123,6 +126,8 @@ td:first-child{font-weight:600}
   footer{padding:16px 14px}
   th,td{padding:8px 10px}
   .tw table:has(th:nth-child(3)){min-width:480px}.tw table:has(th:nth-child(5)){min-width:620px}
+  .case{padding:2px 12px 8px}.case .tw table:has(th:nth-child(3)),.case .tw table:has(th:nth-child(5)){min-width:0;font-size:.86rem}
+  .case th,.case td{padding:7px 8px}
   .prose ul,.prose ol{padding-left:1.3em}
   .callout{padding:4px 14px 12px}
   .bar{gap:6px 10px;padding:8px 14px;margin:0 -14px 14px}
